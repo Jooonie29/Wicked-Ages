@@ -1,0 +1,23 @@
+{
+ "fps": 30,
+ "scenes": [
+  "scenes/cadaver_synod.html"
+ ],
+ "audio": [
+  {
+   "file": "audio/vo.wav",
+   "start": 0,
+   "volume": 0.8
+  },
+  {
+   "file": "audio/music.wav",
+   "start": 0,
+   "volume": 0.8
+  },
+  {
+   "file": "audio/sfx.wav",
+   "start": 0,
+   "volume": 0.8
+  }
+ ]
+}

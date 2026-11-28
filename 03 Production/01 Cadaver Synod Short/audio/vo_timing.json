@@ -1,0 +1,522 @@
+{
+ "voice": "elevenlabs:tZssYepgGaQmegsMEXjK",
+ "dur": 63.268,
+ "phrases": [
+  {
+   "id": "p01",
+   "text": "Could you put a dead pope on trial?",
+   "a": 0.25,
+   "b": 2.03,
+   "chunks": [
+    {
+     "text": "Could you put",
+     "a": 0.25,
+     "b": 0.908
+    },
+    {
+     "text": "a dead pope",
+     "a": 0.908,
+     "b": 1.488
+    },
+    {
+     "text": "on trial?",
+     "a": 1.488,
+     "b": 2.03
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "text": "They did.",
+   "a": 2.15,
+   "b": 3.019,
+   "chunks": [
+    {
+     "text": "They did.",
+     "a": 2.15,
+     "b": 3.019
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "text": "January, 897.",
+   "a": 3.319,
+   "b": 5.652,
+   "chunks": [
+    {
+     "text": "January,",
+     "a": 3.319,
+     "b": 4.675
+    },
+    {
+     "text": "897.",
+     "a": 4.675,
+     "b": 5.652
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "text": "Pope Formosus had been dead nine months.",
+   "a": 5.952,
+   "b": 8.202,
+   "chunks": [
+    {
+     "text": "Pope Formosus",
+     "a": 5.952,
+     "b": 6.672
+    },
+    {
+     "text": "had been dead",
+     "a": 6.672,
+     "b": 7.437
+    },
+    {
+     "text": "nine months.",
+     "a": 7.437,
+     "b": 8.202
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "text": "Pope Stephen the Sixth ordered him dug up.",
+   "a": 8.382,
+   "b": 10.688,
+   "chunks": [
+    {
+     "text": "Pope Stephen",
+     "a": 8.382,
+     "b": 9.035
+    },
+    {
+     "text": "the Sixth",
+     "a": 9.035,
+     "b": 9.557
+    },
+    {
+     "text": "ordered him",
+     "a": 9.557,
+     "b": 10.166
+    },
+    {
+     "text": "dug up.",
+     "a": 10.166,
+     "b": 10.688
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "text": "Chroniclers say the corpse was robed and enthroned in the Lateran.",
+   "a": 10.888,
+   "b": 14.491,
+   "chunks": [
+    {
+     "text": "Chroniclers say",
+     "a": 10.888,
+     "b": 11.698
+    },
+    {
+     "text": "the corpse was robed",
+     "a": 11.698,
+     "b": 12.824
+    },
+    {
+     "text": "and enthroned",
+     "a": 12.824,
+     "b": 13.545
+    },
+    {
+     "text": "in the Lateran.",
+     "a": 13.545,
+     "b": 14.491
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "text": "Then the trial began.",
+   "a": 14.791,
+   "b": 16.229,
+   "chunks": [
+    {
+     "text": "Then the trial",
+     "a": 14.791,
+     "b": 15.715
+    },
+    {
+     "text": "began.",
+     "a": 15.715,
+     "b": 16.229
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "text": "A deacon spoke for the corpse.",
+   "a": 16.579,
+   "b": 18.292,
+   "chunks": [
+    {
+     "text": "A deacon",
+     "a": 16.579,
+     "b": 17.062
+    },
+    {
+     "text": "spoke for",
+     "a": 17.062,
+     "b": 17.589
+    },
+    {
+     "text": "the corpse.",
+     "a": 17.589,
+     "b": 18.292
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "text": "The charges: perjury, and ruling Rome while still bishop of Porto.",
+   "a": 18.492,
+   "b": 23.539,
+   "chunks": [
+    {
+     "text": "The charges:",
+     "a": 18.492,
+     "b": 19.809
+    },
+    {
+     "text": "perjury,",
+     "a": 19.809,
+     "b": 20.729
+    },
+    {
+     "text": "and ruling Rome",
+     "a": 20.729,
+     "b": 21.376
+    },
+    {
+     "text": "while still",
+     "a": 21.376,
+     "b": 22.217
+    },
+    {
+     "text": "bishop of Porto.",
+     "a": 22.217,
+     "b": 23.539
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "text": "Church law forbade switching sees.",
+   "a": 23.719,
+   "b": 25.978,
+   "chunks": [
+    {
+     "text": "Church law",
+     "a": 23.719,
+     "b": 24.418
+    },
+    {
+     "text": "forbade",
+     "a": 24.418,
+     "b": 24.902
+    },
+    {
+     "text": "switching sees.",
+     "a": 24.902,
+     "b": 25.978
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "text": "Guilty.",
+   "a": 26.228,
+   "b": 26.989,
+   "chunks": [
+    {
+     "text": "Guilty.",
+     "a": 26.228,
+     "b": 26.989
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "text": "His acts and ordinations were annulled.",
+   "a": 27.289,
+   "b": 29.733,
+   "chunks": [
+    {
+     "text": "His acts",
+     "a": 27.289,
+     "b": 27.849
+    },
+    {
+     "text": "and ordinations",
+     "a": 27.849,
+     "b": 28.766
+    },
+    {
+     "text": "were annulled.",
+     "a": 28.766,
+     "b": 29.733
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "text": "The three blessing fingers of his right hand were cut off.",
+   "a": 29.953,
+   "b": 33.296,
+   "chunks": [
+    {
+     "text": "The three blessing",
+     "a": 29.953,
+     "b": 30.975
+    },
+    {
+     "text": "fingers",
+     "a": 30.975,
+     "b": 31.393
+    },
+    {
+     "text": "of his right hand",
+     "a": 31.393,
+     "b": 32.414
+    },
+    {
+     "text": "were cut off.",
+     "a": 32.414,
+     "b": 33.296
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "text": "Buried in a common grave, then thrown into the Tiber.",
+   "a": 33.546,
+   "b": 36.704,
+   "chunks": [
+    {
+     "text": "Buried in",
+     "a": 33.546,
+     "b": 34.103
+    },
+    {
+     "text": "a common grave,",
+     "a": 34.103,
+     "b": 35.078
+    },
+    {
+     "text": "then thrown",
+     "a": 35.078,
+     "b": 35.728
+    },
+    {
+     "text": "into the Tiber.",
+     "a": 35.728,
+     "b": 36.704
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "text": "Legend says a monk pulled him from the river.",
+   "a": 36.924,
+   "b": 39.536,
+   "chunks": [
+    {
+     "text": "Legend says",
+     "a": 36.924,
+     "b": 37.565
+    },
+    {
+     "text": "a monk",
+     "a": 37.565,
+     "b": 37.978
+    },
+    {
+     "text": "pulled him",
+     "a": 37.978,
+     "b": 38.573
+    },
+    {
+     "text": "from the river.",
+     "a": 38.573,
+     "b": 39.536
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "text": "Some accounts say the Lateran itself then collapsed.",
+   "a": 39.756,
+   "b": 42.734,
+   "chunks": [
+    {
+     "text": "Some accounts say",
+     "a": 39.756,
+     "b": 40.748
+    },
+    {
+     "text": "the Lateran",
+     "a": 40.748,
+     "b": 41.41
+    },
+    {
+     "text": "itself",
+     "a": 41.41,
+     "b": 41.789
+    },
+    {
+     "text": "then collapsed.",
+     "a": 41.789,
+     "b": 42.734
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "text": "But Rome was outraged.",
+   "a": 43.534,
+   "b": 45.018,
+   "chunks": [
+    {
+     "text": "But Rome",
+     "a": 43.534,
+     "b": 44.097
+    },
+    {
+     "text": "was outraged.",
+     "a": 44.097,
+     "b": 45.018
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "text": "Stephen was deposed, jailed, and strangled that summer.",
+   "a": 45.218,
+   "b": 48.731,
+   "chunks": [
+    {
+     "text": "Stephen was",
+     "a": 45.218,
+     "b": 45.92
+    },
+    {
+     "text": "deposed, jailed,",
+     "a": 45.92,
+     "b": 46.855
+    },
+    {
+     "text": "and strangled",
+     "a": 46.855,
+     "b": 47.878
+    },
+    {
+     "text": "that summer.",
+     "a": 47.878,
+     "b": 48.731
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "text": "Theodore the Second reburied Formosus in Saint Peter's.",
+   "a": 48.951,
+   "b": 52.575,
+   "chunks": [
+    {
+     "text": "Theodore the Second",
+     "a": 48.951,
+     "b": 50.233
+    },
+    {
+     "text": "reburied Formosus",
+     "a": 50.233,
+     "b": 51.348
+    },
+    {
+     "text": "in Saint Peter's.",
+     "a": 51.348,
+     "b": 52.575
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "text": "John the Ninth banned trials of the dead.",
+   "a": 52.775,
+   "b": 55.222,
+   "chunks": [
+    {
+     "text": "John the Ninth",
+     "a": 52.775,
+     "b": 53.622
+    },
+    {
+     "text": "banned trials",
+     "a": 53.622,
+     "b": 54.375
+    },
+    {
+     "text": "of the dead.",
+     "a": 54.375,
+     "b": 55.222
+    }
+   ]
+  },
+  {
+   "id": "p20b",
+   "text": "The verdict was erased, yet history never forgot the Cadaver Synod.",
+   "a": 55.672,
+   "b": 59.966,
+   "chunks": [
+    {
+     "text": "The verdict was erased,",
+     "a": 55.672,
+     "b": 57.381
+    },
+    {
+     "text": "yet history never forgot",
+     "a": 57.381,
+     "b": 58.724
+    },
+    {
+     "text": "the Cadaver Synod.",
+     "a": 58.724,
+     "b": 59.966
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "text": "Follow Wicked Ages for more.",
+   "a": 60.716,
+   "b": 62.968,
+   "chunks": [
+    {
+     "text": "Follow",
+     "a": 60.716,
+     "b": 61.217
+    },
+    {
+     "text": "Wicked Ages",
+     "a": 61.217,
+     "b": 62.092
+    },
+    {
+     "text": "for more.",
+     "a": 62.092,
+     "b": 62.968
+    }
+   ]
+  }
+ ]
+}

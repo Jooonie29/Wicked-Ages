@@ -1,0 +1,116 @@
+{
+  "deacon": {
+    "w": 980,
+    "h": 2291,
+    "body": "cutouts/rig/deacon_body.png",
+    "parts": {
+      "head": {
+        "file": "cutouts/rig/deacon_head.png",
+        "pivot": [
+          0.71,
+          0.155
+        ]
+      },
+      "hands": {
+        "file": "cutouts/rig/deacon_hands.png",
+        "pivot": [
+          0.56,
+          0.335
+        ]
+      }
+    }
+  },
+  "stephen": {
+    "w": 1334,
+    "h": 2420,
+    "body": "cutouts/rig/stephen_body.png",
+    "parts": {
+      "head": {
+        "file": "cutouts/rig/stephen_head.png",
+        "pivot": [
+          0.52,
+          0.215
+        ]
+      },
+      "arm": {
+        "file": "cutouts/rig/stephen_arm.png",
+        "pivot": [
+          0.355,
+          0.325
+        ]
+      }
+    }
+  },
+  "formosus": {
+    "w": 1203,
+    "h": 2173,
+    "body": "cutouts/rig/formosus_body.png",
+    "parts": {
+      "head": {
+        "file": "cutouts/rig/formosus_head.png",
+        "pivot": [
+          0.555,
+          0.225
+        ]
+      }
+    }
+  },
+  "gravediggers": {
+    "w": 1427,
+    "h": 1823,
+    "body": "cutouts/rig/gravediggers_body.png",
+    "parts": {
+      "shovel": {
+        "file": "cutouts/rig/gravediggers_shovel.png",
+        "pivot": [
+          0.452,
+          0.282
+        ]
+      },
+      "crowbar": {
+        "file": "cutouts/rig/gravediggers_crowbar.png",
+        "pivot": [
+          0.638,
+          0.355
+        ]
+      }
+    }
+  },
+  "monk": {
+    "w": 1174,
+    "h": 2127,
+    "body": "cutouts/rig/monk_body.png",
+    "parts": {
+      "head": {
+        "file": "cutouts/rig/monk_head.png",
+        "pivot": [
+          0.29,
+          0.165
+        ]
+      },
+      "lantern": {
+        "file": "cutouts/rig/monk_lantern.png",
+        "pivot": [
+          0.085,
+          0.375
+        ]
+      }
+    }
+  },
+  "hand": {
+    "w": 1203,
+    "h": 2554,
+    "body": "cutouts/rig/hand_base.png",
+    "body_cut": "cutouts/rig/hand_base_cut.png",
+    "parts": {
+      "fingers": {
+        "file": "cutouts/rig/hand_fingers.png",
+        "file_dark": "cutouts/rig/hand_fingers_dark.png",
+        "pivot": [
+          0.46,
+          0.315
+        ]
+      }
+    }
+  }
+}

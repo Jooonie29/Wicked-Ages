@@ -1,0 +1,1487 @@
+{
+ "fps": 30,
+ "W": 1080,
+ "H": 1920,
+ "total": 66.4,
+ "shots": [
+  {
+   "name": "s01_lane",
+   "a": 0.0,
+   "b": 2.0333
+  },
+  {
+   "name": "s02_did",
+   "a": 2.0333,
+   "b": 3.0333
+  },
+  {
+   "name": "s03_year",
+   "a": 3.0333,
+   "b": 6.4667
+  },
+  {
+   "name": "s04_street",
+   "a": 6.4667,
+   "b": 8.2333
+  },
+  {
+   "name": "s05_dance",
+   "a": 8.2333,
+   "b": 9.8
+  },
+  {
+   "name": "s06_bust",
+   "a": 9.8,
+   "b": 14.1
+  },
+  {
+   "name": "s07_dozens",
+   "a": 14.1,
+   "b": 15.9
+  },
+  {
+   "name": "s08_crowd",
+   "a": 15.9,
+   "b": 18.2333
+  },
+  {
+   "name": "s09_doctor",
+   "a": 18.2333,
+   "b": 20.0
+  },
+  {
+   "name": "s10_guildhall",
+   "a": 20.0,
+   "b": 22.2
+  },
+  {
+   "name": "s11_stage",
+   "a": 22.2,
+   "b": 23.8
+  },
+  {
+   "name": "s12_musicians",
+   "a": 23.8,
+   "b": 26.2667
+  },
+  {
+   "name": "s13_spread",
+   "a": 26.2667,
+   "b": 29.7667
+  },
+  {
+   "name": "s14_reverse",
+   "a": 29.7667,
+   "b": 31.6333
+  },
+  {
+   "name": "s15_decree",
+   "a": 31.6333,
+   "b": 34.1667
+  },
+  {
+   "name": "s16_wagon",
+   "a": 34.1667,
+   "b": 35.9
+  },
+  {
+   "name": "s17_map",
+   "a": 35.9,
+   "b": 38.2667
+  },
+  {
+   "name": "s18_shrine",
+   "a": 38.2667,
+   "b": 40.3
+  },
+  {
+   "name": "s19_shoes",
+   "a": 40.3,
+   "b": 41.6667
+  },
+  {
+   "name": "s20_faded",
+   "a": 41.6667,
+   "b": 43.6333
+  },
+  {
+   "name": "s21_death",
+   "a": 43.6333,
+   "b": 46.1667
+  },
+  {
+   "name": "s22_record",
+   "a": 46.1667,
+   "b": 48.5667
+  },
+  {
+   "name": "s23_waller",
+   "a": 48.5667,
+   "b": 51.8333
+  },
+  {
+   "name": "s24_famine",
+   "a": 51.8333,
+   "b": 53.3333
+  },
+  {
+   "name": "s25_curse",
+   "a": 53.3333,
+   "b": 55.5667
+  },
+  {
+   "name": "s26_ergot",
+   "a": 55.5667,
+   "b": 57.9
+  },
+  {
+   "name": "s27_fear",
+   "a": 57.9,
+   "b": 62.1333
+  },
+  {
+   "name": "s28_cta",
+   "a": 62.1333,
+   "b": 66.4
+  }
+ ],
+ "beats": {
+  "dancing0": 0.6,
+  "plague": 1.5,
+  "it": 2.0667,
+  "did": 2.2333,
+  "july": 3.0667,
+  "year": 3.8333,
+  "strasbourg": 5.4,
+  "woman": 6.7333,
+  "stepped": 7.1333,
+  "dance": 9.0667,
+  "later": 9.8333,
+  "troffea": 11.8,
+  "she_danced": 12.8667,
+  "days": 13.4667,
+  "soon": 14.1333,
+  "dozens": 14.6,
+  "joined": 15.1667,
+  "four_hundred": 17.1,
+  "doctors": 18.2667,
+  "hot_blood": 19.2,
+  "council": 20.3667,
+  "guildhalls": 21.3333,
+  "built": 23.2,
+  "stage": 23.5333,
+  "hired": 24.1333,
+  "musicians": 24.4333,
+  "keep": 25.1,
+  "backfired": 27.2667,
+  "spread": 28.9333,
+  "reversed": 30.6333,
+  "course": 31.0333,
+  "public": 31.6667,
+  "banned": 33.3667,
+  "worst": 34.3667,
+  "wagon": 35.5667,
+  "saint1": 36.1333,
+  "shrine": 36.9667,
+  "saverne": 37.5,
+  "given": 39.4,
+  "red_shoes": 39.7333,
+  "crosses": 40.8333,
+  "september": 41.9667,
+  "faded": 42.8,
+  "some_danced": 44.7333,
+  "death": 45.6333,
+  "no_record": 46.2,
+  "confirms": 47.5667,
+  "waller": 49.2,
+  "mass_stress": 50.5333,
+  "famine": 51.8667,
+  "disease": 52.5,
+  "fear_of": 53.7,
+  "curse": 55.0333,
+  "ergot": 55.6,
+  "doubted": 57.0,
+  "perhaps": 57.9333,
+  "never": 59.0,
+  "the_disease": 59.5,
+  "fear": 60.5667,
+  "collapse_box": 61.5333,
+  "follow": 62.1667,
+  "wicked": 62.5333,
+  "for_more": 63.2667,
+  "vo_end": 63.9
+ },
+ "captions": [
+  {
+   "text": "A woman",
+   "a": 6.498,
+   "b": 7.138,
+   "n": 0,
+   "id": "p04.0",
+   "words": [
+    {
+     "w": "A",
+     "a": 6.498,
+     "b": 6.718,
+     "emph": null
+    },
+    {
+     "w": "woman",
+     "a": 6.718,
+     "b": 7.138,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "stepped into the street",
+   "a": 7.138,
+   "b": 8.278,
+   "n": 1,
+   "id": "p04.1",
+   "words": [
+    {
+     "w": "stepped",
+     "a": 7.138,
+     "b": 7.498,
+     "emph": null
+    },
+    {
+     "w": "into",
+     "a": 7.498,
+     "b": 7.738,
+     "emph": null
+    },
+    {
+     "w": "the",
+     "a": 7.738,
+     "b": 7.918,
+     "emph": null
+    },
+    {
+     "w": "street",
+     "a": 7.918,
+     "b": 8.278,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "and began to dance.",
+   "a": 8.278,
+   "b": 9.63,
+   "n": 2,
+   "id": "p04.2+3",
+   "words": [
+    {
+     "w": "and",
+     "a": 8.278,
+     "b": 8.458,
+     "emph": null
+    },
+    {
+     "w": "began",
+     "a": 8.458,
+     "b": 8.818,
+     "emph": null
+    },
+    {
+     "w": "to",
+     "a": 8.818,
+     "b": 9.058,
+     "emph": null
+    },
+    {
+     "w": "dance.",
+     "a": 9.058,
+     "b": 9.63,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "Later accounts",
+   "a": 9.82,
+   "b": 10.66,
+   "n": 3,
+   "id": "p05.0",
+   "words": [
+    {
+     "w": "Later",
+     "a": 9.82,
+     "b": 10.12,
+     "emph": null
+    },
+    {
+     "w": "accounts",
+     "a": 10.12,
+     "b": 10.66,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "call her Frau Troffea.",
+   "a": 10.66,
+   "b": 12.501,
+   "n": 4,
+   "id": "p05.1+2",
+   "words": [
+    {
+     "w": "call",
+     "a": 10.66,
+     "b": 10.96,
+     "emph": null
+    },
+    {
+     "w": "her",
+     "a": 10.96,
+     "b": 11.32,
+     "emph": null
+    },
+    {
+     "w": "Frau",
+     "a": 11.32,
+     "b": 11.8,
+     "emph": null
+    },
+    {
+     "w": "Troffea.",
+     "a": 11.8,
+     "b": 12.501,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "She danced for days.",
+   "a": 12.691,
+   "b": 13.912,
+   "n": 5,
+   "id": "p06.0+1",
+   "words": [
+    {
+     "w": "She",
+     "a": 12.691,
+     "b": 12.871,
+     "emph": null
+    },
+    {
+     "w": "danced",
+     "a": 12.871,
+     "b": 13.291,
+     "emph": null
+    },
+    {
+     "w": "for",
+     "a": 13.291,
+     "b": 13.471,
+     "emph": null
+    },
+    {
+     "w": "days.",
+     "a": 13.471,
+     "b": 13.912,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "Soon, dozens joined her.",
+   "a": 14.132,
+   "b": 15.835,
+   "n": 6,
+   "id": "p07.0+1+2",
+   "words": [
+    {
+     "w": "Soon,",
+     "a": 14.132,
+     "b": 14.392,
+     "emph": null
+    },
+    {
+     "w": "dozens",
+     "a": 14.612,
+     "b": 15.152,
+     "emph": "gold"
+    },
+    {
+     "w": "joined",
+     "a": 15.152,
+     "b": 15.512,
+     "emph": null
+    },
+    {
+     "w": "her.",
+     "a": 15.512,
+     "b": 15.835,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "Some accounts say",
+   "a": 15.947,
+   "b": 16.867,
+   "n": 7,
+   "id": "p08.0",
+   "words": [
+    {
+     "w": "Some",
+     "a": 15.947,
+     "b": 16.247,
+     "emph": null
+    },
+    {
+     "w": "accounts",
+     "a": 16.247,
+     "b": 16.667,
+     "emph": null
+    },
+    {
+     "w": "say",
+     "a": 16.667,
+     "b": 16.867,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "four hundred.",
+   "a": 17.087,
+   "b": 17.796,
+   "n": 8,
+   "id": "p08.1",
+   "words": [
+    {
+     "w": "four",
+     "a": 17.087,
+     "b": 17.747,
+     "emph": "gold"
+    },
+    {
+     "w": "hundred.",
+     "a": 17.747,
+     "b": 17.796,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "Doctors blamed hot blood.",
+   "a": 18.256,
+   "b": 19.96,
+   "n": 9,
+   "id": "p09.0+1",
+   "words": [
+    {
+     "w": "Doctors",
+     "a": 18.256,
+     "b": 18.796,
+     "emph": null
+    },
+    {
+     "w": "blamed",
+     "a": 18.796,
+     "b": 19.216,
+     "emph": null
+    },
+    {
+     "w": "hot",
+     "a": 19.216,
+     "b": 19.456,
+     "emph": "gold"
+    },
+    {
+     "w": "blood.",
+     "a": 19.456,
+     "b": 19.96,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "So the council",
+   "a": 20.033,
+   "b": 20.853,
+   "n": 10,
+   "id": "p10.0",
+   "words": [
+    {
+     "w": "So",
+     "a": 20.033,
+     "b": 20.253,
+     "emph": null
+    },
+    {
+     "w": "the",
+     "a": 20.253,
+     "b": 20.373,
+     "emph": null
+    },
+    {
+     "w": "council",
+     "a": 20.373,
+     "b": 20.853,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "gave them guildhalls.",
+   "a": 20.853,
+   "b": 22.115,
+   "n": 11,
+   "id": "p10.1+2",
+   "words": [
+    {
+     "w": "gave",
+     "a": 20.853,
+     "b": 21.093,
+     "emph": null
+    },
+    {
+     "w": "them",
+     "a": 21.093,
+     "b": 21.333,
+     "emph": null
+    },
+    {
+     "w": "guildhalls.",
+     "a": 21.333,
+     "b": 22.115,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "Chroniclers say",
+   "a": 22.227,
+   "b": 22.947,
+   "n": 12,
+   "id": "p11.0",
+   "words": [
+    {
+     "w": "Chroniclers",
+     "a": 22.227,
+     "b": 22.767,
+     "emph": null
+    },
+    {
+     "w": "say",
+     "a": 22.767,
+     "b": 22.947,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "it built a stage",
+   "a": 22.947,
+   "b": 23.847,
+   "n": 13,
+   "id": "p11.1",
+   "words": [
+    {
+     "w": "it",
+     "a": 22.947,
+     "b": 23.187,
+     "emph": null
+    },
+    {
+     "w": "built",
+     "a": 23.187,
+     "b": 23.367,
+     "emph": null
+    },
+    {
+     "w": "a",
+     "a": 23.367,
+     "b": 23.547,
+     "emph": null
+    },
+    {
+     "w": "stage",
+     "a": 23.547,
+     "b": 23.847,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "and hired musicians",
+   "a": 23.847,
+   "b": 24.987,
+   "n": 14,
+   "id": "p11.2+3",
+   "words": [
+    {
+     "w": "and",
+     "a": 23.847,
+     "b": 24.147,
+     "emph": null
+    },
+    {
+     "w": "hired",
+     "a": 24.147,
+     "b": 24.447,
+     "emph": null
+    },
+    {
+     "w": "musicians",
+     "a": 24.447,
+     "b": 24.987,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "to keep them dancing.",
+   "a": 24.987,
+   "b": 26.066,
+   "n": 15,
+   "id": "p11.4+5",
+   "words": [
+    {
+     "w": "to",
+     "a": 24.987,
+     "b": 25.107,
+     "emph": null
+    },
+    {
+     "w": "keep",
+     "a": 25.107,
+     "b": 25.287,
+     "emph": null
+    },
+    {
+     "w": "them",
+     "a": 25.287,
+     "b": 25.527,
+     "emph": null
+    },
+    {
+     "w": "dancing.",
+     "a": 25.527,
+     "b": 26.066,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "Historians say it backfired.",
+   "a": 26.316,
+   "b": 28.038,
+   "n": 16,
+   "id": "p12.0+1",
+   "words": [
+    {
+     "w": "Historians",
+     "a": 26.316,
+     "b": 26.916,
+     "emph": null
+    },
+    {
+     "w": "say",
+     "a": 26.916,
+     "b": 27.036,
+     "emph": null
+    },
+    {
+     "w": "it",
+     "a": 27.036,
+     "b": 27.276,
+     "emph": null
+    },
+    {
+     "w": "backfired.",
+     "a": 27.276,
+     "b": 28.038,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "The dancing spread.",
+   "a": 28.15,
+   "b": 29.532,
+   "n": 17,
+   "id": "p13.0+1",
+   "words": [
+    {
+     "w": "The",
+     "a": 28.15,
+     "b": 28.39,
+     "emph": null
+    },
+    {
+     "w": "dancing",
+     "a": 28.39,
+     "b": 28.93,
+     "emph": null
+    },
+    {
+     "w": "spread.",
+     "a": 28.93,
+     "b": 29.532,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "So the council reversed course.",
+   "a": 29.802,
+   "b": 31.564,
+   "n": 18,
+   "id": "p14.0+1+2",
+   "words": [
+    {
+     "w": "So",
+     "a": 29.802,
+     "b": 29.962,
+     "emph": null
+    },
+    {
+     "w": "the",
+     "a": 29.962,
+     "b": 30.082,
+     "emph": null
+    },
+    {
+     "w": "council",
+     "a": 30.082,
+     "b": 30.622,
+     "emph": null
+    },
+    {
+     "w": "reversed",
+     "a": 30.622,
+     "b": 31.042,
+     "emph": "gold"
+    },
+    {
+     "w": "course.",
+     "a": 31.042,
+     "b": 31.564,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "Public dancing",
+   "a": 31.676,
+   "b": 32.456,
+   "n": 19,
+   "id": "p15.0",
+   "words": [
+    {
+     "w": "Public",
+     "a": 31.676,
+     "b": 32.036,
+     "emph": null
+    },
+    {
+     "w": "dancing",
+     "a": 32.036,
+     "b": 32.456,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "and music were banned.",
+   "a": 32.456,
+   "b": 33.921,
+   "n": 20,
+   "id": "p15.1+2",
+   "words": [
+    {
+     "w": "and",
+     "a": 32.456,
+     "b": 32.696,
+     "emph": null
+    },
+    {
+     "w": "music",
+     "a": 32.696,
+     "b": 33.116,
+     "emph": null
+    },
+    {
+     "w": "were",
+     "a": 33.116,
+     "b": 33.356,
+     "emph": null
+    },
+    {
+     "w": "banned.",
+     "a": 33.356,
+     "b": 33.921,
+     "emph": "red"
+    }
+   ]
+  },
+  {
+   "text": "The worst cases went by wagon",
+   "a": 34.201,
+   "b": 35.941,
+   "n": 21,
+   "id": "p16.0+1",
+   "words": [
+    {
+     "w": "The",
+     "a": 34.201,
+     "b": 34.381,
+     "emph": null
+    },
+    {
+     "w": "worst",
+     "a": 34.381,
+     "b": 34.621,
+     "emph": null
+    },
+    {
+     "w": "cases",
+     "a": 34.621,
+     "b": 35.101,
+     "emph": null
+    },
+    {
+     "w": "went",
+     "a": 35.101,
+     "b": 35.341,
+     "emph": null
+    },
+    {
+     "w": "by",
+     "a": 35.341,
+     "b": 35.581,
+     "emph": null
+    },
+    {
+     "w": "wagon",
+     "a": 35.581,
+     "b": 35.941,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "to Saint Vitus's shrine at Saverne.",
+   "a": 35.941,
+   "b": 38.1,
+   "n": 22,
+   "id": "p16.2+3",
+   "words": [
+    {
+     "w": "to",
+     "a": 35.941,
+     "b": 36.121,
+     "emph": null
+    },
+    {
+     "w": "Saint",
+     "a": 36.121,
+     "b": 36.421,
+     "emph": null
+    },
+    {
+     "w": "Vitus's",
+     "a": 36.421,
+     "b": 36.741,
+     "emph": null
+    },
+    {
+     "w": "shrine",
+     "a": 36.961,
+     "b": 37.261,
+     "emph": null
+    },
+    {
+     "w": "at",
+     "a": 37.261,
+     "b": 37.501,
+     "emph": null
+    },
+    {
+     "w": "Saverne.",
+     "a": 37.501,
+     "b": 38.1,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "Chroniclers say",
+   "a": 38.308,
+   "b": 39.088,
+   "n": 23,
+   "id": "p17.0",
+   "words": [
+    {
+     "w": "Chroniclers",
+     "a": 38.308,
+     "b": 38.908,
+     "emph": null
+    },
+    {
+     "w": "say",
+     "a": 38.908,
+     "b": 39.088,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "they were given red shoes",
+   "a": 39.088,
+   "b": 40.348,
+   "n": 24,
+   "id": "p17.1+2",
+   "words": [
+    {
+     "w": "they",
+     "a": 39.088,
+     "b": 39.208,
+     "emph": null
+    },
+    {
+     "w": "were",
+     "a": 39.208,
+     "b": 39.388,
+     "emph": null
+    },
+    {
+     "w": "given",
+     "a": 39.388,
+     "b": 39.748,
+     "emph": null
+    },
+    {
+     "w": "red",
+     "a": 39.748,
+     "b": 39.988,
+     "emph": "red"
+    },
+    {
+     "w": "shoes",
+     "a": 39.988,
+     "b": 40.348,
+     "emph": "red"
+    }
+   ]
+  },
+  {
+   "text": "and little crosses.",
+   "a": 40.348,
+   "b": 41.497,
+   "n": 25,
+   "id": "p17.3+4",
+   "words": [
+    {
+     "w": "and",
+     "a": 40.348,
+     "b": 40.588,
+     "emph": null
+    },
+    {
+     "w": "little",
+     "a": 40.588,
+     "b": 40.828,
+     "emph": null
+    },
+    {
+     "w": "crosses.",
+     "a": 40.828,
+     "b": 41.497,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "By September, it faded.",
+   "a": 41.716,
+   "b": 43.265,
+   "n": 26,
+   "id": "p18.0+1",
+   "words": [
+    {
+     "w": "By",
+     "a": 41.716,
+     "b": 41.956,
+     "emph": null
+    },
+    {
+     "w": "September,",
+     "a": 41.956,
+     "b": 42.396,
+     "emph": null
+    },
+    {
+     "w": "it",
+     "a": 42.496,
+     "b": 42.796,
+     "emph": null
+    },
+    {
+     "w": "faded.",
+     "a": 42.796,
+     "b": 43.265,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "Later accounts say",
+   "a": 43.665,
+   "b": 44.745,
+   "n": 27,
+   "id": "p19.0",
+   "words": [
+    {
+     "w": "Later",
+     "a": 43.665,
+     "b": 44.025,
+     "emph": null
+    },
+    {
+     "w": "accounts",
+     "a": 44.025,
+     "b": 44.445,
+     "emph": null
+    },
+    {
+     "w": "say",
+     "a": 44.445,
+     "b": 44.745,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "some danced to death.",
+   "a": 44.745,
+   "b": 46.073,
+   "n": 28,
+   "id": "p19.1+2",
+   "words": [
+    {
+     "w": "some",
+     "a": 44.745,
+     "b": 45.105,
+     "emph": null
+    },
+    {
+     "w": "danced",
+     "a": 45.105,
+     "b": 45.465,
+     "emph": null
+    },
+    {
+     "w": "to",
+     "a": 45.465,
+     "b": 45.645,
+     "emph": null
+    },
+    {
+     "w": "death.",
+     "a": 45.645,
+     "b": 46.073,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "No record",
+   "a": 46.185,
+   "b": 46.845,
+   "n": 29,
+   "id": "p20.0",
+   "words": [
+    {
+     "w": "No",
+     "a": 46.185,
+     "b": 46.425,
+     "emph": "gold"
+    },
+    {
+     "w": "record",
+     "a": 46.425,
+     "b": 46.845,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "from that year confirms it.",
+   "a": 46.845,
+   "b": 48.332,
+   "n": 30,
+   "id": "p20.1+2",
+   "words": [
+    {
+     "w": "from",
+     "a": 46.845,
+     "b": 46.965,
+     "emph": null
+    },
+    {
+     "w": "that",
+     "a": 46.965,
+     "b": 47.205,
+     "emph": null
+    },
+    {
+     "w": "year",
+     "a": 47.205,
+     "b": 47.565,
+     "emph": null
+    },
+    {
+     "w": "confirms",
+     "a": 47.565,
+     "b": 47.985,
+     "emph": null
+    },
+    {
+     "w": "it.",
+     "a": 47.985,
+     "b": 48.332,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "Historian John Waller",
+   "a": 48.613,
+   "b": 49.993,
+   "n": 31,
+   "id": "p21.0+1",
+   "words": [
+    {
+     "w": "Historian",
+     "a": 48.613,
+     "b": 49.213,
+     "emph": null
+    },
+    {
+     "w": "John",
+     "a": 49.213,
+     "b": 49.573,
+     "emph": null
+    },
+    {
+     "w": "Waller",
+     "a": 49.573,
+     "b": 49.993,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "points to mass stress:",
+   "a": 49.993,
+   "b": 51.333,
+   "n": 32,
+   "id": "p21.2+3",
+   "words": [
+    {
+     "w": "points",
+     "a": 49.993,
+     "b": 50.293,
+     "emph": null
+    },
+    {
+     "w": "to",
+     "a": 50.293,
+     "b": 50.533,
+     "emph": null
+    },
+    {
+     "w": "mass",
+     "a": 50.533,
+     "b": 50.893,
+     "emph": "gold"
+    },
+    {
+     "w": "stress:",
+     "a": 50.893,
+     "b": 51.333,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "famine,",
+   "a": 51.853,
+   "b": 52.293,
+   "n": 33,
+   "id": "p21.4",
+   "words": [
+    {
+     "w": "famine,",
+     "a": 51.853,
+     "b": 52.293,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "disease,",
+   "a": 52.513,
+   "b": 53.073,
+   "n": 34,
+   "id": "p21.5",
+   "words": [
+    {
+     "w": "disease,",
+     "a": 52.513,
+     "b": 53.073,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "and fear of Saint Vitus's curse.",
+   "a": 53.353,
+   "b": 55.493,
+   "n": 35,
+   "id": "p21.6+7",
+   "words": [
+    {
+     "w": "and",
+     "a": 53.353,
+     "b": 53.713,
+     "emph": null
+    },
+    {
+     "w": "fear",
+     "a": 53.713,
+     "b": 53.953,
+     "emph": null
+    },
+    {
+     "w": "of",
+     "a": 53.953,
+     "b": 54.133,
+     "emph": null
+    },
+    {
+     "w": "Saint",
+     "a": 54.133,
+     "b": 54.333,
+     "emph": null
+    },
+    {
+     "w": "Vitus's",
+     "a": 54.493,
+     "b": 54.813,
+     "emph": null
+    },
+    {
+     "w": "curse.",
+     "a": 55.033,
+     "b": 55.493,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "Ergot poisoning is doubted.",
+   "a": 55.605,
+   "b": 57.56,
+   "n": 36,
+   "id": "p22.0+1",
+   "words": [
+    {
+     "w": "Ergot",
+     "a": 55.605,
+     "b": 56.145,
+     "emph": null
+    },
+    {
+     "w": "poisoning",
+     "a": 56.145,
+     "b": 56.685,
+     "emph": null
+    },
+    {
+     "w": "is",
+     "a": 56.685,
+     "b": 56.985,
+     "emph": null
+    },
+    {
+     "w": "doubted.",
+     "a": 56.985,
+     "b": 57.56,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "Perhaps dancing",
+   "a": 57.93,
+   "b": 58.83,
+   "n": 37,
+   "id": "p23.0",
+   "words": [
+    {
+     "w": "Perhaps",
+     "a": 57.93,
+     "b": 58.41,
+     "emph": null
+    },
+    {
+     "w": "dancing",
+     "a": 58.41,
+     "b": 58.83,
+     "emph": "gold"
+    }
+   ]
+  },
+  {
+   "text": "was never the disease.",
+   "a": 58.83,
+   "b": 60.57,
+   "n": 38,
+   "id": "p23.1+2",
+   "words": [
+    {
+     "w": "was",
+     "a": 58.83,
+     "b": 59.01,
+     "emph": null
+    },
+    {
+     "w": "never",
+     "a": 59.01,
+     "b": 59.31,
+     "emph": null
+    },
+    {
+     "w": "the",
+     "a": 59.31,
+     "b": 59.49,
+     "emph": null
+    },
+    {
+     "w": "disease.",
+     "a": 59.49,
+     "b": 60.57,
+     "emph": null
+    }
+   ]
+  },
+  {
+   "text": "Fear was.",
+   "a": 60.57,
+   "b": 61.377,
+   "n": 39,
+   "id": "p23.3",
+   "words": [
+    {
+     "w": "Fear",
+     "a": 60.57,
+     "b": 60.93,
+     "emph": "red"
+    },
+    {
+     "w": "was.",
+     "a": 60.93,
+     "b": 61.377,
+     "emph": null
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "file": "audio/vo.wav",
+  "dur": 64.208
+ },
+ "titleWords": {
+  "p01": [
+   {
+    "w": "Could",
+    "a": 0.29,
+    "b": 0.59
+   },
+   {
+    "w": "dancing",
+    "a": 0.59,
+    "b": 1.07
+   },
+   {
+    "w": "become",
+    "a": 1.07,
+    "b": 1.25
+   },
+   {
+    "w": "a",
+    "a": 1.25,
+    "b": 1.49
+   },
+   {
+    "w": "plague?",
+    "a": 1.49,
+    "b": 1.981
+   }
+  ],
+  "p02": [
+   {
+    "w": "It",
+    "a": 2.071,
+    "b": 2.231
+   },
+   {
+    "w": "did.",
+    "a": 2.231,
+    "b": 2.712
+   }
+  ],
+  "p03": [
+   {
+    "w": "July,",
+    "a": 3.052,
+    "b": 3.672
+   },
+   {
+    "w": "1518.",
+    "a": 3.832,
+    "b": 4.812
+   },
+   {
+    "w": "Strasbourg.",
+    "a": 5.392,
+    "b": 6.318
+   }
+  ],
+  "p24": [
+   {
+    "w": "Follow",
+    "a": 62.177,
+    "b": 62.537
+   },
+   {
+    "w": "Wicked",
+    "a": 62.537,
+    "b": 62.897
+   },
+   {
+    "w": "Ages",
+    "a": 62.897,
+    "b": 63.257
+   },
+   {
+    "w": "for",
+    "a": 63.257,
+    "b": 63.497
+   },
+   {
+    "w": "more.",
+    "a": 63.497,
+    "b": 63.908
+   }
+  ]
+ }
+}

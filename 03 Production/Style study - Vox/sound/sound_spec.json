@@ -1,0 +1,3544 @@
+{
+ "meta": {
+  "generated": "2026-11-25",
+  "by": "Opus 5.5 sound measurement (code), verified against spectrograms",
+  "inputs": "ref1-3 stems, sfx clips, breakdowns, Neon notes",
+  "scripts": "/private/tmp/opus-sound/{analyze.py,music.py,v2/*.py} (scratch)",
+  "plots": [
+   "levels_timeline.png",
+   "music_tempo_acf.png",
+   "voice_spectrum_pitch.png",
+   "av_sync.png",
+   "spectrograms/ref<N>_page<k>.png"
+  ]
+ },
+ "refs": {
+  "1": {
+   "topic": "Hedy Lamarr",
+   "duration_s": 31.975,
+   "codec": "AAC-LC 44.1 kHz stereo 64 kbps",
+   "loudness": {
+    "integrated_lufs": -14.2,
+    "lra_lu": 1.9,
+    "true_peak_dbtp_ffmpeg": -0.4,
+    "sample_peak_dbfs": -0.4,
+    "short_term_lufs": {
+     "min": -15.6,
+     "max": -12.7,
+     "p10": -15.0,
+     "p95": -13.2
+    },
+    "first_0p3s_lufs": -11.8,
+    "last_0p3s_lufs": -18.7
+   },
+   "stereo": {
+    "lr_correlation": 0.9255,
+    "side_minus_mid_db": -14.1,
+    "l_minus_r_db": -0.07,
+    "voice_stem_side_minus_mid_db": -23.6,
+    "music_stem_side_minus_mid_db": -3.1
+   },
+   "balance": {
+    "voice_momentary_median_lufs_speaking": -14.6,
+    "music_momentary_median_lufs_speaking": -31.1,
+    "voice_minus_music_lu": 16.5,
+    "music_vs_voice_level_correlation": -0.072,
+    "ducking": "none measurable: the bed stays flat through pauses; level rises in gaps come from SFX bleeding into the music stem",
+    "sfx_peak100ms_re_voice_median_lu": {
+     "median": -12.4,
+     "p10_p90": [
+      -23.4,
+      -7.6
+     ]
+    }
+   },
+   "voice": {
+    "n_words": 83,
+    "wpm_overall": 156.8,
+    "wpm_narration": 163.2,
+    "wpm_cta": 118.4,
+    "articulation_syll_per_s": 5.43,
+    "pause_sentence_s": {
+     "n": 7,
+     "median": 0.22,
+     "min": 0.0,
+     "max": 0.517
+    },
+    "pause_phrase_s": {
+     "n": 6,
+     "median": 0.23,
+     "min": 0.181,
+     "max": 0.38
+    },
+    "pitch_hz": {
+     "median": 194.9,
+     "p5": 146.9,
+     "p95": 284.3,
+     "range_p5_p95_semitones": 11.4,
+     "stdev_semitones": 3.43,
+     "voiced_frames": 2635
+    },
+    "spectrum": {
+     "band_db_re_300_3k": {
+      "sub_<60": -41.6,
+      "60-100": -39.6,
+      "100-200": -1.0,
+      "200-500": -0.1,
+      "500-1k": -5.1,
+      "1-2k": -5.6,
+      "2-4k": -9.3,
+      "4-6k": -15.8,
+      "6-10k": -18.4,
+      "10-14k": -24.9,
+      "14-20k": -35.6
+     },
+     "octave_tilt_db_per_oct_500_8k": -3.19,
+     "lowcut_minus6db_hz": 134.6,
+     "lowcut_minus20db_hz": 118.4,
+     "hf_extent_hz_at_minus40db": 21759.0,
+     "spectral_centroid_hz": 640.0
+    },
+    "dynamics": {
+     "crest_factor_db_speech": 14.6,
+     "crest_factor_db_p999": 12.1,
+     "rms50ms_p95_minus_p10_db": 17.1,
+     "rms50ms_p95_minus_p50_db": 4.8,
+     "word_peak_db_stdev": 1.59,
+     "voice_momentary_lufs_p10_p90": [
+      -15.4,
+      -11.9
+     ]
+    },
+    "sibilance": {
+     "sibilant_frames_ratio": 0.11,
+     "sibilant_frame_level_minus_vowel_frame_level_db": -11.0,
+     "max_sib_minus_body_db": 36.4
+    },
+    "tail_t20_median_s": 0.15,
+    "gap_floor_minus_speech_db": -20.0
+   },
+   "transcript_words": [
+    {
+     "w": "Everyone",
+     "t0": 0.0,
+     "t1": 0.3
+    },
+    {
+     "w": "remembered",
+     "t0": 0.3,
+     "t1": 0.86
+    },
+    {
+     "w": "her",
+     "t0": 0.86,
+     "t1": 1.06
+    },
+    {
+     "w": "beauty.",
+     "t0": 1.06,
+     "t1": 1.4
+    },
+    {
+     "w": "Almost",
+     "t0": 1.62,
+     "t1": 1.88
+    },
+    {
+     "w": "no",
+     "t0": 1.88,
+     "t1": 2.22
+    },
+    {
+     "w": "one",
+     "t0": 2.22,
+     "t1": 2.42
+    },
+    {
+     "w": "realized",
+     "t0": 2.42,
+     "t1": 2.82
+    },
+    {
+     "w": "she",
+     "t0": 2.82,
+     "t1": 3.12
+    },
+    {
+     "w": "helped",
+     "t0": 3.12,
+     "t1": 3.36
+    },
+    {
+     "w": "create",
+     "t0": 3.36,
+     "t1": 3.64
+    },
+    {
+     "w": "the",
+     "t0": 3.64,
+     "t1": 3.82
+    },
+    {
+     "w": "technology",
+     "t0": 3.82,
+     "t1": 4.4
+    },
+    {
+     "w": "behind",
+     "t0": 4.4,
+     "t1": 4.74
+    },
+    {
+     "w": "your",
+     "t0": 4.74,
+     "t1": 4.98
+    },
+    {
+     "w": "Wi-Fi.",
+     "t0": 4.98,
+     "t1": 5.42
+    },
+    {
+     "w": "During",
+     "t0": 5.7,
+     "t1": 5.98
+    },
+    {
+     "w": "World",
+     "t0": 5.98,
+     "t1": 6.22
+    },
+    {
+     "w": "War",
+     "t0": 6.22,
+     "t1": 6.42
+    },
+    {
+     "w": "II,",
+     "t0": 6.42,
+     "t1": 6.74
+    },
+    {
+     "w": "actress",
+     "t0": 7.04,
+     "t1": 7.34
+    },
+    {
+     "w": "Hedy",
+     "t0": 7.34,
+     "t1": 7.6
+    },
+    {
+     "w": "Lamarr",
+     "t0": 7.6,
+     "t1": 8.06
+    },
+    {
+     "w": "wasn't",
+     "t0": 8.06,
+     "t1": 8.64
+    },
+    {
+     "w": "just",
+     "t0": 8.64,
+     "t1": 8.84
+    },
+    {
+     "w": "making",
+     "t0": 8.84,
+     "t1": 9.12
+    },
+    {
+     "w": "films.",
+     "t0": 9.12,
+     "t1": 9.64
+    },
+    {
+     "w": "She",
+     "t0": 9.82,
+     "t1": 10.06
+    },
+    {
+     "w": "designed",
+     "t0": 10.06,
+     "t1": 10.46
+    },
+    {
+     "w": "a",
+     "t0": 10.46,
+     "t1": 10.62
+    },
+    {
+     "w": "communication",
+     "t0": 10.62,
+     "t1": 11.12
+    },
+    {
+     "w": "system",
+     "t0": 11.12,
+     "t1": 11.7
+    },
+    {
+     "w": "that",
+     "t0": 11.7,
+     "t1": 12.08
+    },
+    {
+     "w": "could",
+     "t0": 12.08,
+     "t1": 12.26
+    },
+    {
+     "w": "stop",
+     "t0": 12.26,
+     "t1": 12.62
+    },
+    {
+     "w": "enemy",
+     "t0": 12.62,
+     "t1": 12.92
+    },
+    {
+     "w": "forces",
+     "t0": 12.92,
+     "t1": 13.38
+    },
+    {
+     "w": "from",
+     "t0": 13.38,
+     "t1": 13.7
+    },
+    {
+     "w": "jamming",
+     "t0": 13.7,
+     "t1": 14.18
+    },
+    {
+     "w": "torpedoes.",
+     "t0": 14.18,
+     "t1": 14.98
+    },
+    {
+     "w": "The",
+     "t0": 15.13,
+     "t1": 15.22
+    },
+    {
+     "w": "military",
+     "t0": 15.22,
+     "t1": 15.56
+    },
+    {
+     "w": "ignored",
+     "t0": 15.56,
+     "t1": 16.08
+    },
+    {
+     "w": "her",
+     "t0": 16.08,
+     "t1": 16.28
+    },
+    {
+     "w": "idea.",
+     "t0": 16.28,
+     "t1": 16.62
+    },
+    {
+     "w": "Years",
+     "t0": 16.98,
+     "t1": 17.2
+    },
+    {
+     "w": "later,",
+     "t0": 17.2,
+     "t1": 17.54
+    },
+    {
+     "w": "the",
+     "t0": 17.76,
+     "t1": 17.86
+    },
+    {
+     "w": "same",
+     "t0": 17.86,
+     "t1": 18.12
+    },
+    {
+     "w": "concept",
+     "t0": 18.12,
+     "t1": 18.68
+    },
+    {
+     "w": "became",
+     "t0": 18.68,
+     "t1": 19.04
+    },
+    {
+     "w": "the",
+     "t0": 19.04,
+     "t1": 19.22
+    },
+    {
+     "w": "foundation",
+     "t0": 19.22,
+     "t1": 19.64
+    },
+    {
+     "w": "for",
+     "t0": 19.64,
+     "t1": 19.94
+    },
+    {
+     "w": "technologies",
+     "t0": 19.94,
+     "t1": 20.52
+    },
+    {
+     "w": "like",
+     "t0": 20.52,
+     "t1": 20.9
+    },
+    {
+     "w": "Wi-Fi,",
+     "t0": 20.9,
+     "t1": 21.46
+    },
+    {
+     "w": "Bluetooth,",
+     "t0": 21.64,
+     "t1": 21.96
+    },
+    {
+     "w": "and",
+     "t0": 22.34,
+     "t1": 22.44
+    },
+    {
+     "w": "GPS.",
+     "t0": 22.44,
+     "t1": 22.82
+    },
+    {
+     "w": "The",
+     "t0": 23.34,
+     "t1": 23.44
+    },
+    {
+     "w": "world",
+     "t0": 23.44,
+     "t1": 23.7
+    },
+    {
+     "w": "remembered",
+     "t0": 23.7,
+     "t1": 24.14
+    },
+    {
+     "w": "her",
+     "t0": 24.14,
+     "t1": 24.32
+    },
+    {
+     "w": "for",
+     "t0": 24.32,
+     "t1": 24.5
+    },
+    {
+     "w": "her",
+     "t0": 24.5,
+     "t1": 24.62
+    },
+    {
+     "w": "beauty,",
+     "t0": 24.62,
+     "t1": 24.98
+    },
+    {
+     "w": "but",
+     "t0": 25.18,
+     "t1": 25.3
+    },
+    {
+     "w": "history",
+     "t0": 25.3,
+     "t1": 25.72
+    },
+    {
+     "w": "remembers",
+     "t0": 25.72,
+     "t1": 26.16
+    },
+    {
+     "w": "her",
+     "t0": 26.16,
+     "t1": 26.42
+    },
+    {
+     "w": "for",
+     "t0": 26.42,
+     "t1": 26.66
+    },
+    {
+     "w": "her",
+     "t0": 26.66,
+     "t1": 26.82
+    },
+    {
+     "w": "brain.",
+     "t0": 26.82,
+     "t1": 27.2
+    },
+    {
+     "w": "Editors,",
+     "t0": 27.4,
+     "t1": 27.94
+    },
+    {
+     "w": "grab",
+     "t0": 28.18,
+     "t1": 28.36
+    },
+    {
+     "w": "the",
+     "t0": 28.36,
+     "t1": 28.56
+    },
+    {
+     "w": "After",
+     "t0": 28.56,
+     "t1": 28.82
+    },
+    {
+     "w": "Effects",
+     "t0": 28.82,
+     "t1": 29.16
+    },
+    {
+     "w": "project",
+     "t0": 29.16,
+     "t1": 29.62
+    },
+    {
+     "w": "file",
+     "t0": 29.62,
+     "t1": 30.12
+    },
+    {
+     "w": "on",
+     "t0": 30.12,
+     "t1": 30.42
+    },
+    {
+     "w": "earnedits.com.",
+     "t0": 30.42,
+     "t1": 31.76
+    }
+   ],
+   "music": {
+    "tempo_bpm": "no stable pulse; local periodicities 0.267 s (arpeggio note rate) and 0.64 s (~94 BPM); 94-95 BPM is the best quarter-note candidate",
+    "tool_claim_89_1": "not supported (no autocorrelation peak at 0.673 s)",
+    "neon_claim_92_96": "consistent with the 0.64 s periodicity",
+    "key": "A minor / C major (diatonic, white-key set; F natural > F#, Bb absent)",
+    "tool_claim_F_major": "rejected (needs Bb; Bb is the weakest chroma bin)",
+    "chords_1s": "A Em Em Em C C C F Am Am Am Am Am Em Em Em Em C C C Am A Am Am Am Em Em C C Am F F",
+    "genre": "ambient-cinematic underscore: legato plucked/felt-piano arpeggio, pads, light strings",
+    "bed_level_lufs_speaking": -31.1
+   },
+   "sfx_verified": [
+    {
+     "t_onset": 0.499,
+     "t_peak": 0.619,
+     "frame": 15,
+     "dur_s": 0.319,
+     "type": "low whoosh / sub swell",
+     "visual_event": "EVERYONE type-on card, into first cut 0.67",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -24.8,
+     "re_voice_peak_db": -11.3,
+     "centroid_hz": 241,
+     "nearest_vis_change_t": 0.467,
+     "onset_lead_frames_vs_vis": -1.0,
+     "peak_lag_frames_vs_vis": 4.6,
+     "nearest_cut_t": 0.667,
+     "onset_lead_frames_vs_cut": 5.0,
+     "peak_lufs_100ms": -27.0,
+     "re_voice_lu": -12.4
+    },
+    {
+     "t_onset": 1.018,
+     "t_peak": 1.058,
+     "frame": 31,
+     "dur_s": 0.06,
+     "type": "tick (cut click)",
+     "visual_event": "cut 1.07 to red-carpet cut-out",
+     "confidence": "high",
+     "peak_rms50_dbfs": -28.2,
+     "re_voice_peak_db": -14.7,
+     "centroid_hz": 2009,
+     "nearest_vis_change_t": 1.067,
+     "onset_lead_frames_vs_vis": 1.5,
+     "peak_lag_frames_vs_vis": -0.3,
+     "nearest_cut_t": 1.067,
+     "onset_lead_frames_vs_cut": 1.5,
+     "peak_lufs_100ms": -29.1,
+     "re_voice_lu": -14.5
+    },
+    {
+     "t_onset": 1.532,
+     "t_peak": 1.556,
+     "frame": 46,
+     "dur_s": 0.05,
+     "type": "tick (cut click)",
+     "visual_event": "whip-pan cut 1.57 to silhouette crowd",
+     "confidence": "high",
+     "peak_rms50_dbfs": -39.6,
+     "re_voice_peak_db": -26.1,
+     "centroid_hz": 2544,
+     "nearest_vis_change_t": 1.567,
+     "onset_lead_frames_vs_vis": 1.0,
+     "peak_lag_frames_vs_vis": -0.3,
+     "nearest_cut_t": 1.567,
+     "onset_lead_frames_vs_cut": 1.0,
+     "peak_lufs_100ms": -40.6,
+     "re_voice_lu": -26.0
+    },
+    {
+     "t_onset": 2.195,
+     "t_peak": 2.22,
+     "frame": 66,
+     "dur_s": 0.06,
+     "type": "soft pop",
+     "visual_event": "word 'realize' reveal",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -23.2,
+     "re_voice_peak_db": -9.7,
+     "centroid_hz": 265,
+     "nearest_vis_change_t": 2.167,
+     "onset_lead_frames_vs_vis": -0.8,
+     "peak_lag_frames_vs_vis": 1.6,
+     "nearest_cut_t": 1.567,
+     "onset_lead_frames_vs_cut": -18.8,
+     "peak_lufs_100ms": -32.3,
+     "re_voice_lu": -17.7
+    },
+    {
+     "t_onset": 3.268,
+     "t_peak": 3.288,
+     "frame": 98,
+     "dur_s": 0.075,
+     "type": "typing train x6 (3.27-4.00)",
+     "visual_event": "typed caption 'SHE HELPED CREATE THE TECHNOLOGY'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -37.3,
+     "re_voice_peak_db": -23.8,
+     "centroid_hz": 1537,
+     "nearest_vis_change_t": 3.333,
+     "onset_lead_frames_vs_vis": 2.0,
+     "peak_lag_frames_vs_vis": -1.4,
+     "nearest_cut_t": 3.867,
+     "onset_lead_frames_vs_cut": 18.0,
+     "peak_lufs_100ms": -35.3,
+     "re_voice_lu": -20.7
+    },
+    {
+     "t_onset": 4.415,
+     "t_peak": 4.839,
+     "frame": 132,
+     "dur_s": 0.539,
+     "type": "whoosh (0.5-0.7 s, low)",
+     "visual_event": "Wi-Fi router slides up, cut 4.67",
+     "confidence": "high",
+     "peak_rms50_dbfs": -20.6,
+     "re_voice_peak_db": -7.1,
+     "centroid_hz": 108,
+     "nearest_vis_change_t": 4.367,
+     "onset_lead_frames_vs_vis": -1.4,
+     "peak_lag_frames_vs_vis": 14.2,
+     "nearest_cut_t": 4.667,
+     "onset_lead_frames_vs_cut": 7.6,
+     "peak_lufs_100ms": -25.6,
+     "re_voice_lu": -11.0
+    },
+    {
+     "t_onset": 6.091,
+     "t_peak": 6.121,
+     "frame": 183,
+     "dur_s": 0.055,
+     "type": "tick x2 (6.09, 6.24)",
+     "visual_event": "archival WWII footage cut 6.17",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -27.5,
+     "re_voice_peak_db": -14.0,
+     "centroid_hz": 6435,
+     "nearest_vis_change_t": 6.067,
+     "onset_lead_frames_vs_vis": -0.7,
+     "peak_lag_frames_vs_vis": 1.6,
+     "nearest_cut_t": 6.167,
+     "onset_lead_frames_vs_cut": 2.3,
+     "peak_lufs_100ms": -24.8,
+     "re_voice_lu": -10.2
+    },
+    {
+     "t_onset": 6.8,
+     "t_peak": 6.874,
+     "frame": 204,
+     "dur_s": 0.11,
+     "type": "short swish",
+     "visual_event": "cut 6.97",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -31.4,
+     "re_voice_peak_db": -17.9,
+     "centroid_hz": 4453,
+     "nearest_vis_change_t": 6.767,
+     "onset_lead_frames_vs_vis": -1.0,
+     "peak_lag_frames_vs_vis": 3.2,
+     "nearest_cut_t": 6.967,
+     "onset_lead_frames_vs_cut": 5.0,
+     "peak_lufs_100ms": -31.1,
+     "re_voice_lu": -16.5
+    },
+    {
+     "t_onset": 8.346,
+     "t_peak": 8.366,
+     "frame": 250,
+     "dur_s": 0.045,
+     "type": "typing/key clicks x5 (8.35-9.25)",
+     "visual_event": "word cards wasn't / Just / Making / Films",
+     "confidence": "high",
+     "peak_rms50_dbfs": -27.0,
+     "re_voice_peak_db": -13.5,
+     "centroid_hz": 5890,
+     "nearest_vis_change_t": 8.333,
+     "onset_lead_frames_vs_vis": -0.4,
+     "peak_lag_frames_vs_vis": 1.0,
+     "nearest_cut_t": 8.267,
+     "onset_lead_frames_vs_cut": -2.4,
+     "peak_lufs_100ms": -26.8,
+     "re_voice_lu": -12.2
+    },
+    {
+     "t_onset": 9.703,
+     "t_peak": 10.122,
+     "frame": 291,
+     "dur_s": 0.858,
+     "type": "low whoosh 0.9 s",
+     "visual_event": "radio tower slides in",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -11.7,
+     "re_voice_peak_db": 1.8,
+     "centroid_hz": 77,
+     "nearest_vis_change_t": 9.667,
+     "onset_lead_frames_vs_vis": -1.1,
+     "peak_lag_frames_vs_vis": 13.7,
+     "nearest_cut_t": 8.267,
+     "onset_lead_frames_vs_cut": -43.1,
+     "peak_lufs_100ms": -22.9,
+     "re_voice_lu": -8.3
+    },
+    {
+     "t_onset": 10.167,
+     "t_peak": 10.192,
+     "frame": 305,
+     "dur_s": 0.05,
+     "type": "tick/pulse train x7 (10.17-10.96)",
+     "visual_event": "radio-wave rings pulsing",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -11.7,
+     "re_voice_peak_db": 1.8,
+     "centroid_hz": 53,
+     "nearest_vis_change_t": 10.167,
+     "onset_lead_frames_vs_vis": 0.0,
+     "peak_lag_frames_vs_vis": 0.8,
+     "nearest_cut_t": 11.967,
+     "onset_lead_frames_vs_cut": 54.0,
+     "peak_lufs_100ms": -23.4,
+     "re_voice_lu": -8.8
+    },
+    {
+     "t_onset": 13.659,
+     "t_peak": 13.684,
+     "frame": 410,
+     "dur_s": 0.1,
+     "type": "tonal sweep + low thump (13.88)",
+     "visual_event": "torpedo / sonar rings",
+     "confidence": "high",
+     "peak_rms50_dbfs": -29.8,
+     "re_voice_peak_db": -16.3,
+     "centroid_hz": 1315,
+     "nearest_vis_change_t": 13.667,
+     "onset_lead_frames_vs_vis": 0.2,
+     "peak_lag_frames_vs_vis": 0.5,
+     "nearest_cut_t": 13.567,
+     "onset_lead_frames_vs_cut": -2.8,
+     "peak_lufs_100ms": -33.4,
+     "re_voice_lu": -18.8
+    },
+    {
+     "t_onset": 14.462,
+     "t_peak": 14.492,
+     "frame": 434,
+     "dur_s": 0.205,
+     "type": "paper crumple (6 bursts 14.46-15.72)",
+     "visual_event": "stop-motion drawing crumpled",
+     "confidence": "high",
+     "peak_rms50_dbfs": -23.6,
+     "re_voice_peak_db": -10.1,
+     "centroid_hz": 3081,
+     "nearest_vis_change_t": 14.467,
+     "onset_lead_frames_vs_vis": 0.2,
+     "peak_lag_frames_vs_vis": 0.8,
+     "nearest_cut_t": 14.967,
+     "onset_lead_frames_vs_cut": 15.2,
+     "peak_lufs_100ms": -23.1,
+     "re_voice_lu": -8.5
+    },
+    {
+     "t_onset": 16.782,
+     "t_peak": 16.802,
+     "frame": 503,
+     "dur_s": 0.07,
+     "type": "tick",
+     "visual_event": "cut to year odometer 16.77",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -42.9,
+     "re_voice_peak_db": -29.4,
+     "centroid_hz": 7119,
+     "nearest_vis_change_t": 16.767,
+     "onset_lead_frames_vs_vis": -0.5,
+     "peak_lag_frames_vs_vis": 1.1,
+     "nearest_cut_t": 17.867,
+     "onset_lead_frames_vs_cut": 32.6,
+     "peak_lufs_100ms": -42.6,
+     "re_voice_lu": -28.0
+    },
+    {
+     "t_onset": 17.81,
+     "t_peak": 17.844,
+     "frame": 534,
+     "dur_s": 0.095,
+     "type": "low thud",
+     "visual_event": "cut 17.87 to chalkboard schematic",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -12.4,
+     "re_voice_peak_db": 1.1,
+     "centroid_hz": 28,
+     "nearest_vis_change_t": 17.867,
+     "onset_lead_frames_vs_vis": 1.7,
+     "peak_lag_frames_vs_vis": -0.7,
+     "nearest_cut_t": 17.867,
+     "onset_lead_frames_vs_cut": 1.7,
+     "peak_lufs_100ms": -21.4,
+     "re_voice_lu": -6.8
+    },
+    {
+     "t_onset": 18.882,
+     "t_peak": 18.902,
+     "frame": 566,
+     "dur_s": 0.04,
+     "type": "tick train x5 (18.88-19.96)",
+     "visual_event": "word cards Became / the / Foundation / Technologies",
+     "confidence": "high",
+     "peak_rms50_dbfs": -27.8,
+     "re_voice_peak_db": -14.3,
+     "centroid_hz": 1674,
+     "nearest_vis_change_t": 18.867,
+     "onset_lead_frames_vs_vis": -0.5,
+     "peak_lag_frames_vs_vis": 1.1,
+     "nearest_cut_t": 17.867,
+     "onset_lead_frames_vs_cut": -30.5,
+     "peak_lufs_100ms": -30.9,
+     "re_voice_lu": -16.3
+    },
+    {
+     "t_onset": 20.673,
+     "t_peak": 20.927,
+     "frame": 620,
+     "dur_s": 0.539,
+     "type": "low pop/thump 0.5 s",
+     "visual_event": "Wi-Fi pill slides in",
+     "confidence": "high",
+     "peak_rms50_dbfs": -22.1,
+     "re_voice_peak_db": -8.6,
+     "centroid_hz": 54,
+     "nearest_vis_change_t": 20.667,
+     "onset_lead_frames_vs_vis": -0.2,
+     "peak_lag_frames_vs_vis": 7.8,
+     "nearest_cut_t": 20.667,
+     "onset_lead_frames_vs_cut": -0.2,
+     "peak_lufs_100ms": -26.7,
+     "re_voice_lu": -12.1
+    },
+    {
+     "t_onset": 21.556,
+     "t_peak": 21.805,
+     "frame": 647,
+     "dur_s": 0.499,
+     "type": "low pop/thump 0.5 s",
+     "visual_event": "Bluetooth pill slides in",
+     "confidence": "high",
+     "peak_rms50_dbfs": -21.4,
+     "re_voice_peak_db": -8.0,
+     "centroid_hz": 53,
+     "nearest_vis_change_t": 21.567,
+     "onset_lead_frames_vs_vis": 0.3,
+     "peak_lag_frames_vs_vis": 7.1,
+     "nearest_cut_t": 21.567,
+     "onset_lead_frames_vs_cut": 0.3,
+     "peak_lufs_100ms": -26.1,
+     "re_voice_lu": -11.5
+    },
+    {
+     "t_onset": 22.135,
+     "t_peak": 22.464,
+     "frame": 664,
+     "dur_s": 0.594,
+     "type": "low pop/thump 0.6 s",
+     "visual_event": "GPS pill slides in",
+     "confidence": "high",
+     "peak_rms50_dbfs": -22.2,
+     "re_voice_peak_db": -8.7,
+     "centroid_hz": 53,
+     "nearest_vis_change_t": 22.167,
+     "onset_lead_frames_vs_vis": 1.0,
+     "peak_lag_frames_vs_vis": 8.9,
+     "nearest_cut_t": 21.567,
+     "onset_lead_frames_vs_cut": -17.0,
+     "peak_lufs_100ms": -27.0,
+     "re_voice_lu": -12.4
+    },
+    {
+     "t_onset": 23.182,
+     "t_peak": 23.377,
+     "frame": 695,
+     "dur_s": 0.444,
+     "type": "riser/whoosh into cut",
+     "visual_event": "cut 23.27 to Technicolor clip",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -31.2,
+     "re_voice_peak_db": -17.7,
+     "centroid_hz": 106,
+     "nearest_vis_change_t": 23.167,
+     "onset_lead_frames_vs_vis": -0.4,
+     "peak_lag_frames_vs_vis": 6.3,
+     "nearest_cut_t": 23.267,
+     "onset_lead_frames_vs_cut": 2.6,
+     "peak_lufs_100ms": -33.9,
+     "re_voice_lu": -19.3
+    },
+    {
+     "t_onset": 25.208,
+     "t_peak": 25.298,
+     "frame": 756,
+     "dur_s": 0.15,
+     "type": "whoosh/impact burst",
+     "visual_event": "cut 25.27 (zoom-out into gold frame)",
+     "confidence": "high",
+     "peak_rms50_dbfs": -21.8,
+     "re_voice_peak_db": -8.3,
+     "centroid_hz": 6633,
+     "nearest_vis_change_t": 25.167,
+     "onset_lead_frames_vs_vis": -1.2,
+     "peak_lag_frames_vs_vis": 3.9,
+     "nearest_cut_t": 25.267,
+     "onset_lead_frames_vs_cut": 1.8,
+     "peak_lufs_100ms": -20.8,
+     "re_voice_lu": -6.2
+    },
+    {
+     "t_onset": 25.527,
+     "t_peak": 25.552,
+     "frame": 766,
+     "dur_s": 0.185,
+     "type": "tick train x8 (25.53-26.40)",
+     "visual_event": "word-by-word text / frame move (identity unclear)",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -33.3,
+     "re_voice_peak_db": -19.8,
+     "centroid_hz": 5258,
+     "nearest_vis_change_t": 25.567,
+     "onset_lead_frames_vs_vis": 1.2,
+     "peak_lag_frames_vs_vis": -0.5,
+     "nearest_cut_t": 25.667,
+     "onset_lead_frames_vs_cut": 4.2,
+     "peak_lufs_100ms": -31.8,
+     "re_voice_lu": -17.2
+    },
+    {
+     "t_onset": 27.453,
+     "t_peak": 27.488,
+     "frame": 824,
+     "dur_s": 0.07,
+     "type": "hit + tonal ding",
+     "visual_event": "cut 27.47 to 'Editors'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -23.0,
+     "re_voice_peak_db": -9.5,
+     "centroid_hz": 3204,
+     "nearest_vis_change_t": 27.467,
+     "onset_lead_frames_vs_vis": 0.4,
+     "peak_lag_frames_vs_vis": 0.6,
+     "nearest_cut_t": 27.467,
+     "onset_lead_frames_vs_cut": 0.4,
+     "peak_lufs_100ms": -23.7,
+     "re_voice_lu": -9.1
+    },
+    {
+     "t_onset": 27.941,
+     "t_peak": 28.246,
+     "frame": 838,
+     "dur_s": 0.434,
+     "type": "low thump + tick (28.09)",
+     "visual_event": "cut 28.17 (.AEP file)",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -11.9,
+     "re_voice_peak_db": 1.6,
+     "centroid_hz": 28,
+     "nearest_vis_change_t": 27.967,
+     "onset_lead_frames_vs_vis": 0.8,
+     "peak_lag_frames_vs_vis": 8.4,
+     "nearest_cut_t": 28.167,
+     "onset_lead_frames_vs_cut": 6.8,
+     "peak_lufs_100ms": -21.0,
+     "re_voice_lu": -6.4
+    },
+    {
+     "t_onset": 29.772,
+     "t_peak": 29.792,
+     "frame": 893,
+     "dur_s": 0.075,
+     "type": "mouse click",
+     "visual_event": "cursor clicks file icon",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -30.4,
+     "re_voice_peak_db": -16.9,
+     "centroid_hz": 5210,
+     "nearest_vis_change_t": 30.167,
+     "onset_lead_frames_vs_vis": 11.9,
+     "peak_lag_frames_vs_vis": -11.2,
+     "nearest_cut_t": 30.167,
+     "onset_lead_frames_vs_cut": 11.9,
+     "peak_lufs_100ms": -30.9,
+     "re_voice_lu": -16.3
+    },
+    {
+     "t_onset": 30.331,
+     "t_peak": 30.356,
+     "frame": 910,
+     "dur_s": 0.085,
+     "type": "typing train x5 (30.33-30.91)",
+     "visual_event": "typing 'earnedits.com' in search pill",
+     "confidence": "high",
+     "peak_rms50_dbfs": -43.1,
+     "re_voice_peak_db": -29.7,
+     "centroid_hz": 9173,
+     "nearest_vis_change_t": 30.367,
+     "onset_lead_frames_vs_vis": 1.1,
+     "peak_lag_frames_vs_vis": -0.3,
+     "nearest_cut_t": 30.167,
+     "onset_lead_frames_vs_cut": -4.9,
+     "peak_lufs_100ms": -42.6,
+     "re_voice_lu": -28.0
+    }
+   ],
+   "sfx_density_per_min": 48.8,
+   "sync": {
+    "cuts_s": [
+     0.667,
+     1.067,
+     1.567,
+     3.867,
+     4.667,
+     5.667,
+     6.167,
+     6.967,
+     7.367,
+     7.867,
+     8.267,
+     11.967,
+     12.467,
+     13.567,
+     14.967,
+     15.467,
+     17.867,
+     20.667,
+     21.567,
+     23.267,
+     23.667,
+     24.267,
+     25.267,
+     25.667,
+     27.467,
+     28.167,
+     28.567,
+     30.167
+    ],
+    "cuts_on_beat_frac_pm2f": 0.14,
+    "chance": 0.26,
+    "cut_to_nearest_word_onset_frames": [
+     5.8,
+     -0.2,
+     1.6,
+     -1.4,
+     2.2,
+     0.9,
+     1.6,
+     2.2,
+     -0.8,
+     5.8,
+     -6.2,
+     3.4,
+     4.6,
+     4.0,
+     4.8,
+     2.8,
+     -0.2,
+     -4.4,
+     2.2,
+     2.1,
+     1.0,
+     1.6,
+     1.0,
+     1.6,
+     -8.0,
+     0.4,
+     -0.2,
+     -1.4
+    ],
+    "cuts_within_3f_of_word_onset": 0.68,
+    "chance_within_3f": 0.51,
+    "sfx_onset_lead_frames_vs_cut_median_within10f": 1.7
+   }
+  },
+  "2": {
+   "topic": "Edvard Munch, The Scream",
+   "duration_s": 42.145,
+   "codec": "AAC-LC 44.1 kHz stereo 64 kbps",
+   "loudness": {
+    "integrated_lufs": -14.4,
+    "lra_lu": 1.9,
+    "true_peak_dbtp_ffmpeg": 0.2,
+    "sample_peak_dbfs": -0.0,
+    "short_term_lufs": {
+     "min": -16.8,
+     "max": -12.9,
+     "p10": -15.4,
+     "p95": -13.6
+    },
+    "first_0p3s_lufs": -13.2,
+    "last_0p3s_lufs": -16.5
+   },
+   "stereo": {
+    "lr_correlation": 0.7041,
+    "side_minus_mid_db": -7.5,
+    "l_minus_r_db": -0.96,
+    "voice_stem_side_minus_mid_db": -24.5,
+    "music_stem_side_minus_mid_db": -2.0
+   },
+   "balance": {
+    "voice_momentary_median_lufs_speaking": -15.0,
+    "music_momentary_median_lufs_speaking": -25.1,
+    "voice_minus_music_lu": 10.1,
+    "music_vs_voice_level_correlation": -0.215,
+    "ducking": "none measurable: the bed stays flat through pauses; level rises in gaps come from SFX bleeding into the music stem",
+    "sfx_peak100ms_re_voice_median_lu": {
+     "median": -2.5,
+     "p10_p90": [
+      -16.5,
+      0.7
+     ]
+    }
+   },
+   "voice": {
+    "n_words": 106,
+    "wpm_overall": 151.6,
+    "wpm_narration": 158.0,
+    "wpm_cta": 137.2,
+    "articulation_syll_per_s": 4.8,
+    "pause_sentence_s": {
+     "n": 11,
+     "median": 0.344,
+     "min": 0.0,
+     "max": 1.011
+    },
+    "pause_phrase_s": {
+     "n": 4,
+     "median": 0.324,
+     "min": 0.02,
+     "max": 0.54
+    },
+    "pitch_hz": {
+     "median": 203.0,
+     "p5": 145.2,
+     "p95": 311.2,
+     "range_p5_p95_semitones": 13.2,
+     "stdev_semitones": 4.74,
+     "voiced_frames": 2769
+    },
+    "spectrum": {
+     "band_db_re_300_3k": {
+      "sub_<60": -35.3,
+      "60-100": -36.1,
+      "100-200": -0.9,
+      "200-500": 1.1,
+      "500-1k": -5.3,
+      "1-2k": -6.4,
+      "2-4k": -9.0,
+      "4-6k": -15.5,
+      "6-10k": -16.1,
+      "10-14k": -21.8,
+      "14-20k": -28.6
+     },
+     "octave_tilt_db_per_oct_500_8k": -2.72,
+     "lowcut_minus6db_hz": 134.6,
+     "lowcut_minus20db_hz": 118.4,
+     "hf_extent_hz_at_minus40db": 21759.0,
+     "spectral_centroid_hz": 637.0
+    },
+    "dynamics": {
+     "crest_factor_db_speech": 16.1,
+     "crest_factor_db_p999": 13.2,
+     "rms50ms_p95_minus_p10_db": 27.5,
+     "rms50ms_p95_minus_p50_db": 5.2,
+     "word_peak_db_stdev": 1.43,
+     "voice_momentary_lufs_p10_p90": [
+      -15.9,
+      -12.9
+     ]
+    },
+    "sibilance": {
+     "sibilant_frames_ratio": 0.113,
+     "sibilant_frame_level_minus_vowel_frame_level_db": -10.1,
+     "max_sib_minus_body_db": 28.1
+    },
+    "tail_t20_median_s": 0.165,
+    "gap_floor_minus_speech_db": -38.7
+   },
+   "transcript_words": [
+    {
+     "w": "What",
+     "t0": 0.04,
+     "t1": 0.18
+    },
+    {
+     "w": "if",
+     "t0": 0.18,
+     "t1": 0.34
+    },
+    {
+     "w": "fear",
+     "t0": 0.34,
+     "t1": 0.6
+    },
+    {
+     "w": "could",
+     "t0": 0.6,
+     "t1": 0.78
+    },
+    {
+     "w": "be",
+     "t0": 0.78,
+     "t1": 0.92
+    },
+    {
+     "w": "turned",
+     "t0": 0.92,
+     "t1": 1.2
+    },
+    {
+     "w": "into",
+     "t0": 1.2,
+     "t1": 1.42
+    },
+    {
+     "w": "a",
+     "t0": 1.42,
+     "t1": 1.56
+    },
+    {
+     "w": "painting?",
+     "t0": 1.58,
+     "t1": 1.86
+    },
+    {
+     "w": "In",
+     "t0": 2.35,
+     "t1": 2.74
+    },
+    {
+     "w": "1892,",
+     "t0": 2.74,
+     "t1": 3.54
+    },
+    {
+     "w": "Norwegian",
+     "t0": 3.76,
+     "t1": 4.2
+    },
+    {
+     "w": "artist",
+     "t0": 4.2,
+     "t1": 4.66
+    },
+    {
+     "w": "Edvard",
+     "t0": 4.66,
+     "t1": 5.14
+    },
+    {
+     "w": "Munch",
+     "t0": 5.14,
+     "t1": 5.46
+    },
+    {
+     "w": "created",
+     "t0": 5.46,
+     "t1": 6.16
+    },
+    {
+     "w": "The",
+     "t0": 6.16,
+     "t1": 6.42
+    },
+    {
+     "w": "Scream",
+     "t0": 6.42,
+     "t1": 6.9
+    },
+    {
+     "w": "using",
+     "t0": 6.9,
+     "t1": 7.46
+    },
+    {
+     "w": "oil",
+     "t0": 7.46,
+     "t1": 7.82
+    },
+    {
+     "w": "and",
+     "t0": 7.82,
+     "t1": 8.03
+    },
+    {
+     "w": "pastel",
+     "t0": 8.04,
+     "t1": 8.36
+    },
+    {
+     "w": "on",
+     "t0": 8.36,
+     "t1": 8.62
+    },
+    {
+     "w": "paper.",
+     "t0": 8.62,
+     "t1": 8.94
+    },
+    {
+     "w": "But",
+     "t0": 9.28,
+     "t1": 9.68
+    },
+    {
+     "w": "it",
+     "t0": 9.68,
+     "t1": 9.76
+    },
+    {
+     "w": "became",
+     "t0": 9.76,
+     "t1": 10.06
+    },
+    {
+     "w": "famous",
+     "t0": 10.06,
+     "t1": 10.52
+    },
+    {
+     "w": "after",
+     "t0": 10.52,
+     "t1": 10.82
+    },
+    {
+     "w": "World",
+     "t0": 10.82,
+     "t1": 11.06
+    },
+    {
+     "w": "War",
+     "t0": 11.06,
+     "t1": 11.24
+    },
+    {
+     "w": "II",
+     "t0": 11.24,
+     "t1": 11.56
+    },
+    {
+     "w": "because",
+     "t0": 11.56,
+     "t1": 12.16
+    },
+    {
+     "w": "its",
+     "t0": 12.16,
+     "t1": 12.4
+    },
+    {
+     "w": "haunting",
+     "t0": 12.4,
+     "t1": 12.74
+    },
+    {
+     "w": "figure",
+     "t0": 12.74,
+     "t1": 13.2
+    },
+    {
+     "w": "captured",
+     "t0": 13.2,
+     "t1": 13.68
+    },
+    {
+     "w": "something",
+     "t0": 13.68,
+     "t1": 14.04
+    },
+    {
+     "w": "deeply",
+     "t0": 14.04,
+     "t1": 14.58
+    },
+    {
+     "w": "human.",
+     "t0": 14.58,
+     "t1": 15.04
+    },
+    {
+     "w": "Fear,",
+     "t0": 15.6,
+     "t1": 15.98
+    },
+    {
+     "w": "isolation,",
+     "t0": 16.41,
+     "t1": 16.94
+    },
+    {
+     "w": "and",
+     "t0": 17.25,
+     "t1": 17.6
+    },
+    {
+     "w": "anxiety.",
+     "t0": 17.6,
+     "t1": 18.08
+    },
+    {
+     "w": "And",
+     "t0": 18.53,
+     "t1": 18.96
+    },
+    {
+     "w": "here's",
+     "t0": 18.96,
+     "t1": 19.2
+    },
+    {
+     "w": "a",
+     "t0": 19.2,
+     "t1": 19.28
+    },
+    {
+     "w": "strange",
+     "t0": 19.28,
+     "t1": 19.58
+    },
+    {
+     "w": "fact.",
+     "t0": 19.58,
+     "t1": 19.93
+    },
+    {
+     "w": "Munch",
+     "t0": 20.21,
+     "t1": 20.72
+    },
+    {
+     "w": "created",
+     "t0": 20.72,
+     "t1": 21.08
+    },
+    {
+     "w": "four",
+     "t0": 21.08,
+     "t1": 21.42
+    },
+    {
+     "w": "versions",
+     "t0": 21.42,
+     "t1": 21.86
+    },
+    {
+     "w": "of",
+     "t0": 21.86,
+     "t1": 22.06
+    },
+    {
+     "w": "The",
+     "t0": 22.06,
+     "t1": 22.16
+    },
+    {
+     "w": "Scream,",
+     "t0": 22.16,
+     "t1": 22.52
+    },
+    {
+     "w": "two",
+     "t0": 23.06,
+     "t1": 23.18
+    },
+    {
+     "w": "in",
+     "t0": 23.18,
+     "t1": 23.4
+    },
+    {
+     "w": "paint",
+     "t0": 23.4,
+     "t1": 23.72
+    },
+    {
+     "w": "and",
+     "t0": 23.72,
+     "t1": 24.1
+    },
+    {
+     "w": "two",
+     "t0": 24.1,
+     "t1": 24.3
+    },
+    {
+     "w": "in",
+     "t0": 24.3,
+     "t1": 24.46
+    },
+    {
+     "w": "pastel.",
+     "t0": 24.46,
+     "t1": 24.86
+    },
+    {
+     "w": "One",
+     "t0": 25.8,
+     "t1": 26.02
+    },
+    {
+     "w": "even",
+     "t0": 26.02,
+     "t1": 26.24
+    },
+    {
+     "w": "contains",
+     "t0": 26.24,
+     "t1": 26.7
+    },
+    {
+     "w": "a",
+     "t0": 26.7,
+     "t1": 26.86
+    },
+    {
+     "w": "hidden",
+     "t0": 26.86,
+     "t1": 27.08
+    },
+    {
+     "w": "pencil",
+     "t0": 27.08,
+     "t1": 27.48
+    },
+    {
+     "w": "inscription.",
+     "t0": 27.48,
+     "t1": 28.04
+    },
+    {
+     "w": "Could",
+     "t0": 28.37,
+     "t1": 28.82
+    },
+    {
+     "w": "only",
+     "t0": 28.82,
+     "t1": 29.12
+    },
+    {
+     "w": "have",
+     "t0": 29.12,
+     "t1": 29.3
+    },
+    {
+     "w": "been",
+     "t0": 29.32,
+     "t1": 29.44
+    },
+    {
+     "w": "painted",
+     "t0": 29.44,
+     "t1": 29.74
+    },
+    {
+     "w": "by",
+     "t0": 29.74,
+     "t1": 29.96
+    },
+    {
+     "w": "a",
+     "t0": 29.96,
+     "t1": 30.1
+    },
+    {
+     "w": "madman.",
+     "t0": 30.1,
+     "t1": 30.62
+    },
+    {
+     "w": "That's",
+     "t0": 31.04,
+     "t1": 31.58
+    },
+    {
+     "w": "what",
+     "t0": 31.58,
+     "t1": 31.68
+    },
+    {
+     "w": "made",
+     "t0": 31.68,
+     "t1": 31.86
+    },
+    {
+     "w": "The",
+     "t0": 31.86,
+     "t1": 32.0
+    },
+    {
+     "w": "Scream",
+     "t0": 32.0,
+     "t1": 32.3
+    },
+    {
+     "w": "more",
+     "t0": 32.3,
+     "t1": 32.74
+    },
+    {
+     "w": "than",
+     "t0": 32.74,
+     "t1": 32.88
+    },
+    {
+     "w": "a",
+     "t0": 32.88,
+     "t1": 33.0
+    },
+    {
+     "w": "painting.",
+     "t0": 33.0,
+     "t1": 33.28
+    },
+    {
+     "w": "It",
+     "t0": 33.7,
+     "t1": 33.94
+    },
+    {
+     "w": "became",
+     "t0": 33.94,
+     "t1": 34.18
+    },
+    {
+     "w": "a",
+     "t0": 34.18,
+     "t1": 34.36
+    },
+    {
+     "w": "symbol",
+     "t0": 34.36,
+     "t1": 34.66
+    },
+    {
+     "w": "of",
+     "t0": 34.66,
+     "t1": 34.96
+    },
+    {
+     "w": "fear",
+     "t0": 34.96,
+     "t1": 35.26
+    },
+    {
+     "w": "itself.",
+     "t0": 35.26,
+     "t1": 35.74
+    },
+    {
+     "w": "Editors",
+     "t0": 36.75,
+     "t1": 37.16
+    },
+    {
+     "w": "learn",
+     "t0": 37.16,
+     "t1": 37.44
+    },
+    {
+     "w": "faster",
+     "t0": 37.44,
+     "t1": 37.88
+    },
+    {
+     "w": "inside",
+     "t0": 37.88,
+     "t1": 38.18
+    },
+    {
+     "w": "a",
+     "t0": 38.18,
+     "t1": 38.42
+    },
+    {
+     "w": "real",
+     "t0": 38.42,
+     "t1": 38.64
+    },
+    {
+     "w": "project",
+     "t0": 38.64,
+     "t1": 39.06
+    },
+    {
+     "w": "file.",
+     "t0": 39.06,
+     "t1": 39.48
+    },
+    {
+     "w": "Grab",
+     "t0": 39.76,
+     "t1": 40.22
+    },
+    {
+     "w": "yours",
+     "t0": 40.22,
+     "t1": 40.56
+    },
+    {
+     "w": "on",
+     "t0": 40.56,
+     "t1": 40.82
+    },
+    {
+     "w": "earnedits.com.",
+     "t0": 40.82,
+     "t1": 42.0
+    }
+   ],
+   "music": {
+    "tempo_bpm": 120.0,
+    "evidence": "onset ACF peak at 0.499 s (percussive and full), bar periodicity 2.0 s; arpeggio/ostinato blocks every 0.5 s visible in the spectrogram",
+    "tool_claim_90_7": "rejected",
+    "neon_claim_112_116": "rejected (close, but the measured period is 0.499 s)",
+    "key": "tonal centre G (0-11 s) then D (12-40 s, bass alternating C-D); thirds rarely sounded (open fifths) so the mode is ambiguous; D minor fits the mood, D major/G major templates score slightly higher",
+    "tool_claim_D_minor": "tonic D confirmed, mode unconfirmed",
+    "bass_0p5s": "C C G G G G C C C G G C G C C G G G G G G B B B G G G C C D D D C# D D D C C D C C C C D C D D D C D C C C# D D D D D C D D C C D C# D D D D A D D C C D D C C# C D G - - - -",
+    "chords_1s": "Gm Gm Gm Gm Gm Gm C G Gm Gm Em G G Gm G D G D D D D D G Dm Dm Dm Dm D Dm Dm D Dm Dm D D D D Gm G Gm Gm G F#m",
+    "genre": "tense chamber/trailer underscore: staccato piano or string ostinato, low drones, swells",
+    "bed_level_lufs_speaking": -25.1,
+    "ending": "music falls from about -25 to below -38 LUFS during the CTA (36-41 s)"
+   },
+   "sfx_verified": [
+    {
+     "t_onset": 0.13,
+     "t_peak": 0.354,
+     "frame": 4,
+     "dur_s": 0.434,
+     "type": "sub boom 0.4 s + airy whoosh",
+     "visual_event": "smoke-wipe reveal of Munch studio",
+     "confidence": "high",
+     "peak_rms50_dbfs": -8.7,
+     "re_voice_peak_db": 5.5,
+     "centroid_hz": 43,
+     "nearest_vis_change_t": 0.1,
+     "onset_lead_frames_vs_vis": -0.9,
+     "peak_lag_frames_vs_vis": 7.6,
+     "nearest_cut_t": 0.367,
+     "onset_lead_frames_vs_cut": 7.1,
+     "peak_lufs_100ms": -14.7,
+     "re_voice_lu": 0.3
+    },
+    {
+     "t_onset": 2.499,
+     "t_peak": 2.519,
+     "frame": 75,
+     "dur_s": 0.065,
+     "type": "crack + whoosh tail (2.67-3.0)",
+     "visual_event": "cut 2.53 to '1892' wall",
+     "confidence": "high",
+     "peak_rms50_dbfs": -22.3,
+     "re_voice_peak_db": -8.1,
+     "centroid_hz": 8349,
+     "nearest_vis_change_t": 2.533,
+     "onset_lead_frames_vs_vis": 1.0,
+     "peak_lag_frames_vs_vis": -0.4,
+     "nearest_cut_t": 2.533,
+     "onset_lead_frames_vs_cut": 1.0,
+     "peak_lufs_100ms": -22.0,
+     "re_voice_lu": -7.0
+    },
+    {
+     "t_onset": 3.971,
+     "t_peak": 4.19,
+     "frame": 119,
+     "dur_s": 0.399,
+     "type": "low whoosh 0.4 s",
+     "visual_event": "Munch cut-out slides in",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -9.0,
+     "re_voice_peak_db": 5.2,
+     "centroid_hz": 43,
+     "nearest_vis_change_t": 4.2,
+     "onset_lead_frames_vs_vis": 6.9,
+     "peak_lag_frames_vs_vis": -0.3,
+     "nearest_cut_t": 2.533,
+     "onset_lead_frames_vs_cut": -43.1,
+     "peak_lufs_100ms": -14.5,
+     "re_voice_lu": 0.5
+    },
+    {
+     "t_onset": 4.649,
+     "t_peak": 4.804,
+     "frame": 139,
+     "dur_s": 0.18,
+     "type": "paper/tape rip (3 bursts 4.65-4.98)",
+     "visual_event": "yellow torn-tape 'EDVARD MUNCH' label",
+     "confidence": "high",
+     "peak_rms50_dbfs": -33.1,
+     "re_voice_peak_db": -18.9,
+     "centroid_hz": 3043,
+     "nearest_vis_change_t": 4.2,
+     "onset_lead_frames_vs_vis": -13.5,
+     "peak_lag_frames_vs_vis": 18.1,
+     "nearest_cut_t": 2.533,
+     "onset_lead_frames_vs_cut": -63.5,
+     "peak_lufs_100ms": -30.6,
+     "re_voice_lu": -15.6
+    },
+    {
+     "t_onset": 5.567,
+     "t_peak": 5.597,
+     "frame": 167,
+     "dur_s": 0.399,
+     "type": "sub whoosh 0.4 s",
+     "visual_event": "return to gallery / frame swing",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -9.3,
+     "re_voice_peak_db": 4.8,
+     "centroid_hz": 43,
+     "nearest_vis_change_t": 5.9,
+     "onset_lead_frames_vs_vis": 10.0,
+     "peak_lag_frames_vs_vis": -9.1,
+     "nearest_cut_t": 2.533,
+     "onset_lead_frames_vs_cut": -91.0,
+     "peak_lufs_100ms": -15.0,
+     "re_voice_lu": 0.0
+    },
+    {
+     "t_onset": 6.485,
+     "t_peak": 6.605,
+     "frame": 195,
+     "dur_s": 0.544,
+     "type": "low knock/creak",
+     "visual_event": "frame swinging on nail",
+     "confidence": "low",
+     "peak_rms50_dbfs": -9.2,
+     "re_voice_peak_db": 5.0,
+     "centroid_hz": 51,
+     "nearest_vis_change_t": 6.067,
+     "onset_lead_frames_vs_vis": -12.5,
+     "peak_lag_frames_vs_vis": 16.1,
+     "nearest_cut_t": 2.533,
+     "onset_lead_frames_vs_cut": -118.6,
+     "peak_lufs_100ms": -14.8,
+     "re_voice_lu": 0.2
+    },
+    {
+     "t_onset": 7.453,
+     "t_peak": 7.478,
+     "frame": 224,
+     "dur_s": 0.045,
+     "type": "tick (1.97 kHz, 40 ms)",
+     "visual_event": "label 'Oil'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -17.0,
+     "re_voice_peak_db": -2.8,
+     "centroid_hz": 1938,
+     "nearest_vis_change_t": 8.0,
+     "onset_lead_frames_vs_vis": 16.4,
+     "peak_lag_frames_vs_vis": -15.7,
+     "nearest_cut_t": 12.233,
+     "onset_lead_frames_vs_cut": 143.4,
+     "peak_lufs_100ms": -17.8,
+     "re_voice_lu": -2.8
+    },
+    {
+     "t_onset": 7.952,
+     "t_peak": 7.977,
+     "frame": 239,
+     "dur_s": 0.045,
+     "type": "tick (same sample)",
+     "visual_event": "label 'Pastel'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -16.5,
+     "re_voice_peak_db": -2.3,
+     "centroid_hz": 1976,
+     "nearest_vis_change_t": 8.0,
+     "onset_lead_frames_vs_vis": 1.4,
+     "peak_lag_frames_vs_vis": -0.7,
+     "nearest_cut_t": 12.233,
+     "onset_lead_frames_vs_cut": 128.4,
+     "peak_lufs_100ms": -17.3,
+     "re_voice_lu": -2.3
+    },
+    {
+     "t_onset": 8.451,
+     "t_peak": 8.476,
+     "frame": 254,
+     "dur_s": 0.045,
+     "type": "tick (same sample)",
+     "visual_event": "label 'Paper'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -16.4,
+     "re_voice_peak_db": -2.2,
+     "centroid_hz": 1986,
+     "nearest_vis_change_t": 8.0,
+     "onset_lead_frames_vs_vis": -13.5,
+     "peak_lag_frames_vs_vis": 14.3,
+     "nearest_cut_t": 12.233,
+     "onset_lead_frames_vs_cut": 113.5,
+     "peak_lufs_100ms": -17.2,
+     "re_voice_lu": -2.2
+    },
+    {
+     "t_onset": 9.119,
+     "t_peak": 9.169,
+     "frame": 274,
+     "dur_s": 0.215,
+     "type": "flash riser burst + low boom (9.72)",
+     "visual_event": "white flash into WWII collage, 9.47",
+     "confidence": "high",
+     "peak_rms50_dbfs": -26.1,
+     "re_voice_peak_db": -11.9,
+     "centroid_hz": 14329,
+     "nearest_vis_change_t": 9.467,
+     "onset_lead_frames_vs_vis": 10.4,
+     "peak_lag_frames_vs_vis": -8.9,
+     "nearest_cut_t": 12.233,
+     "onset_lead_frames_vs_cut": 93.4,
+     "peak_lufs_100ms": -24.2,
+     "re_voice_lu": -9.2
+    },
+    {
+     "t_onset": 10.641,
+     "t_peak": 10.91,
+     "frame": 319,
+     "dur_s": 1.606,
+     "type": "plane fly-by 1.6 s",
+     "visual_event": "WWII fighters cross frame",
+     "confidence": "high",
+     "peak_rms50_dbfs": -26.2,
+     "re_voice_peak_db": -12.0,
+     "centroid_hz": 1648,
+     "nearest_vis_change_t": 9.467,
+     "onset_lead_frames_vs_vis": -35.2,
+     "peak_lag_frames_vs_vis": 43.3,
+     "nearest_cut_t": 12.233,
+     "onset_lead_frames_vs_cut": 47.8,
+     "peak_lufs_100ms": -25.8,
+     "re_voice_lu": -10.8
+    },
+    {
+     "t_onset": 12.162,
+     "t_peak": 12.187,
+     "frame": 365,
+     "dur_s": 0.07,
+     "type": "crack + whoosh 0.6 s",
+     "visual_event": "cut 12.23 pan back to gallery",
+     "confidence": "high",
+     "peak_rms50_dbfs": -26.2,
+     "re_voice_peak_db": -12.0,
+     "centroid_hz": 7514,
+     "nearest_vis_change_t": 12.167,
+     "onset_lead_frames_vs_vis": 0.1,
+     "peak_lag_frames_vs_vis": 0.6,
+     "nearest_cut_t": 12.233,
+     "onset_lead_frames_vs_cut": 2.1,
+     "peak_lufs_100ms": -25.8,
+     "re_voice_lu": -10.8
+    },
+    {
+     "t_onset": 13.968,
+     "t_peak": 14.188,
+     "frame": 419,
+     "dur_s": 0.394,
+     "type": "sub swell + crack (14.19)",
+     "visual_event": "punch-in zoom cut 14.23",
+     "confidence": "high",
+     "peak_rms50_dbfs": -9.0,
+     "re_voice_peak_db": 5.2,
+     "centroid_hz": 136,
+     "nearest_vis_change_t": 14.233,
+     "onset_lead_frames_vs_vis": 8.0,
+     "peak_lag_frames_vs_vis": -1.3,
+     "nearest_cut_t": 14.233,
+     "onset_lead_frames_vs_cut": 8.0,
+     "peak_lufs_100ms": -14.0,
+     "re_voice_lu": 1.0
+    },
+    {
+     "t_onset": 15.684,
+     "t_peak": 15.709,
+     "frame": 471,
+     "dur_s": 0.045,
+     "type": "tick (same sample)",
+     "visual_event": "label 'Fear'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -16.7,
+     "re_voice_peak_db": -2.5,
+     "centroid_hz": 1975,
+     "nearest_vis_change_t": 14.333,
+     "onset_lead_frames_vs_vis": -40.5,
+     "peak_lag_frames_vs_vis": 41.3,
+     "nearest_cut_t": 14.233,
+     "onset_lead_frames_vs_cut": -43.5,
+     "peak_lufs_100ms": -17.5,
+     "re_voice_lu": -2.5
+    },
+    {
+     "t_onset": 16.183,
+     "t_peak": 16.208,
+     "frame": 485,
+     "dur_s": 0.045,
+     "type": "tick (same sample)",
+     "visual_event": "label 'Isolation'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -16.5,
+     "re_voice_peak_db": -2.3,
+     "centroid_hz": 1966,
+     "nearest_vis_change_t": 14.333,
+     "onset_lead_frames_vs_vis": -55.5,
+     "peak_lag_frames_vs_vis": 56.2,
+     "nearest_cut_t": 14.233,
+     "onset_lead_frames_vs_cut": -58.5,
+     "peak_lufs_100ms": -17.3,
+     "re_voice_lu": -2.3
+    },
+    {
+     "t_onset": 17.351,
+     "t_peak": 17.376,
+     "frame": 521,
+     "dur_s": 0.045,
+     "type": "tick (same sample)",
+     "visual_event": "label 'Anxiety'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -16.4,
+     "re_voice_peak_db": -2.3,
+     "centroid_hz": 1969,
+     "nearest_vis_change_t": 18.267,
+     "onset_lead_frames_vs_vis": 27.5,
+     "peak_lag_frames_vs_vis": -26.7,
+     "nearest_cut_t": 18.333,
+     "onset_lead_frames_vs_cut": 29.5,
+     "peak_lufs_100ms": -17.2,
+     "re_voice_lu": -2.2
+    },
+    {
+     "t_onset": 18.034,
+     "t_peak": 18.254,
+     "frame": 541,
+     "dur_s": 0.389,
+     "type": "sub swell + crack (18.23)",
+     "visual_event": "whip cut 18.33 to orange grid",
+     "confidence": "high",
+     "peak_rms50_dbfs": -9.2,
+     "re_voice_peak_db": 4.9,
+     "centroid_hz": 63,
+     "nearest_vis_change_t": 18.267,
+     "onset_lead_frames_vs_vis": 7.0,
+     "peak_lag_frames_vs_vis": -0.4,
+     "nearest_cut_t": 18.333,
+     "onset_lead_frames_vs_cut": 9.0,
+     "peak_lufs_100ms": -14.5,
+     "re_voice_lu": 0.5
+    },
+    {
+     "t_onset": 19.9,
+     "t_peak": 20.119,
+     "frame": 597,
+     "dur_s": 0.404,
+     "type": "sub swell + crack (20.12) + slides",
+     "visual_event": "cut 20.17, four frames fly in",
+     "confidence": "high",
+     "peak_rms50_dbfs": -8.9,
+     "re_voice_peak_db": 5.2,
+     "centroid_hz": 121,
+     "nearest_vis_change_t": 20.167,
+     "onset_lead_frames_vs_vis": 8.0,
+     "peak_lag_frames_vs_vis": -1.4,
+     "nearest_cut_t": 20.167,
+     "onset_lead_frames_vs_cut": 8.0,
+     "peak_lufs_100ms": -13.8,
+     "re_voice_lu": 1.2
+    },
+    {
+     "t_onset": 22.559,
+     "t_peak": 22.589,
+     "frame": 677,
+     "dur_s": 0.075,
+     "type": "crack + swish",
+     "visual_event": "whip pan cut 22.60 to 'Paint'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -22.3,
+     "re_voice_peak_db": -8.1,
+     "centroid_hz": 7979,
+     "nearest_vis_change_t": 22.6,
+     "onset_lead_frames_vs_vis": 1.2,
+     "peak_lag_frames_vs_vis": -0.3,
+     "nearest_cut_t": 22.6,
+     "onset_lead_frames_vs_cut": 1.2,
+     "peak_lufs_100ms": -21.7,
+     "re_voice_lu": -6.7
+    },
+    {
+     "t_onset": 24.33,
+     "t_peak": 24.395,
+     "frame": 730,
+     "dur_s": 0.364,
+     "type": "airy whoosh 0.36 s",
+     "visual_event": "pan to 'Pastel'",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -36.6,
+     "re_voice_peak_db": -22.4,
+     "centroid_hz": 6500,
+     "nearest_vis_change_t": 23.833,
+     "onset_lead_frames_vs_vis": -14.9,
+     "peak_lag_frames_vs_vis": 16.9,
+     "nearest_cut_t": 25.7,
+     "onset_lead_frames_vs_cut": 41.1,
+     "peak_lufs_100ms": -35.1,
+     "re_voice_lu": -20.1
+    },
+    {
+     "t_onset": 25.402,
+     "t_peak": 25.697,
+     "frame": 762,
+     "dur_s": 0.399,
+     "type": "sub swell + crack (25.59) + hum",
+     "visual_event": "cut 25.60/25.70 to inscription, red beam",
+     "confidence": "high",
+     "peak_rms50_dbfs": -8.3,
+     "re_voice_peak_db": 5.8,
+     "centroid_hz": 44,
+     "nearest_vis_change_t": 25.6,
+     "onset_lead_frames_vs_vis": 5.9,
+     "peak_lag_frames_vs_vis": 2.9,
+     "nearest_cut_t": 25.7,
+     "onset_lead_frames_vs_cut": 8.9,
+     "peak_lufs_100ms": -14.4,
+     "re_voice_lu": 0.6
+    },
+    {
+     "t_onset": 28.635,
+     "t_peak": 28.655,
+     "frame": 859,
+     "dur_s": 0.06,
+     "type": "crack + slide (29.06-29.4)",
+     "visual_event": "rotational match cut 28.67 to cutting mat",
+     "confidence": "high",
+     "peak_rms50_dbfs": -22.8,
+     "re_voice_peak_db": -8.6,
+     "centroid_hz": 8030,
+     "nearest_vis_change_t": 28.667,
+     "onset_lead_frames_vs_vis": 1.0,
+     "peak_lag_frames_vs_vis": -0.4,
+     "nearest_cut_t": 28.667,
+     "onset_lead_frames_vs_cut": 1.0,
+     "peak_lufs_100ms": -22.5,
+     "re_voice_lu": -7.5
+    },
+    {
+     "t_onset": 30.66,
+     "t_peak": 30.69,
+     "frame": 920,
+     "dur_s": 0.404,
+     "type": "low swell 0.4 s",
+     "visual_event": "painted hand / text wipe",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -9.2,
+     "re_voice_peak_db": 5.0,
+     "centroid_hz": 45,
+     "nearest_vis_change_t": 31.067,
+     "onset_lead_frames_vs_vis": 12.2,
+     "peak_lag_frames_vs_vis": -11.3,
+     "nearest_cut_t": 31.8,
+     "onset_lead_frames_vs_cut": 34.2,
+     "peak_lufs_100ms": -14.7,
+     "re_voice_lu": 0.3
+    },
+    {
+     "t_onset": 31.753,
+     "t_peak": 31.788,
+     "frame": 953,
+     "dur_s": 0.08,
+     "type": "crack",
+     "visual_event": "cut 31.80 to spotlight",
+     "confidence": "high",
+     "peak_rms50_dbfs": -25.8,
+     "re_voice_peak_db": -11.6,
+     "centroid_hz": 9157,
+     "nearest_vis_change_t": 31.8,
+     "onset_lead_frames_vs_vis": 1.4,
+     "peak_lag_frames_vs_vis": -0.4,
+     "nearest_cut_t": 31.8,
+     "onset_lead_frames_vs_cut": 1.4,
+     "peak_lufs_100ms": -25.1,
+     "re_voice_lu": -10.1
+    },
+    {
+     "t_onset": 32.411,
+     "t_peak": 32.436,
+     "frame": 972,
+     "dur_s": 0.05,
+     "type": "rising swell + shutter barrage (32.4-33.6)",
+     "visual_event": "camera flashes",
+     "confidence": "high",
+     "peak_rms50_dbfs": -37.0,
+     "re_voice_peak_db": -22.8,
+     "centroid_hz": 6415,
+     "nearest_vis_change_t": 31.867,
+     "onset_lead_frames_vs_vis": -16.3,
+     "peak_lag_frames_vs_vis": 17.1,
+     "nearest_cut_t": 31.8,
+     "onset_lead_frames_vs_cut": -18.3,
+     "peak_lufs_100ms": -34.9,
+     "re_voice_lu": -19.9
+    },
+    {
+     "t_onset": 33.738,
+     "t_peak": 33.878,
+     "frame": 1012,
+     "dur_s": 0.688,
+     "type": "implosion whoosh + sub",
+     "visual_event": "painting collapses to point 33.90",
+     "confidence": "high",
+     "peak_rms50_dbfs": -26.7,
+     "re_voice_peak_db": -12.6,
+     "centroid_hz": 3052,
+     "nearest_vis_change_t": 33.9,
+     "onset_lead_frames_vs_vis": 4.9,
+     "peak_lag_frames_vs_vis": -0.7,
+     "nearest_cut_t": 33.967,
+     "onset_lead_frames_vs_cut": 6.9,
+     "peak_lufs_100ms": -27.0,
+     "re_voice_lu": -12.0
+    },
+    {
+     "t_onset": 36.233,
+     "t_peak": 36.527,
+     "frame": 1087,
+     "dur_s": 0.374,
+     "type": "sub swell + crack (36.46)",
+     "visual_event": "cut 36.50 to 'EDITORS'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -8.9,
+     "re_voice_peak_db": 5.2,
+     "centroid_hz": 146,
+     "nearest_vis_change_t": 36.5,
+     "onset_lead_frames_vs_vis": 8.0,
+     "peak_lag_frames_vs_vis": 0.8,
+     "nearest_cut_t": 36.5,
+     "onset_lead_frames_vs_cut": 8.0,
+     "peak_lufs_100ms": -13.7,
+     "re_voice_lu": 1.3
+    },
+    {
+     "t_onset": 36.637,
+     "t_peak": 36.662,
+     "frame": 1099,
+     "dur_s": 0.175,
+     "type": "tick x4 (36.64-37.37)",
+     "visual_event": "title letters / hands",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -20.1,
+     "re_voice_peak_db": -5.9,
+     "centroid_hz": 808,
+     "nearest_vis_change_t": 36.5,
+     "onset_lead_frames_vs_vis": -4.1,
+     "peak_lag_frames_vs_vis": 4.9,
+     "nearest_cut_t": 36.5,
+     "onset_lead_frames_vs_cut": -4.1,
+     "peak_lufs_100ms": -26.2,
+     "re_voice_lu": -11.2
+    },
+    {
+     "t_onset": 37.869,
+     "t_peak": 38.034,
+     "frame": 1136,
+     "dur_s": 0.284,
+     "type": "card slides ~1 s",
+     "visual_event": "hands push .AEP cards",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -31.7,
+     "re_voice_peak_db": -17.5,
+     "centroid_hz": 1454,
+     "nearest_vis_change_t": 36.5,
+     "onset_lead_frames_vs_vis": -41.1,
+     "peak_lag_frames_vs_vis": 46.0,
+     "nearest_cut_t": 36.5,
+     "onset_lead_frames_vs_cut": -41.1,
+     "peak_lufs_100ms": -35.9,
+     "re_voice_lu": -20.9
+    }
+   ],
+   "sfx_density_per_min": 41.3,
+   "sync": {
+    "cuts_s": [
+     0.367,
+     2.533,
+     12.233,
+     14.233,
+     18.333,
+     20.167,
+     22.6,
+     25.7,
+     28.667,
+     31.8,
+     33.967,
+     36.5
+    ],
+    "cuts_on_beat_frac_pm2f": 0.17,
+    "chance": 0.26,
+    "cut_to_nearest_word_onset_frames": [
+     -0.8,
+     -5.6,
+     -2.2,
+     -5.8,
+     5.9,
+     1.3,
+     -13.2,
+     9.6,
+     4.6,
+     1.8,
+     -0.8,
+     7.5
+    ],
+    "cuts_within_3f_of_word_onset": 0.42,
+    "chance_within_3f": 0.47,
+    "sfx_onset_lead_frames_vs_cut_median_within10f": 6.9
+   }
+  },
+  "3": {
+   "topic": "Christopher Nolan's The Odyssey",
+   "duration_s": 27.284,
+   "codec": "AAC-LC 44.1 kHz stereo 64 kbps",
+   "loudness": {
+    "integrated_lufs": -14.3,
+    "lra_lu": 1.7,
+    "true_peak_dbtp_ffmpeg": 0.9,
+    "sample_peak_dbfs": -0.0,
+    "short_term_lufs": {
+     "min": -15.7,
+     "max": -13.1,
+     "p10": -15.1,
+     "p95": -13.4
+    },
+    "first_0p3s_lufs": -13.0,
+    "last_0p3s_lufs": -24.7
+   },
+   "stereo": {
+    "lr_correlation": 0.9018,
+    "side_minus_mid_db": -12.7,
+    "l_minus_r_db": -0.78,
+    "voice_stem_side_minus_mid_db": -36.3,
+    "music_stem_side_minus_mid_db": -7.5
+   },
+   "balance": {
+    "voice_momentary_median_lufs_speaking": -15.1,
+    "music_momentary_median_lufs_speaking": -29.7,
+    "voice_minus_music_lu": 14.6,
+    "music_vs_voice_level_correlation": -0.097,
+    "ducking": "none measurable: the bed stays flat through pauses; level rises in gaps come from SFX bleeding into the music stem",
+    "sfx_peak100ms_re_voice_median_lu": {
+     "median": 2.7,
+     "p10_p90": [
+      -13.6,
+      3.5
+     ]
+    }
+   },
+   "voice": {
+    "n_words": 69,
+    "wpm_overall": 154.4,
+    "wpm_narration": 156.2,
+    "wpm_cta": 156.8,
+    "articulation_syll_per_s": 5.16,
+    "pause_sentence_s": {
+     "n": 4,
+     "median": 0.359,
+     "min": 0.21,
+     "max": 0.545
+    },
+    "pause_phrase_s": {
+     "n": 4,
+     "median": 0.387,
+     "min": 0.24,
+     "max": 0.671
+    },
+    "pitch_hz": {
+     "median": 193.8,
+     "p5": 151.2,
+     "p95": 329.2,
+     "range_p5_p95_semitones": 13.5,
+     "stdev_semitones": 3.92,
+     "voiced_frames": 2047
+    },
+    "spectrum": {
+     "band_db_re_300_3k": {
+      "sub_<60": -22.6,
+      "60-100": -34.2,
+      "100-200": -1.4,
+      "200-500": 0.1,
+      "500-1k": -5.3,
+      "1-2k": -6.5,
+      "2-4k": -10.1,
+      "4-6k": -18.3,
+      "6-10k": -19.6,
+      "10-14k": -21.4,
+      "14-20k": -30.9
+     },
+     "octave_tilt_db_per_oct_500_8k": -3.37,
+     "lowcut_minus6db_hz": 140.0,
+     "lowcut_minus20db_hz": 113.0,
+     "hf_extent_hz_at_minus40db": 21759.0,
+     "spectral_centroid_hz": 614.0
+    },
+    "dynamics": {
+     "crest_factor_db_speech": 15.3,
+     "crest_factor_db_p999": 13.0,
+     "rms50ms_p95_minus_p10_db": 19.0,
+     "rms50ms_p95_minus_p50_db": 4.7,
+     "word_peak_db_stdev": 1.59,
+     "voice_momentary_lufs_p10_p90": [
+      -16.1,
+      -12.6
+     ]
+    },
+    "sibilance": {
+     "sibilant_frames_ratio": 0.106,
+     "sibilant_frame_level_minus_vowel_frame_level_db": -11.1,
+     "max_sib_minus_body_db": 32.9
+    },
+    "tail_t20_median_s": 0.075,
+    "gap_floor_minus_speech_db": -37.4
+   },
+   "transcript_words": [
+    {
+     "w": "Before",
+     "t0": 0.06,
+     "t1": 0.4
+    },
+    {
+     "w": "you",
+     "t0": 0.4,
+     "t1": 0.6
+    },
+    {
+     "w": "watch",
+     "t0": 0.6,
+     "t1": 0.92
+    },
+    {
+     "w": "Christopher",
+     "t0": 0.92,
+     "t1": 1.28
+    },
+    {
+     "w": "Nolan's",
+     "t0": 1.28,
+     "t1": 1.88
+    },
+    {
+     "w": "The",
+     "t0": 1.88,
+     "t1": 2.04
+    },
+    {
+     "w": "Odyssey,",
+     "t0": 2.04,
+     "t1": 2.42
+    },
+    {
+     "w": "here's",
+     "t0": 2.93,
+     "t1": 3.3
+    },
+    {
+     "w": "what",
+     "t0": 3.3,
+     "t1": 3.44
+    },
+    {
+     "w": "you",
+     "t0": 3.44,
+     "t1": 3.54
+    },
+    {
+     "w": "need",
+     "t0": 3.54,
+     "t1": 3.7
+    },
+    {
+     "w": "to",
+     "t0": 3.7,
+     "t1": 3.84
+    },
+    {
+     "w": "know.",
+     "t0": 3.84,
+     "t1": 4.12
+    },
+    {
+     "w": "The",
+     "t0": 4.33,
+     "t1": 4.48
+    },
+    {
+     "w": "film",
+     "t0": 4.48,
+     "t1": 4.74
+    },
+    {
+     "w": "broke",
+     "t0": 4.74,
+     "t1": 5.06
+    },
+    {
+     "w": "records",
+     "t0": 5.06,
+     "t1": 5.54
+    },
+    {
+     "w": "before",
+     "t0": 5.54,
+     "t1": 5.9
+    },
+    {
+     "w": "release,",
+     "t0": 5.9,
+     "t1": 6.48
+    },
+    {
+     "w": "but",
+     "t0": 6.74,
+     "t1": 6.86
+    },
+    {
+     "w": "quickly",
+     "t0": 6.86,
+     "t1": 7.24
+    },
+    {
+     "w": "sparked",
+     "t0": 7.24,
+     "t1": 7.64
+    },
+    {
+     "w": "backlash.",
+     "t0": 7.64,
+     "t1": 8.1
+    },
+    {
+     "w": "Fans",
+     "t0": 8.64,
+     "t1": 8.94
+    },
+    {
+     "w": "criticized",
+     "t0": 8.94,
+     "t1": 9.48
+    },
+    {
+     "w": "the",
+     "t0": 9.48,
+     "t1": 9.84
+    },
+    {
+     "w": "modern",
+     "t0": 9.84,
+     "t1": 10.14
+    },
+    {
+     "w": "dialogue",
+     "t0": 10.14,
+     "t1": 10.64
+    },
+    {
+     "w": "and",
+     "t0": 10.64,
+     "t1": 11.12
+    },
+    {
+     "w": "major",
+     "t0": 11.12,
+     "t1": 11.46
+    },
+    {
+     "w": "changes",
+     "t0": 11.46,
+     "t1": 11.92
+    },
+    {
+     "w": "to",
+     "t0": 11.92,
+     "t1": 12.18
+    },
+    {
+     "w": "Homer's",
+     "t0": 12.18,
+     "t1": 12.56
+    },
+    {
+     "w": "original",
+     "t0": 12.56,
+     "t1": 12.88
+    },
+    {
+     "w": "story,",
+     "t0": 12.88,
+     "t1": 13.4
+    },
+    {
+     "w": "with",
+     "t0": 13.64,
+     "t1": 13.74
+    },
+    {
+     "w": "many",
+     "t0": 13.74,
+     "t1": 13.92
+    },
+    {
+     "w": "claiming",
+     "t0": 13.92,
+     "t1": 14.34
+    },
+    {
+     "w": "Odysseus",
+     "t0": 14.34,
+     "t1": 15.16
+    },
+    {
+     "w": "no",
+     "t0": 15.16,
+     "t1": 15.44
+    },
+    {
+     "w": "longer",
+     "t0": 15.44,
+     "t1": 15.74
+    },
+    {
+     "w": "feels",
+     "t0": 15.74,
+     "t1": 16.08
+    },
+    {
+     "w": "like",
+     "t0": 16.08,
+     "t1": 16.3
+    },
+    {
+     "w": "the",
+     "t0": 16.3,
+     "t1": 16.44
+    },
+    {
+     "w": "legendary",
+     "t0": 16.44,
+     "t1": 16.92
+    },
+    {
+     "w": "mastermind.",
+     "t0": 16.92,
+     "t1": 17.68
+    },
+    {
+     "w": "Did",
+     "t0": 18.05,
+     "t1": 18.24
+    },
+    {
+     "w": "Nolan",
+     "t0": 18.24,
+     "t1": 18.64
+    },
+    {
+     "w": "reinvent",
+     "t0": 18.64,
+     "t1": 19.08
+    },
+    {
+     "w": "a",
+     "t0": 19.08,
+     "t1": 19.3
+    },
+    {
+     "w": "classic",
+     "t0": 19.3,
+     "t1": 19.7
+    },
+    {
+     "w": "or",
+     "t0": 19.7,
+     "t1": 20.18
+    },
+    {
+     "w": "betray",
+     "t0": 20.18,
+     "t1": 20.52
+    },
+    {
+     "w": "it?",
+     "t0": 20.52,
+     "t1": 20.8
+    },
+    {
+     "w": "If",
+     "t0": 21.14,
+     "t1": 21.26
+    },
+    {
+     "w": "you",
+     "t0": 21.26,
+     "t1": 21.36
+    },
+    {
+     "w": "want",
+     "t0": 21.36,
+     "t1": 21.52
+    },
+    {
+     "w": "the",
+     "t0": 21.52,
+     "t1": 21.66
+    },
+    {
+     "w": "project",
+     "t0": 21.66,
+     "t1": 22.0
+    },
+    {
+     "w": "file",
+     "t0": 22.0,
+     "t1": 22.3
+    },
+    {
+     "w": "for",
+     "t0": 22.3,
+     "t1": 22.48
+    },
+    {
+     "w": "this",
+     "t0": 22.48,
+     "t1": 22.66
+    },
+    {
+     "w": "video,",
+     "t0": 22.66,
+     "t1": 23.04
+    },
+    {
+     "w": "visit",
+     "t0": 23.71,
+     "t1": 24.04
+    },
+    {
+     "w": "earnedits.com",
+     "t0": 24.04,
+     "t1": 25.48
+    },
+    {
+     "w": "and",
+     "t0": 25.85,
+     "t1": 26.06
+    },
+    {
+     "w": "download",
+     "t0": 26.06,
+     "t1": 26.42
+    },
+    {
+     "w": "it",
+     "t0": 26.42,
+     "t1": 26.64
+    },
+    {
+     "w": "now.",
+     "t0": 26.64,
+     "t1": 26.88
+    }
+   ],
+   "music": {
+    "tempo_bpm": 120.0,
+    "evidence": "strongest grid of the three (comb strength 3.85x mean); ACF peaks 0.499 s and 1.997 s; bass riff E-G-A-E repeating every 2.0 s bar",
+    "tool_claim_121_6": "close but 120.0 is the measured value",
+    "neon_claim_100_104": "rejected",
+    "key": "E minor (pentatonic riff E-G-A); tool's F major rejected",
+    "bass_0p5s": "E G A# E E G A E E G A E E F# F# F# E G A E E G F E E G E C E G A E E G F E F G A B E G F E E G A D# E G A C# F G A",
+    "genre": "modern groove (lo-fi / funk-hop): kick+snare, bass riff, keys stabs; percussive energy >= harmonic (+1.9 dB)",
+    "bed_level_lufs_speaking": -29.7
+   },
+   "sfx_verified": [
+    {
+     "t_onset": 0.135,
+     "t_peak": 0.244,
+     "frame": 4,
+     "dur_s": 0.205,
+     "type": "sub thump 0.2 s",
+     "visual_event": "video start, hallway",
+     "confidence": "high",
+     "peak_rms50_dbfs": -5.3,
+     "re_voice_peak_db": 8.7,
+     "centroid_hz": 53,
+     "nearest_vis_change_t": 0.167,
+     "onset_lead_frames_vs_vis": 1.0,
+     "peak_lag_frames_vs_vis": 2.3,
+     "nearest_cut_t": 3.0,
+     "onset_lead_frames_vs_cut": 86.0,
+     "peak_lufs_100ms": -11.0,
+     "re_voice_lu": 4.1
+    },
+    {
+     "t_onset": 2.933,
+     "t_peak": 2.958,
+     "frame": 88,
+     "dur_s": 0.06,
+     "type": "crack + tick (3.06)",
+     "visual_event": "cut 3.00 to linen card",
+     "confidence": "high",
+     "peak_rms50_dbfs": -26.0,
+     "re_voice_peak_db": -11.9,
+     "centroid_hz": 8352,
+     "nearest_vis_change_t": 2.933,
+     "onset_lead_frames_vs_vis": 0.0,
+     "peak_lag_frames_vs_vis": 0.8,
+     "nearest_cut_t": 3.0,
+     "onset_lead_frames_vs_cut": 2.0,
+     "peak_lufs_100ms": -25.8,
+     "re_voice_lu": -10.7
+    },
+    {
+     "t_onset": 4.33,
+     "t_peak": 5.218,
+     "frame": 130,
+     "dur_s": 0.918,
+     "type": "crack + crowd applause & shutters (4.33-6.4)",
+     "visual_event": "cut 4.40 Oscar stage, flashes",
+     "confidence": "high",
+     "peak_rms50_dbfs": -19.1,
+     "re_voice_peak_db": -5.0,
+     "centroid_hz": 4967,
+     "nearest_vis_change_t": 4.333,
+     "onset_lead_frames_vs_vis": 0.1,
+     "peak_lag_frames_vs_vis": 26.5,
+     "nearest_cut_t": 4.4,
+     "onset_lead_frames_vs_cut": 2.1,
+     "peak_lufs_100ms": -17.4,
+     "re_voice_lu": -2.3
+    },
+    {
+     "t_onset": 6.485,
+     "t_peak": 6.595,
+     "frame": 195,
+     "dur_s": 0.15,
+     "type": "snap / scratch burst",
+     "visual_event": "grade snaps gold to blue, cut 6.63",
+     "confidence": "high",
+     "peak_rms50_dbfs": -20.4,
+     "re_voice_peak_db": -6.3,
+     "centroid_hz": 5510,
+     "nearest_vis_change_t": 6.467,
+     "onset_lead_frames_vs_vis": -0.5,
+     "peak_lag_frames_vs_vis": 3.8,
+     "nearest_cut_t": 6.633,
+     "onset_lead_frames_vs_cut": 4.4,
+     "peak_lufs_100ms": -19.3,
+     "re_voice_lu": -4.2
+    },
+    {
+     "t_onset": 6.73,
+     "t_peak": 6.864,
+     "frame": 202,
+     "dur_s": 0.239,
+     "type": "low murmur / groan",
+     "visual_event": "angry fists",
+     "confidence": "medium",
+     "peak_rms50_dbfs": -40.0,
+     "re_voice_peak_db": -25.9,
+     "centroid_hz": 1091,
+     "nearest_vis_change_t": 6.733,
+     "onset_lead_frames_vs_vis": 0.1,
+     "peak_lag_frames_vs_vis": 3.9,
+     "nearest_cut_t": 6.633,
+     "onset_lead_frames_vs_cut": -2.9,
+     "peak_lufs_100ms": -42.5,
+     "re_voice_lu": -27.4
+    },
+    {
+     "t_onset": 8.401,
+     "t_peak": 8.615,
+     "frame": 252,
+     "dur_s": 0.269,
+     "type": "whoosh + fly-by",
+     "visual_event": "cut 8.60 Galaxy Theatre, airplane",
+     "confidence": "high",
+     "peak_rms50_dbfs": -38.5,
+     "re_voice_peak_db": -24.4,
+     "centroid_hz": 913,
+     "nearest_vis_change_t": 8.533,
+     "onset_lead_frames_vs_vis": 4.0,
+     "peak_lag_frames_vs_vis": 2.5,
+     "nearest_cut_t": 8.6,
+     "onset_lead_frames_vs_cut": 6.0,
+     "peak_lufs_100ms": -40.4,
+     "re_voice_lu": -25.3
+    },
+    {
+     "t_onset": 10.167,
+     "t_peak": 10.277,
+     "frame": 305,
+     "dur_s": 0.2,
+     "type": "sub thump",
+     "visual_event": "cut 10.00-10.17, bubble 'i hate it'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -6.0,
+     "re_voice_peak_db": 8.1,
+     "centroid_hz": 68,
+     "nearest_vis_change_t": 10.167,
+     "onset_lead_frames_vs_vis": 0.0,
+     "peak_lag_frames_vs_vis": 3.3,
+     "nearest_cut_t": 10.0,
+     "onset_lead_frames_vs_cut": -5.0,
+     "peak_lufs_100ms": -11.9,
+     "re_voice_lu": 3.2
+    },
+    {
+     "t_onset": 11.14,
+     "t_peak": 11.249,
+     "frame": 334,
+     "dur_s": 0.2,
+     "type": "sub thump + tick (11.23)",
+     "visual_event": "pan cut 11.10, bubble",
+     "confidence": "high",
+     "peak_rms50_dbfs": -6.5,
+     "re_voice_peak_db": 7.6,
+     "centroid_hz": 68,
+     "nearest_vis_change_t": 11.167,
+     "onset_lead_frames_vs_vis": 0.8,
+     "peak_lag_frames_vs_vis": 2.5,
+     "nearest_cut_t": 11.1,
+     "onset_lead_frames_vs_cut": -1.2,
+     "peak_lufs_100ms": -11.6,
+     "re_voice_lu": 3.5
+    },
+    {
+     "t_onset": 12.302,
+     "t_peak": 12.447,
+     "frame": 369,
+     "dur_s": 0.284,
+     "type": "sub thump + tick (12.49)",
+     "visual_event": "pan cut 12.33, bubble",
+     "confidence": "high",
+     "peak_rms50_dbfs": -6.4,
+     "re_voice_peak_db": 7.7,
+     "centroid_hz": 66,
+     "nearest_vis_change_t": 12.333,
+     "onset_lead_frames_vs_vis": 0.9,
+     "peak_lag_frames_vs_vis": 3.4,
+     "nearest_cut_t": 12.333,
+     "onset_lead_frames_vs_cut": 0.9,
+     "peak_lufs_100ms": -11.9,
+     "re_voice_lu": 3.2
+    },
+    {
+     "t_onset": 13.075,
+     "t_peak": 13.215,
+     "frame": 392,
+     "dur_s": 0.229,
+     "type": "sub thump + tick (13.19)",
+     "visual_event": "whip back to wide 13.17, 'story.'",
+     "confidence": "high",
+     "peak_rms50_dbfs": -6.6,
+     "re_voice_peak_db": 7.5,
+     "centroid_hz": 55,
+     "nearest_vis_change_t": 13.1,
+     "onset_lead_frames_vs_vis": 0.8,
+     "peak_lag_frames_vs_vis": 3.5,
+     "nearest_cut_t": 13.167,
+     "onset_lead_frames_vs_cut": 2.8,
+     "peak_lufs_100ms": -12.1,
+     "re_voice_lu": 3.0
+    },
+    {
+     "t_onset": 13.589,
+     "t_peak": 13.704,
+     "frame": 408,
+     "dur_s": 0.21,
+     "type": "sub thump + tick",
+     "visual_event": "cut 13.60 Odysseus chamber",
+     "confidence": "high",
+     "peak_rms50_dbfs": -9.0,
+     "re_voice_peak_db": 5.0,
+     "centroid_hz": 47,
+     "nearest_vis_change_t": 13.6,
+     "onset_lead_frames_vs_vis": 0.3,
+     "peak_lag_frames_vs_vis": 3.1,
+     "nearest_cut_t": 13.6,
+     "onset_lead_frames_vs_cut": 0.3,
+     "peak_lufs_100ms": -17.9,
+     "re_voice_lu": -2.8
+    },
+    {
+     "t_onset": 14.467,
+     "t_peak": 14.502,
+     "frame": 434,
+     "dur_s": 0.065,
+     "type": "zip crack",
+     "visual_event": "spiral ribbon, 14.43-14.53",
+     "confidence": "high",
+     "peak_rms50_dbfs": -24.9,
+     "re_voice_peak_db": -10.8,
+     "centroid_hz": 8175,
+     "nearest_vis_change_t": 14.433,
+     "onset_lead_frames_vs_vis": -1.0,
+     "peak_lag_frames_vs_vis": 2.1,
+     "nearest_cut_t": 14.533,
+     "onset_lead_frames_vs_cut": 2.0,
+     "peak_lufs_100ms": -24.6,
+     "re_voice_lu": -9.5
+    },
+    {
+     "t_onset": 15.235,
+     "t_peak": 15.27,
+     "frame": 457,
+     "dur_s": 0.065,
+     "type": "crack + sub thump (15.44)",
+     "visual_event": "cut 15.27",
+     "confidence": "high",
+     "peak_rms50_dbfs": -25.2,
+     "re_voice_peak_db": -11.1,
+     "centroid_hz": 8004,
+     "nearest_vis_change_t": 15.267,
+     "onset_lead_frames_vs_vis": 1.0,
+     "peak_lag_frames_vs_vis": 0.1,
+     "nearest_cut_t": 15.267,
+     "onset_lead_frames_vs_cut": 1.0,
+     "peak_lufs_100ms": -25.1,
+     "re_voice_lu": -10.0
+    },
+    {
+     "t_onset": 17.201,
+     "t_peak": 17.241,
+     "frame": 516,
+     "dur_s": 0.075,
+     "type": "sub thump + tick",
+     "visual_event": "'mastermind' highlighter",
+     "confidence": "high",
+     "peak_rms50_dbfs": -6.8,
+     "re_voice_peak_db": 7.2,
+     "centroid_hz": 58,
+     "nearest_vis_change_t": 17.2,
+     "onset_lead_frames_vs_vis": -0.0,
+     "peak_lag_frames_vs_vis": 1.2,
+     "nearest_cut_t": 18.033,
+     "onset_lead_frames_vs_cut": 25.0,
+     "peak_lufs_100ms": -12.1,
+     "re_voice_lu": 3.0
+    },
+    {
+     "t_onset": 17.999,
+     "t_peak": 18.024,
+     "frame": 540,
+     "dur_s": 0.06,
+     "type": "tick + sub thump",
+     "visual_event": "cut 18.03 to Nolan card",
+     "confidence": "high",
+     "peak_rms50_dbfs": -12.1,
+     "re_voice_peak_db": 1.9,
+     "centroid_hz": 949,
+     "nearest_vis_change_t": 18.033,
+     "onset_lead_frames_vs_vis": 1.0,
+     "peak_lag_frames_vs_vis": -0.3,
+     "nearest_cut_t": 18.033,
+     "onset_lead_frames_vs_cut": 1.0,
+     "peak_lufs_100ms": -12.9,
+     "re_voice_lu": 2.2
+    },
+    {
+     "t_onset": 19.9,
+     "t_peak": 20.015,
+     "frame": 597,
+     "dur_s": 0.205,
+     "type": "sub thump + crack",
+     "visual_event": "zoom-out cut 20.00",
+     "confidence": "high",
+     "peak_rms50_dbfs": -6.1,
+     "re_voice_peak_db": 8.0,
+     "centroid_hz": 99,
+     "nearest_vis_change_t": 19.933,
+     "onset_lead_frames_vs_vis": 1.0,
+     "peak_lag_frames_vs_vis": 2.5,
+     "nearest_cut_t": 20.0,
+     "onset_lead_frames_vs_cut": 3.0,
+     "peak_lufs_100ms": -11.6,
+     "re_voice_lu": 3.5
+    },
+    {
+     "t_onset": 21.132,
+     "t_peak": 21.501,
+     "frame": 634,
+     "dur_s": 0.444,
+     "type": "low slide 0.44 s",
+     "visual_event": "tablet slides onto desk 21.10",
+     "confidence": "high",
+     "peak_rms50_dbfs": -6.0,
+     "re_voice_peak_db": 8.1,
+     "centroid_hz": 65,
+     "nearest_vis_change_t": 21.1,
+     "onset_lead_frames_vs_vis": -1.0,
+     "peak_lag_frames_vs_vis": 12.0,
+     "nearest_cut_t": 21.1,
+     "onset_lead_frames_vs_cut": -1.0,
+     "peak_lufs_100ms": -11.5,
+     "re_voice_lu": 3.6
+    },
+    {
+     "t_onset": 23.217,
+     "t_peak": 23.347,
+     "frame": 697,
+     "dur_s": 0.22,
+     "type": "sub thump + crack",
+     "visual_event": "punch-in cut 23.30",
+     "confidence": "high",
+     "peak_rms50_dbfs": -6.1,
+     "re_voice_peak_db": 8.0,
+     "centroid_hz": 55,
+     "nearest_vis_change_t": 23.233,
+     "onset_lead_frames_vs_vis": 0.5,
+     "peak_lag_frames_vs_vis": 3.4,
+     "nearest_cut_t": 23.3,
+     "onset_lead_frames_vs_cut": 2.5,
+     "peak_lufs_100ms": -11.9,
+     "re_voice_lu": 3.2
+    },
+    {
+     "t_onset": 25.861,
+     "t_peak": 26.355,
+     "frame": 776,
+     "dur_s": 0.564,
+     "type": "sub thump / pull-back",
+     "visual_event": "zoom-out cut 26.03",
+     "confidence": "high",
+     "peak_rms50_dbfs": -6.4,
+     "re_voice_peak_db": 7.7,
+     "centroid_hz": 53,
+     "nearest_vis_change_t": 25.867,
+     "onset_lead_frames_vs_vis": 0.2,
+     "peak_lag_frames_vs_vis": 14.6,
+     "nearest_cut_t": 26.033,
+     "onset_lead_frames_vs_cut": 5.2,
+     "peak_lufs_100ms": -12.4,
+     "re_voice_lu": 2.7
+    }
+   ],
+   "sfx_density_per_min": 41.8,
+   "sync": {
+    "cuts_s": [
+     3.0,
+     3.667,
+     4.4,
+     6.633,
+     8.6,
+     10.0,
+     11.1,
+     12.333,
+     13.167,
+     13.6,
+     14.533,
+     15.267,
+     18.033,
+     20.0,
+     21.1,
+     21.467,
+     23.3,
+     26.033
+    ],
+    "cuts_on_beat_frac_pm2f": 0.39,
+    "chance": 0.27,
+    "cut_to_nearest_word_onset_frames": [
+     -2.0,
+     1.0,
+     -2.1,
+     3.2,
+     1.3,
+     4.2,
+     0.6,
+     -4.6,
+     -8.6,
+     1.2,
+     -5.8,
+     -3.2,
+     0.6,
+     5.4,
+     1.3,
+     1.6,
+     12.3,
+     0.8
+    ],
+    "cuts_within_3f_of_word_onset": 0.56,
+    "chance_within_3f": 0.49,
+    "sfx_onset_lead_frames_vs_cut_median_within10f": 2.0
+   }
+  }
+ },
+ "recipe": {
+  "tts": {
+   "engine": "ElevenLabs, highest-quality narration model on the account (Multilingual v2, or v3 if it gives steadier pacing)",
+   "voice_brief": "American English female, late 20s to 30s, crisp and articulate, bright upper-mid presence, confident explainer/news delivery, slightly intrigued on hooks, no vocal fry, no breathiness; close-mic, dry",
+   "voice_search_filters": [
+    "Language: English (American)",
+    "Gender: female",
+    "Use case: narration / informative / news",
+    "Descriptors: confident, crisp, clear"
+   ],
+   "settings_reference_match": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 1.06
+   },
+   "settings_wicked_ages_dark": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "use_speaker_boost": true,
+    "speed": 1.0,
+    "note": "same voice, slower and steadier; target 145-150 WPM narration"
+   },
+   "targets": {
+    "wpm_narration": [
+     156,
+     163
+    ],
+    "wpm_cta": [
+     118,
+     157
+    ],
+    "f0_median_hz": [
+     194,
+     203
+    ],
+    "f0_p5_p95_hz": [
+     145,
+     330
+    ],
+    "range_semitones_p5_p95": [
+     11,
+     13.5
+    ],
+    "articulation_syll_per_s": [
+     4.8,
+     5.4
+    ]
+   },
+   "generation": "one TTS call per sentence (or per two sentences) so pauses can be set in the edit; spell names phonetically if needed: 'Hedy LAM-ar', 'Edvard MOONK', 'oh-DISS-ee-us'",
+   "pause_edit": {
+    "between_words": "none (keep TTS connected speech)",
+    "phrase_comma_s": [
+     0.18,
+     0.4
+    ],
+    "sentence_s": [
+     0.22,
+     0.55
+    ],
+    "before_twist_or_CTA_s": [
+     0.7,
+     1.0
+    ],
+    "trim_tts_silence_threshold_db": -45
+   }
+  },
+  "vo_chain": [
+   {
+    "step": "trim + pause edit",
+    "detail": "cut TTS leading/trailing silence at -45 dBFS, then set gaps per pause_edit"
+   },
+   {
+    "step": "high-pass",
+    "detail": "4th-order (24 dB/oct) Butterworth at 125 Hz; reference is -6 dB at 135 Hz and -20 dB at 118 Hz"
+   },
+   {
+    "step": "match EQ",
+    "detail": "shape the long-term spectrum to the reference bands (dB re the 300-3k band): 100-200 -1, 200-500 0, 500-1k -5, 1-2k -6, 2-4k -9.5, 4-6k -16, 6-10k -18, 10-14k -23; spectral tilt -3 dB/oct from 500 Hz to 8 kHz"
+   },
+   {
+    "step": "de-esser",
+    "detail": "5.5-9 kHz split band, threshold so sibilant frames sit 10-11 dB under vowel frames (measured -10 to -11 dB)"
+   },
+   {
+    "step": "compressor",
+    "detail": "3:1, threshold so gain reduction is 4-6 dB on stressed syllables, attack 5 ms, release 60 ms, RMS detector"
+   },
+   {
+    "step": "peak limiter",
+    "detail": "ceiling -3 dBFS on the voice bus, lookahead 2 ms"
+   },
+   {
+    "step": "level",
+    "detail": "voice momentary median while speaking = -15 LUFS (measured -14.6 to -15.1); momentary p10-p90 spread about 3.5 LU"
+   },
+   {
+    "step": "space",
+    "detail": "none: no reverb, no room; reference tails fall 20 dB in 0.08-0.19 s, pauses are 37-39 dB below speech (ref2, ref3)"
+   },
+   {
+    "step": "pan",
+    "detail": "mono, centre (voice side channel is 24-36 dB under mid)"
+   }
+  ],
+  "ffmpeg_vo_chain": "ffmpeg -i vo_raw.wav -af \"highpass=f=125:poles=2,highpass=f=125:poles=2,equalizer=f=700:t=q:w=1.0:g=-3,equalizer=f=3000:t=q:w=1.2:g=-1.5,deesser=i=0.4:m=0.5:f=0.5,acompressor=threshold=-24dB:ratio=3:attack=5:release=60:makeup=3,alimiter=limit=0.7:attack=2:release=50\" -ar 48000 vo_proc.wav",
+  "music": {
+   "reference_blueprint": "ref2 (120 BPM tense ostinato, tonic D) for Wicked Ages; ref3 groove and ref1 ambient are not on-brand",
+   "bed_level": "music momentary median while the voice speaks: -25 LUFS for a ref2-style bed (10 LU under voice), -27 to -29 LUFS for denser scripts (ref3 = 14.6 LU, ref1 = 16.5 LU under)",
+   "ducking": "references show none. Use a static bed; optional sidechain of 2 dB max (attack 30 ms, release 300 ms) only if the track has loud sustained mids at 1-4 kHz",
+   "start": "music at full bed level from frame 0, no fade-in (first 0.3 s of each reference is -11.8 to -13.2 LUFS)",
+   "end": "pull the bed down 10-15 dB across the CTA / last 4-5 s, or end on a downbeat hit with a 0.3-0.5 s tail; mix falls to -16.5 to -24.7 LUFS in the last 0.3 s",
+   "edit": "pick or build a 120 BPM track; grid unit 0.5 s (15 frames at 30 fps), bar 2.0 s (60 frames); place section changes (drop, build, stop) on the story turns, not on every cut",
+   "cuts_on_beat": "not required: reference cuts land on beats no more often than chance (14%, 17%, 39% vs 26-27% chance); cuts follow speech and SFX",
+   "library_search_terms": [
+    "dark cinematic ostinato 120 bpm",
+    "tense documentary underscore D minor",
+    "staccato strings suspense pulse",
+    "true crime investigation piano pulse",
+    "mysterious history documentary background",
+    "dark academia orchestral tension",
+    "minimal piano ostinato thriller"
+   ],
+   "free_sources": [
+    "Pixabay Music (Pixabay licence, no attribution)",
+    "YouTube Audio Library (check per-track attribution)",
+    "Incompetech / Kevin MacLeod (CC-BY 4.0, credit needed)",
+    "Free Music Archive (filter CC-BY / CC0, check NC)",
+    "Uppbeat free tier (credit and limits apply)"
+   ],
+   "darker_variant": {
+    "tempo_bpm": 120,
+    "key": "D minor, with Phrygian Eb colour on reveals",
+    "progression_2_bars_each": [
+     "Dm (pedal D)",
+     "Bb",
+     "C",
+     "A (or A7) on the turn"
+    ],
+    "layers": [
+     "8th-note staccato piano or pizzicato ostinato D-A-F-A",
+     "cello/contrabass drone on D, sawtooth + 400 Hz low-pass if synthesised",
+     "sub boom (40-50 Hz) on dates and chapter turns",
+     "reverse cymbal / noise riser into reveals (2-4 beats)",
+     "distant bell toll on the twist",
+     "strip to drone only under the hook question, full ostinato from the first date stamp"
+    ]
+   },
+   "synth_in_code": "numpy: 48 kHz, 120 BPM; piano-like pluck = sum of 3 detuned partial stacks with exp decay tau 0.25 s; drone = 2 detuned saws through a 2-pole 400 Hz low-pass; sub boom = 55->40 Hz sine sweep, 0.6 s exp decay; riser = white noise through a band-pass sweeping 300 Hz->6 kHz over 2 beats with level ramp +18 dB; render stems separately, bus to -25 LUFS momentary under VO"
+  },
+  "sfx_palette": [
+   {
+    "id": "tick",
+    "use": "label / tag / date pop",
+    "measured": "ref2: same sample reused 6x; centroid 1.97 kHz, 40 ms, peaks 2-3 LU under voice median",
+    "synth": "2.0 kHz sine burst, 1 ms attack, 35 ms exp decay, plus 3 ms high-passed (4 kHz) noise click at -12 dB; no reverb",
+    "source": "Freesound CC0 'ui tick' / 'soft click'",
+    "level_re_voice_lu": -3
+   },
+   {
+    "id": "cut_crack",
+    "use": "transient exactly on whip/motion cuts",
+    "measured": "60-90 ms broadband, centroid 7-9 kHz, peak at the cut frame",
+    "synth": "white noise, 2 kHz high-pass, 1 ms attack, 50 ms decay, slight 8 kHz shelf +3 dB",
+    "source": "Freesound CC0 'whip crack short' / 'swish transient'",
+    "level_re_voice_lu": -8
+   },
+   {
+    "id": "sub_swell",
+    "use": "pre-lap swell into big transitions (ref2)",
+    "measured": "0.4 s, centroid ~45 Hz, onset 7-9 frames before the cut, peak at the cut",
+    "synth": "sine 35->60 Hz rising over 0.27 s with level ramp +15 dB, cut off at the cut frame where cut_crack fires; add 0.1 s band-passed noise layer 300-1500 Hz",
+    "source": "synth",
+    "level_re_voice_lu": 0
+   },
+   {
+    "id": "sub_thump",
+    "use": "hard cuts / bubbles / zooms (ref3 house sound)",
+    "measured": "0.2 s, centroid ~55 Hz, onset 0-1 frame before the cut",
+    "synth": "sine 90->48 Hz pitch drop in 40 ms, 180 ms exp decay, 2 ms attack, soft clip; layer a 15 ms 3 kHz click at -15 dB for phone speakers",
+    "source": "synth",
+    "level_re_voice_lu": -2
+   },
+   {
+    "id": "air_whoosh",
+    "use": "camera pans, slides, push-ins",
+    "measured": "0.3-0.6 s, centroid 1-6.5 kHz, 10-22 LU under voice",
+    "synth": "pink noise through a resonant band-pass sweeping 400 Hz->4 kHz->1.5 kHz, Hann-shaped level envelope peaking 60% in, optional stereo pan sweep",
+    "source": "Freesound CC0 'whoosh' / Pixabay SFX",
+    "level_re_voice_lu": -14
+   },
+   {
+    "id": "typing",
+    "use": "typed captions, search bars",
+    "measured": "ref1: 5-8 clicks, 60-260 ms apart (median ~130 ms), centroid 5-9 kHz, 20-28 LU under voice",
+    "synth": "per keystroke: 4 ms noise burst high-passed at 3 kHz + 10 ms 1.2 kHz damped sine at -10 dB; random spacing 80-160 ms, +-2 dB per hit",
+    "source": "Freesound CC0 'typewriter key' (dark history: typewriter, not laptop keyboard)",
+    "level_re_voice_lu": -20
+   },
+   {
+    "id": "paper_rip",
+    "use": "torn-tape labels, reveals on documents",
+    "measured": "ref2 4.65-4.98 s: 3 bursts 80-180 ms, centroid 2.2-3 kHz, ~16 LU under voice",
+    "synth": "noise burst x3 with 200 Hz random amplitude modulation (crackle), band-pass 1.5-6 kHz",
+    "source": "Freesound CC0 'paper tear' / 'tape rip'",
+    "level_re_voice_lu": -14
+   },
+   {
+    "id": "paper_crumple",
+    "use": "discarded ideas, burning/crumpling edicts",
+    "measured": "ref1 14.46-15.72 s: 6 bursts over 1.3 s, centroid 2-5 kHz",
+    "synth": "6-10 crackle bursts (as paper_rip) at random 100-250 ms spacing, last one a low 'ball' thud at 300 Hz",
+    "source": "Freesound CC0 'paper crumple'",
+    "level_re_voice_lu": -9
+   },
+   {
+    "id": "shutter_barrage",
+    "use": "flashes, press, spotlight",
+    "measured": "ref2 32.4-33.6 s: periodic HF transients ~0.1-0.15 s apart over a rising swell",
+    "synth": "each shutter: two 6 ms clicks 40 ms apart (mirror up/down), high-passed 2 kHz; 8-12 shutters accelerating",
+    "source": "Freesound CC0 'camera shutter'",
+    "level_re_voice_lu": -20
+   },
+   {
+    "id": "flash_riser",
+    "use": "white flash / time jump",
+    "measured": "ref2 9.12 s: 0.2 s HF burst (centroid 14 kHz) then 0.9 s low-mid boom",
+    "synth": "noise riser 2 beats (band-pass sweep up) ending in 0.2 s 8-16 kHz burst + sub_swell tail",
+    "source": "synth or Pixabay 'cinematic riser'",
+    "level_re_voice_lu": -9
+   },
+   {
+    "id": "implosion",
+    "use": "image collapses to a point, end of act",
+    "measured": "ref2 33.74 s: 0.7 s broadband + sub, peak at the collapse frame",
+    "synth": "reversed air_whoosh (0.6 s) into sub_thump at the collapse frame",
+    "source": "synth",
+    "level_re_voice_lu": -12
+   },
+   {
+    "id": "ding_hit",
+    "use": "title card / CTA hit",
+    "measured": "ref1 27.45 s: broadband hit + tonal partial, centroid 3.2 kHz, ~9 LU under voice",
+    "synth": "metal bell partials 1, 2.76, 5.4 x 520 Hz, 1.2 s decay + cut_crack; dark variant: low church bell 98 Hz fundamental, 3 s decay",
+    "source": "Freesound CC0 'bell hit' / 'church bell single'",
+    "level_re_voice_lu": -9
+   },
+   {
+    "id": "flyby",
+    "use": "aircraft, arrows, projectiles crossing frame",
+    "measured": "ref2 10.64 s: 1.6 s band noise centroid 1.6 kHz",
+    "synth": "band-passed noise + 90 Hz saw buzz, doppler pitch glide -3 semitones, pan L->R, level rise-fall",
+    "source": "Freesound CC0 'plane flyby' (dark: 'arrow whoosh', 'cannonball')",
+    "level_re_voice_lu": -11
+   },
+   {
+    "id": "crowd",
+    "use": "reaction beats (cheer, murmur, groan)",
+    "measured": "ref3 4.33-6.4 s applause; 6.73 s low murmur 26 LU under voice",
+    "synth": "not synthesised: library only",
+    "source": "Freesound CC0 'crowd murmur medieval' / 'angry mob' / 'applause'",
+    "level_re_voice_lu": -15
+   },
+   {
+    "id": "dark_foley_kit",
+    "use": "Wicked Ages specific swaps",
+    "measured": "n/a (not in references)",
+    "synth": "quill scratch = 2-4 kHz band-passed noise strokes 150 ms; wax seal = sub_thump + 40 ms 800 Hz squish; chain rattle / wood creak / fire crackle from library",
+    "source": "Freesound CC0, Sonniss GDC bundles (royalty-free)",
+    "level_re_voice_lu": -14
+   }
+  ],
+  "placement_rules": [
+   "Density: one SFX event every 1.2-1.5 s (41-49 per minute measured); 63-79% of SFX onsets sit on top of speech, they do not wait for pauses.",
+   "Every motion cut (whip, push, zoom, match cut) gets a transient: cut_crack whose peak sits on the cut frame (onset 1-2 frames early).",
+   "Big chapter transitions get sub_swell starting 7-9 frames before the cut plus cut_crack on the cut (ref2 pattern).",
+   "Hard cuts in a fast montage get sub_thump at the cut, onset 0-1 frame early (ref3 pattern).",
+   "Label / tag / date pops get the same tick sample every time; series of labels repeat it on the visual rhythm (ref2: 0.50 s spacing).",
+   "Typed text gets a typing train with one click per 1-3 characters; physical actions get literal Foley (paper rip, crumple, shutter, flyby, crowd).",
+   "Not every word card needs a sound: ref2's word-by-word 'And here's a strange fact' has none; ref1's word cards have clicks. Pick one per video and keep it consistent.",
+   "Pans and slides inside a shot get air_whoosh 10-22 LU under the voice; impacts and thumps can reach the voice level (0 to +3 LU at 100 ms peak) but are short.",
+   "One sound family per video: reuse the same 4-6 samples; variety comes from the literal Foley moments.",
+   "No SFX reverb; no SFX panning beyond whoosh/flyby sweeps (voice and ticks centre)."
+  ],
+  "sync_rules": {
+   "sfx_onset_vs_visual": "onset 0-2 frames before the visual change (mode +1 to +2 frames), transient peak on the cut frame or 1 frame after; swells start 7-9 frames early",
+   "cut_vs_word": "where a cut is tied to a word, cut 1 frame before the word onset (median word-onset minus cut: +1.6, +0.25, +0.9 frames); ref1 lands 68% of cuts within 3 frames of a word onset (chance 51%), ref2/ref3 are near chance",
+   "cut_vs_beat": "do not force; use the 0.5 s grid only for section changes and label series"
+  },
+  "master": {
+   "targets": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "lra_lu": "<= 3 (references 1.7-1.9)",
+    "short_term_lufs_range": [
+     -15.5,
+     -12.7
+    ]
+   },
+   "bus_levels": {
+    "voice_momentary_median_lufs": -15,
+    "music_bed_momentary_lufs": "-25 (ref2 style) to -29",
+    "sfx": "per palette, re voice"
+   },
+   "chain": [
+    "sum voice + music + sfx buses at 48 kHz float",
+    "glue compressor 2:1, threshold for 1-2 dB GR, attack 10 ms, release 100 ms",
+    "true-peak limiter ceiling -1.0 dBTP, 4x oversampling",
+    "two-pass loudnorm to -14 LUFS",
+    "verify with ebur128=peak=true: I -14 +-0.3, TP <= -1.0"
+   ],
+   "ffmpeg_measure": "ffmpeg -i mix.wav -af loudnorm=I=-14:TP=-1:LRA=3:print_format=json -f null -",
+   "ffmpeg_apply": "ffmpeg -i mix.wav -af loudnorm=I=-14:TP=-1:LRA=3:measured_I=<I>:measured_TP=<TP>:measured_LRA=<LRA>:measured_thresh=<thr>:offset=<off>:linear=true -ar 48000 master.wav",
+   "delivery": "AAC 48 kHz stereo 256 kbps (references are 64 kbps AAC, which overshoots to +0.9 dBTP after decode; the -1 dBTP ceiling leaves room)",
+   "stereo": "voice mono centre; music full stereo (reference music side is 2-7.5 dB under mid); overall L/R correlation 0.70-0.93"
+  }
+ }
+}

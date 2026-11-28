@@ -1,0 +1,147 @@
+// Short #2 "The Town That Couldn't Stop Dancing" — tunables & continuity tables (PLAN.md §0–§3, PRODUCTION_WORKFLOW.md).
+(function () {
+'use strict';
+WA.P = {
+  TEX: {
+    grainTile: 256, grainA: 0.028,
+    halftoneA: 0.34,
+    fibreA: 0.0,
+    cutA: 0,
+    vignette: { r0: 0.60, r1: 1.0, side: 0.77, top: 0.80, bottom: 0.53 },
+  },
+  GRADE: {
+    whiteCap: 'rgb(236,230,220)',
+    looks: {
+      warm:    { hi: '#ffb560', hiA: 0.14, lo: 'rgb(10,8,7)',   moteScale: 1.45, fogWarm: 1.0 },
+      neutral: { hi: '#ffd9a8', hiA: 0.07, lo: 'rgb(10,9,8)',   moteScale: 1.15, fogWarm: 0.55 },
+      cold:    { hi: '#7fa2c4', hiA: 0.18, lo: 'rgb(7,9,11)',   moteScale: 0.65, fogWarm: 0.0 },
+      night:   { hi: '#8aa6c8', hiA: 0.13, lo: 'rgb(6,8,10)',   moteScale: 0.80, fogWarm: 0.15 },
+    },
+  },
+  // Per-shot look & target mean luma (12 f cross-fade across every cut)
+  SHOT_META: {
+    s01_lane:      { look: 'night',   Y: 0.12 },
+    s02_did:       { look: 'night',   Y: 0.12 },
+    s03_year:      { look: 'warm',    Y: 0.12 },
+    s04_street:    { look: 'night',   Y: 0.13 },
+    s05_dance:     { look: 'neutral', Y: 0.13 },
+    s06_bust:      { look: 'warm',    Y: 0.12 },
+    s07_dozens:    { look: 'neutral', Y: 0.14 },
+    s08_crowd:     { look: 'neutral', Y: 0.14 },
+    s09_doctor:    { look: 'warm',    Y: 0.13 },
+    s10_guildhall: { look: 'warm',    Y: 0.14 },
+    s11_stage:     { look: 'neutral', Y: 0.14 },
+    s12_musicians: { look: 'warm',    Y: 0.14 },
+    s13_spread:    { look: 'neutral', Y: 0.13 },
+    s14_reverse:   { look: 'cold',    Y: 0.10 },
+    s15_decree:    { look: 'neutral', Y: 0.11 },
+    s16_wagon:     { look: 'night',   Y: 0.12 },
+    s17_map:       { look: 'warm',    Y: 0.14 },
+    s18_shrine:    { look: 'warm',    Y: 0.13 },
+    s19_shoes:     { look: 'warm',    Y: 0.12 },
+    s20_faded:     { look: 'cold',    Y: 0.10 },
+    s21_death:     { look: 'cold',    Y: 0.09 },
+    s22_record:    { look: 'neutral', Y: 0.11 },
+    s23_waller:    { look: 'neutral', Y: 0.12 },
+    s24_famine:    { look: 'cold',    Y: 0.10 },
+    s25_curse:     { look: 'warm',    Y: 0.12 },
+    s26_ergot:     { look: 'neutral', Y: 0.11 },
+    s27_fear:      { look: 'cold',    Y: 0.09 },
+    s28_cta:       { look: 'warm',    Y: 0.12 },
+  },
+  CAM: { driftX: 5, driftY: 4, driftR: 0.22, mbMinPx: 2.2, mbMinZ: 0.0022, mbMinRot: 0.12 },
+
+  // Velocity-matched boundaries covering EVERY inter-set transition (zero raw hard cuts; monotonic velocity law).
+  // v = [vx px/f, vy px/f, dlnS %/f, omega deg/f]
+  BND: {
+    b00: { cut: 0,    to: 's01_lane',      dev: 'fogreveal',   v: [0, 0, 0, 0],         pre: 0,  N: 24, sigma: 0 },
+    b02: { cut: 61,   to: 's02_did',       dev: 'internal',    v: [0, 0, 0.85, 0],      pre: 3,  N: 6,  sigma: 5,  blurKind: 'radial' },
+    b03: { cut: 91,   to: 's03_year',      dev: 'darkzoom',    v: [0, 0, 2.00, 0],      pre: 6,  N: 6,  sigma: 14, blurKind: 'radial', dip: 0.28 },
+    b04: { cut: 194,  to: 's04_street',    dev: 'smoke',       v: [0, 0, 2.00, 0],      pre: 6,  N: 8,  sigma: 20, blurKind: 'radial' },
+    b05: { cut: 247,  to: 's05_dance',     dev: 'internal',    v: [0, 0, 0.90, 0],      pre: 3,  N: 6,  sigma: 5,  blurKind: 'radial' },
+    b06: { cut: 294,  to: 's06_bust',      dev: 'pushblur',    v: [0, 0, 2.10, 0],      pre: 6,  N: 8,  sigma: 16, blurKind: 'radial' },
+    b07: { cut: 423,  to: 's07_dozens',    dev: 'blurpull',    v: [0, 0, -1.90, 0],     pre: 6,  N: 8,  sigma: 16, blurKind: 'radial' },
+    b09: { cut: 547,  to: 's09_doctor',    dev: 'rotwhip',     v: [-64, 0, 0.60, -7.0], pre: 6,  N: 7,  sigma: 26, blurKind: 'radial' },
+    b10: { cut: 600,  to: 's10_guildhall', dev: 'vwhip',       v: [-82, 0, 0, 0],       pre: 5,  N: 6,  sigma: 28, blurKind: 'dirX' },
+    b11: { cut: 666,  to: 's11_stage',     dev: 'blurpull',    v: [0, 0, -1.75, -1.8],  pre: 7,  N: 9,  sigma: 14, blurKind: 'gauss' },
+    b12: { cut: 714,  to: 's12_musicians', dev: 'internal',    v: [0, 0, 0.80, 0],      pre: 3,  N: 6,  sigma: 5,  blurKind: 'radial' },
+    b15: { cut: 949,  to: 's15_decree',    dev: 'blurpull',    v: [0, 0, -1.70, -1.6],  pre: 7,  N: 9,  sigma: 14, blurKind: 'gauss' },
+    b16: { cut: 1025, to: 's16_wagon',     dev: 'smoke',       v: [-74, 0, 0, 0],       pre: 6,  N: 7,  sigma: 22, blurKind: 'dirX' },
+    b17: { cut: 1077, to: 's17_map',       dev: 'vwhip',       v: [-84, 0, 0, 0],       pre: 5,  N: 6,  sigma: 28, blurKind: 'dirX' },
+    b18: { cut: 1148, to: 's18_shrine',    dev: 'pushblur',    v: [0, 0, 2.00, 0],      pre: 6,  N: 8,  sigma: 16, blurKind: 'radial' },
+    b19: { cut: 1209, to: 's19_shoes',     dev: 'pushblur',    v: [0, 22, 2.10, 0],     pre: 5,  N: 7,  sigma: 16, blurKind: 'radial' },
+    b20: { cut: 1250, to: 's20_faded',     dev: 'smoke',       v: [0, 0, -1.65, 0],     pre: 6,  N: 8,  sigma: 18, blurKind: 'radial' },
+    b21: { cut: 1309, to: 's21_death',     dev: 'darkzoom',    v: [0, 0, 1.90, 0],      pre: 6,  N: 6,  sigma: 14, blurKind: 'radial', dip: 0.28 },
+    b22: { cut: 1385, to: 's22_record',    dev: 'vwhip',       v: [0, -76, 0, 0],       pre: 5,  N: 6,  sigma: 26, blurKind: 'dirY' },
+    b23: { cut: 1457, to: 's23_waller',    dev: 'rotwhip',     v: [-64, 0, 0, -7.0],    pre: 7,  N: 8,  sigma: 26, blurKind: 'radial' },
+    b24: { cut: 1555, to: 's24_famine',    dev: 'blurpull',    v: [0, 0, -1.65, 0],     pre: 6,  N: 7,  sigma: 14, blurKind: 'gauss' },
+    b25: { cut: 1600, to: 's25_curse',     dev: 'pushblur',    v: [0, 0, 1.95, 0],      pre: 5,  N: 7,  sigma: 16, blurKind: 'radial' },
+    b26: { cut: 1667, to: 's26_ergot',     dev: 'vwhip',       v: [0, -76, 0, 0],       pre: 5,  N: 6,  sigma: 26, blurKind: 'dirY' },
+    b27: { cut: 1737, to: 's27_fear',      dev: 'darkzoom',    v: [0, 0, 1.90, 0],      pre: 6,  N: 6,  sigma: 14, blurKind: 'radial', dip: 0.25 },
+    b28: { cut: 1864, to: 's28_cta',       dev: 'boxcollapse', v: [0, 0, -2.80, 0],     pre: 18, N: 6,  sigma: 10, blurKind: 'radial' },
+  },
+
+  // Global continuous 6-fog plate stack. keys: [[tg, alpha], ...] over 0..1992
+  FOG: {
+    assets: {
+      fogBillow:  'fx/fog_billow.jpg',
+      fogVeil:    'fx/fog_veil.jpg',
+      fogGround:  'fx/fog_ground.jpg',
+      fogHorizon: 'fx/fog_horizon.jpg',
+      fogWisps:   'fx/fog_wisps.jpg',
+      fogSoft:    'fx/fog_soft.jpg',
+    },
+    layers: {
+      fogSoft: {
+        drift: [-0.12, -0.05], y: -120, h: 2160,
+        keys: [[0, 0.03], [91, 0.03], [100, 0.02], [194, 0.02], [204, 0.03], [1992, 0.03]],
+      },
+      fogGround: {
+        drift: [-0.60, 0], y: 1120, h: 920,
+        keys: [[0, 0.0], [10, 0.22], [26, 0.26], [88, 0.26], [96, 0.0], [194, 0.0], [204, 0.22], [288, 0.22], [296, 0.0],
+               [423, 0.0], [430, 0.22], [540, 0.22], [550, 0.0], [666, 0.0], [676, 0.18], [886, 0.20], [896, 0.0],
+               [1025, 0.0], [1032, 0.32], [1072, 0.32], [1080, 0.0], [1250, 0.0], [1258, 0.22], [1302, 0.20], [1310, 0.0],
+               [1457, 0.0], [1466, 0.20], [1600, 0.18], [1608, 0.0], [1737, 0.0], [1746, 0.26], [1846, 0.26], [1862, 0.0], [1992, 0.0]],
+      },
+      fogHorizon: {
+        drift: [-0.30, 0], y: 760, h: 680,
+        keys: [[0, 0.0], [1025, 0.0], [1034, 0.30], [1072, 0.30], [1080, 0.0], [1148, 0.0], [1156, 0.20], [1204, 0.20], [1210, 0.0], [1992, 0.0]],
+      },
+      fogVeil: {
+        drift: [-0.45, -0.15], y: -120, h: 1560,
+        keys: [[0, 0.50], [26, 0.30], [88, 0.16], [100, 0.10], [190, 0.10], [204, 0.12], [288, 0.12], [300, 0.08],
+               [418, 0.08], [430, 0.12], [540, 0.12], [552, 0.0], [600, 0.0], [610, 0.10], [660, 0.10], [670, 0.0],
+               [886, 0.0], [896, 0.40], [940, 0.22], [952, 0.0], [1025, 0.0], [1034, 0.20], [1072, 0.20], [1080, 0.0],
+               [1148, 0.0], [1158, 0.34], [1204, 0.30], [1212, 0.0], [1250, 0.0], [1258, 0.30], [1305, 0.30], [1312, 0.0],
+               [1457, 0.0], [1466, 0.12], [1550, 0.12], [1558, 0.0], [1600, 0.0], [1608, 0.28], [1660, 0.28], [1668, 0.0],
+               [1737, 0.0], [1748, 0.30], [1846, 0.34], [1862, 0.0], [1992, 0.0]],
+      },
+      fogWisps: {
+        drift: [0.20, -0.90], y: 180, h: 1580,
+        keys: [[0, 0.0], [194, 0.0], [200, 0.40], [210, 0.22], [288, 0.18], [296, 0.0],
+               [788, 0.0], [800, 0.22], [886, 0.30], [896, 0.0], [1209, 0.0], [1216, 0.18], [1246, 0.18], [1252, 0.0],
+               [1309, 0.0], [1318, 0.24], [1380, 0.24], [1388, 0.0], [1555, 0.0], [1562, 0.18], [1596, 0.18], [1602, 0.0],
+               [1667, 0.0], [1676, 0.20], [1732, 0.20], [1740, 0.0], [1750, 0.22], [1846, 0.24], [1864, 0.0], [1880, 0.08], [1992, 0.08]],
+      },
+      fogBillow: {
+        drift: [-0.90, -0.50], y: -140, h: 2180,
+        keys: [[0, 0.95], [24, 0.0], [86, 0.0], [92, 0.50], [108, 0.10], [122, 0.0],
+               [188, 0.0], [194, 0.55], [210, 0.10], [224, 0.0],
+               [419, 0.0], [424, 0.40], [440, 0.0],
+               [887, 0.0], [894, 0.50], [912, 0.10], [926, 0.0],
+               [1020, 0.0], [1026, 0.40], [1042, 0.0],
+               [1246, 0.0], [1252, 0.45], [1270, 0.10], [1284, 0.0],
+               [1305, 0.0], [1310, 0.40], [1326, 0.0],
+               [1663, 0.0], [1668, 0.36], [1684, 0.0],
+               [1733, 0.0], [1738, 0.36], [1756, 0.0], [1992, 0.0]],
+      },
+    },
+  },
+
+  CAP: {
+    size: 88, smallSize: 72, heroSize: 132,
+    bone: '#ECE4D4', gold: '#DDBF73', crimson: '#B82E28', cream: '#F9E8CF',
+    inkAlpha: 0.55,
+  },
+};
+})();

@@ -1,0 +1,312 @@
+<title>Wicked Ages Content Slate</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,700;1,500&family=Libre+Franklin:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a single archival ledger column. Brand header, weight dials, ranked ledger, then launch order, series and sources. Committed dark brand look. */
+:root{
+  --crypt:#16120F; --crypt-2:#1F1A16; --crypt-3:#2A231D;
+  --bone:#ECE4D4; --bone-dim:#B9AF9E; --bone-faint:#7D7365;
+  --gold:#B08A3E; --gold-soft:#B08A3E33;
+  --line:#3A3129;
+  --launch:#C9A55A; --next:#8FA58A; --later:#7D7365;
+  --display:"Cormorant","Cormorant Garamond",Georgia,serif;
+  --body:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+body{background:var(--crypt);color:var(--bone);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding-block:40px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{font-family:var(--display);font-weight:700;text-wrap:balance;margin:0;letter-spacing:.01em}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1}
+h2{font-size:2rem;line-height:1.1}
+h3{font-size:1.35rem}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.muted{color:var(--bone-dim)}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+header{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:36px}
+header .text{display:flex;flex-direction:column;gap:14px;min-width:0}
+header .lede{max-width:62ch;color:var(--bone-dim)}
+.mark{width:96px;height:96px}
+@media (max-width:560px){header{grid-template-columns:1fr}.mark{width:64px;height:64px}}
+
+.section{display:flex;flex-direction:column;gap:20px}
+.section-head{display:flex;flex-direction:column;gap:8px;max-width:70ch}
+
+/* weights */
+.dials{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.dial{background:var(--crypt-2);border:1px solid var(--line);padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.dial label{display:flex;justify-content:space-between;font-size:13px;font-weight:600}
+.dial output{font-family:var(--mono);color:var(--gold);font-weight:600}
+.dial small{color:var(--bone-faint);font-size:12px;line-height:1.35}
+input[type=range]{accent-color:var(--gold);width:100%}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chip{font:500 13px var(--body);color:var(--bone-dim);background:transparent;border:1px solid var(--line);padding:6px 12px;cursor:pointer}
+.chip[aria-pressed="true"]{color:var(--crypt);background:var(--bone);border-color:var(--bone)}
+.chip:hover{border-color:var(--gold)}
+.reset{margin-left:auto}
+.sep{width:1px;height:22px;background:var(--line)}
+
+/* ledger */
+.table-scroll{overflow-x:auto;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:980px;font-variant-numeric:tabular-nums}
+th,td{padding:12px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{position:sticky;top:0;background:var(--crypt-3);font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--bone-dim);white-space:nowrap}
+thead th button{all:unset;cursor:pointer}
+thead th button:hover,thead th button[data-active]{color:var(--gold)}
+thead th button:focus-visible{outline:2px solid var(--gold)}
+tbody tr:hover{background:var(--crypt-2)}
+td.rank{font-family:var(--display);font-size:1.6rem;font-weight:700;color:var(--gold);width:44px}
+td.title{min-width:280px}
+td.title strong{font-family:var(--display);font-size:1.2rem;display:block;line-height:1.2}
+td.title .hook{color:var(--bone-dim);font-size:13px;margin-top:4px}
+td.title .meta{color:var(--bone-faint);font-size:12px;margin-top:6px;font-family:var(--mono)}
+td.num{font-family:var(--mono);text-align:center;width:52px}
+.cell{display:inline-block;min-width:30px;padding:2px 0;text-align:center}
+td.overall{width:120px}
+.ov{display:flex;flex-direction:column;gap:6px}
+.ov b{font-family:var(--mono);font-size:1.05rem;color:var(--bone)}
+.bar{height:4px;background:var(--crypt-3)}
+.bar i{display:block;height:100%;background:var(--gold)}
+.tier{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border:1px solid currentColor;white-space:nowrap}
+.tier.Launch{color:var(--launch)}.tier.Next{color:var(--next)}.tier.Later{color:var(--later)}
+td.fmt{font-size:13px;color:var(--bone-dim);white-space:nowrap}
+td.thumb{font-size:13px;color:var(--bone-dim);font-style:italic;min-width:180px}
+.empty{padding:24px;color:var(--bone-dim)}
+.new{font:600 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--next);border:1px solid currentColor;padding:1px 6px;margin-left:8px;vertical-align:middle}
+
+/* launch order */
+.launch{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.launch li{background:var(--crypt);padding:18px;display:grid;grid-template-columns:44px 1fr;gap:12px}
+.launch .n{font-family:var(--display);font-size:2rem;font-weight:700;color:var(--gold);line-height:1}
+.launch strong{font-family:var(--display);font-size:1.15rem;display:block;line-height:1.2}
+.launch p{font-size:13px;color:var(--bone-dim);margin-top:6px}
+.cadence{border-left:2px solid var(--gold);padding:4px 0 4px 18px;max-width:75ch;color:var(--bone-dim)}
+
+.series{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.series article{border-top:2px solid var(--gold);padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.series ol{margin:0;padding-left:1.2em;color:var(--bone-dim);font-size:14px;display:flex;flex-direction:column;gap:4px}
+
+.notes{display:flex;flex-direction:column;gap:10px;max-width:80ch;margin:0;padding-left:1.1em;color:var(--bone-dim);font-size:13.5px}
+.notes a{word-break:break-all}
+footer{border-top:1px solid var(--line);padding-top:20px;color:var(--bone-faint);font-size:12px;font-family:var(--mono)}
+@media (prefers-reduced-motion:no-preference){.bar i{transition:width .3s ease}}
+</style>
+
+<div class="wrap">
+  <header>
+    <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M6 50 Q50 8 94 50 Q50 92 6 50 Z" fill="none" stroke="#ECE4D4" stroke-width="3.5"/>
+      <path d="M41 30 H59 L50 50 L59 70 H41 L50 50 Z" fill="#B08A3E"/>
+      <path d="M44 66 H56 L50 58 Z" fill="#16120F"/>
+    </svg>
+    <div class="text">
+      <span class="eyebrow">@WickedAges · Content slate · November 2026</span>
+      <h1>Wicked Ages Content Slate</h1>
+      <p class="lede"><span id="count">40</span> video topics ranked for virality, watch rate, ease of production, competition and brand fit. The scores are estimates made from research and judgment, not measured YouTube data. Adjust the weights below and the ranking updates.</p>
+    </div>
+  </header>
+
+  <section class="section" aria-labelledby="w-h">
+    <div class="section-head">
+      <span class="eyebrow">Scoring weights</span>
+      <h2 id="w-h">How the rank is worked out</h2>
+      <p class="muted">Each topic is scored 1–10 on five measures. The overall score is a weighted average. The default weights favour clicks and retention, the two things the algorithm rewards most.</p>
+    </div>
+    <div class="dials" id="dials"></div>
+    <div class="controls" role="group" aria-label="Filters">
+      <button class="chip" data-tier="all" aria-pressed="true">All tiers</button>
+      <button class="chip" data-tier="Launch" aria-pressed="false">Launch</button>
+      <button class="chip" data-tier="Next" aria-pressed="false">Next</button>
+      <button class="chip" data-tier="Later" aria-pressed="false">Later</button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="chip" data-fmt="all" aria-pressed="true">All formats</button>
+      <button class="chip" data-fmt="long" aria-pressed="false">Long-form</button>
+      <button class="chip" data-fmt="Shorts" aria-pressed="false">Shorts</button>
+      <button class="chip reset" id="reset">Reset weights</button>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="l-h">
+    <div class="section-head">
+      <span class="eyebrow">Ranked ledger</span>
+      <h2 id="l-h">All <span id="count2">40</span> topics</h2>
+      <p class="muted">Click a column heading to sort. Tiers are the planned release priority: Launch is the first five uploads, Next is uploads 6–15.</p>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead><tr>
+          <th><button data-sort="rank">#</button></th>
+          <th>Topic</th>
+          <th><button data-sort="virality">Viral</button></th>
+          <th><button data-sort="watch">Watch</button></th>
+          <th><button data-sort="ease">Ease</button></th>
+          <th><button data-sort="competition">Open</button></th>
+          <th><button data-sort="fit">Fit</button></th>
+          <th><button data-sort="overall" data-active>Overall</button></th>
+          <th>Tier</th>
+          <th>Format</th>
+          <th>Thumbnail</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="muted" style="font-size:13px">Open = room in the niche (10 means few channels have covered it well). Ease = how easy it is to find public-domain images and sources.</p>
+  </section>
+
+  <section class="section" aria-labelledby="o-h">
+    <div class="section-head">
+      <span class="eyebrow">Release plan</span>
+      <h2 id="o-h">First ten uploads, in order</h2>
+    </div>
+    <ol class="launch" id="launch"></ol>
+    <p class="cadence" id="cadence"></p>
+  </section>
+
+  <section class="section" aria-labelledby="s-h">
+    <div class="section-head">
+      <span class="eyebrow">Recurring series</span>
+      <h2 id="s-h">Four series to build habit</h2>
+      <p class="muted">Series give viewers a reason to watch the next one and make playlists autoplay into each other.</p>
+    </div>
+    <div class="series" id="series"></div>
+  </section>
+
+  <section class="section" aria-labelledby="r-h">
+    <div class="section-head">
+      <span class="eyebrow">Research notes</span>
+      <h2 id="r-h">What the research found</h2>
+    </div>
+    <ul class="notes" id="notes"></ul>
+  </section>
+
+  <footer>Wicked Ages · Planned with Sonnet 5.5, reviewed with Opus 5.5 · Scores are estimates. Check them against YouTube Studio once videos are live.</footer>
+</div>
+
+<script>
+const TOPICS=[
+{t:"The Pope They Dug Up and Put on Trial",s:"The Cadaver Synod: Pope Formosus's corpse tried by his successor",era:"897 AD",reg:"Rome",hook:"A pope's body was propped on a throne and cross-examined, and the verdict split Christendom.",v:8,w:9,e:8,c:6,f:10,tier:"Launch",len:14,fmt:"Series episode",ser:"Wicked Trials",th:"Corpse in papal robes on a throne, gold-lit gavel"},
+{t:"536 AD: The Year the Sun Went Dark",s:"The 536 volcanic dust veil, famine and the road to the Justinianic Plague",era:"6th c.",reg:"Eurasia",hook:"For 18 months the sun dimmed to a pale disc, and the ice cores say why.",v:8,w:9,e:7,c:7,f:9,tier:"Launch",len:16,fmt:"Series episode",ser:"The Year the World Broke",th:"Dim bone-white sun over an empty black landscape"},
+{t:"The Poison Scandal That Shook the Sun King",s:"The Affair of the Poisons: La Voisin, black masses and Louis XIV's court",era:"1670s–80s",reg:"France",hook:"Half of Paris high society was buying poison, and the trail led into Versailles.",v:7,w:9,e:8,c:6,f:10,tier:"Launch",len:18,fmt:"Series episode",ser:"Wicked Trials",th:"Veiled apothecary vial, cracked gold crown"},
+{t:"The Town That Couldn't Stop Dancing",s:"The 1518 Strasbourg dancing plague and its competing explanations",era:"1518",reg:"Strasbourg",hook:"Hundreds danced in the streets for weeks, and the city's answer was to hire musicians.",v:8,w:8,e:8,c:6,f:9,tier:"Launch",len:13,fmt:"Series episode",ser:"Ages of Madness",th:"Silhouetted dancers, Hourglass Eye overhead"},
+{t:"Pompeii: The Last 18 Hours, Told Hour by Hour",s:"Reconstruction of Vesuvius's eruption from Pliny and the archaeology",era:"79 AD",reg:"Roman Italy",hook:"Pliny wrote down what he saw, and the timeline is stranger than the myth.",v:9,w:8,e:8,c:4,f:8,tier:"Launch",len:20,fmt:"Long-form",ser:"",th:"Ash-grey sky, clock face over Vesuvius"},
+{t:"The Crusade That Sacked Its Own Allies",s:"The Fourth Crusade and the 1204 sack of Constantinople",era:"1202–04",reg:"Venice / Byzantium",hook:"An army sworn to retake Jerusalem looted the greatest Christian city on earth.",v:7,w:8,e:8,c:6,f:9,tier:"Next",len:22,fmt:"Long-form",ser:"",th:"Burning skyline, bronze horses in shadow"},
+{t:"The Children's Crusade: What Really Happened",s:"The 1212 youth movements, sources versus legend",era:"1212",reg:"France / Germany",hook:"Thousands of young pilgrims marched to the sea, and nobody agrees who they were.",v:7,w:8,e:8,c:6,f:9,tier:"Next",len:15,fmt:"Series episode",ser:"Ages of Madness",th:"Tiny marching figures under a giant cross"},
+{t:"When Medieval Courts Put Animals on Trial",s:"Animal trials: pigs, rats and weevils with lawyers and sentences",era:"13th–18th c.",reg:"France / Europe",hook:"The rats got a defence lawyer, who argued the court had no jurisdiction.",v:7,w:7,e:8,c:8,f:9,tier:"Next",len:12,fmt:"Series episode",ser:"Wicked Trials",th:"Pig in the dock before a gold-lit bench"},
+{t:"The King Who Thought He Was Made of Glass",s:"Charles VI of France, the glass delusion and a court in crisis",era:"1380–1422",reg:"France",hook:"A king who feared he would shatter ruled France as it slid toward Agincourt.",v:7,w:8,e:7,c:7,f:9,tier:"Next",len:15,fmt:"Series episode",ser:"Ages of Madness",th:"Cracked glass crown on a gold throne"},
+{t:"The Plague Doctor Mask Myth",s:"Beaked plague masks come from the 1600s, centuries after the Black Death",era:"14th–17th c.",reg:"Europe",hook:"The most famous Black Death costume didn't exist during the Black Death.",v:9,w:6,e:9,c:5,f:8,tier:"Next",len:1,fmt:"Shorts",ser:"",th:"Beaked mask with a bold MYTH? stamp"},
+{t:"The Preacher Who Seized a City in 1534",s:"The Anabaptist Münster rebellion and its 'New Jerusalem'",era:"1534–35",reg:"Westphalia",hook:"A tailor crowned himself king of a besieged city and rewrote every law.",v:6,w:8,e:7,c:7,f:10,tier:"Next",len:17,fmt:"Series episode",ser:"Ages of Madness",th:"Crowned figure on a besieged wall"},
+{t:"The Girls Who Glowed in the Dark",s:"The Radium Girls and the lawsuits that changed workplace safety",era:"1917–1930s",reg:"USA",hook:"They were told the paint was harmless, so they took the company to court.",v:8,w:8,e:8,c:4,f:7,tier:"Next",len:18,fmt:"Long-form",ser:"",th:"Green-glowing brush, bone-white portrait frame"},
+{t:"A Pope's Corpse Was Put on Trial",s:"Shorts cut of the Cadaver Synod episode",era:"897 AD",reg:"Rome",hook:"They dressed a dead pope and asked him questions.",v:8,w:6,e:9,c:5,f:10,tier:"Next",len:1,fmt:"Shorts",ser:"Wicked Trials",th:"Close-up of the corpse on the throne, caption GUILTY"},
+{t:"1816: The Summer That Never Came",s:"The Year Without a Summer: Tambora, famine and Frankenstein",era:"1815–16",reg:"Global",hook:"A volcano on the far side of the world brought snow in June and gave us Frankenstein.",v:6,w:8,e:8,c:6,f:9,tier:"Next",len:14,fmt:"Series episode",ser:"The Year the World Broke",th:"Snowy June field, storm over a lakeside villa"},
+{t:"The Bog Bodies and Their Silent Evidence",s:"Tollund Man, Lindow Man and Iron Age bog offerings",era:"Iron Age",reg:"Denmark / Britain",hook:"Faces preserved for 2,000 years, last meals intact, and no one knows why they were there.",v:7,w:7,e:7,c:7,f:9,tier:"Next",len:14,fmt:"Long-form",ser:"",th:"Peat-dark preserved face, gold Hourglass Eye"},
+{t:"The Town That Couldn't Stop Dancing",s:"Shorts cut of the 1518 dancing plague",era:"1518",reg:"Strasbourg",hook:"They danced for days and no one could stop them.",v:8,w:6,e:9,c:5,f:9,tier:"Later",len:1,fmt:"Shorts",ser:"Ages of Madness",th:"Blurred dancers, hourglass running out"},
+{t:"Roanoke: 115 People Who Vanished",s:"The Lost Colony and the Croatoan clue",era:"1587–90",reg:"North America",hook:"One word carved on a post is all they left behind.",v:7,w:8,e:8,c:4,f:8,tier:"Later",len:15,fmt:"Long-form",ser:"",th:"Empty palisade, CROATOAN carved in gold"},
+{t:"Malta 1565: The Siege Nobody Expected to Survive",s:"The Great Siege of Malta, Knights of St John against the Ottomans",era:"1565",reg:"Mediterranean",hook:"A few hundred knights and the Maltese held off the largest fleet of the age.",v:6,w:8,e:7,c:7,f:8,tier:"Later",len:20,fmt:"Long-form",ser:"",th:"Fort St Elmo in flames, hourglass sky"},
+{t:"London's Great Stink",s:"The 1858 Great Stink and Bazalgette's sewers",era:"1858",reg:"London",hook:"Parliament soaked its curtains in chloride of lime to survive one summer.",v:6,w:7,e:9,c:7,f:7,tier:"Later",len:12,fmt:"Long-form",ser:"",th:"Yellow-green Thames fog, handkerchief over a face"},
+{t:"Caffa 1346: Did Catapulted Corpses Spread Plague?",s:"The Caffa siege story and what historians can verify",era:"1346",reg:"Crimea",hook:"A single 14th-century account blames the Black Death on one siege.",v:6,w:7,e:7,c:7,f:9,tier:"Later",len:13,fmt:"Long-form",ser:"",th:"Catapult silhouette over a black-and-gold sea map"},
+{t:"The Window That Started a 30-Year War",s:"The 1618 Defenestration of Prague",era:"1618",reg:"Bohemia",hook:"Three men fell from a castle window, survived, and Europe burned for thirty years.",v:5,w:7,e:8,c:8,f:9,tier:"Later",len:12,fmt:"Long-form",ser:"",th:"Open castle window, dark drop below"},
+{t:"Salem: What the Court Records Actually Show",s:"The Salem witch trials through primary records, with the ergot theory tested",era:"1692",reg:"Massachusetts",hook:"The paperwork tells a different story from the legend.",v:7,w:7,e:9,c:3,f:8,tier:"Later",len:18,fmt:"Long-form",ser:"Wicked Trials",th:"Quill and an ink-stained deposition"},
+{t:"Who Really Destroyed the Library of Alexandria?",s:"Competing accounts of the library's decline",era:"48 BC–7th c.",reg:"Egypt",hook:"It wasn't one fire, and the usual villain may be the wrong one.",v:7,w:7,e:8,c:4,f:8,tier:"Later",len:14,fmt:"Long-form",ser:"",th:"Smouldering scroll, gold hourglass"},
+{t:"1315: When the Rain Wouldn't Stop",s:"The Great Famine of 1315–1317",era:"1315–17",reg:"Northern Europe",hook:"Years of failed harvests left Europe weak just before the plague arrived.",v:5,w:7,e:6,c:8,f:9,tier:"Later",len:14,fmt:"Series episode",ser:"The Year the World Broke",th:"Rotting wheat under endless rain"},
+{t:"Did Lead Really Bring Down Rome?",s:"The lead-poisoning theory of Rome's decline, tested",era:"Roman Empire",reg:"Mediterranean",hook:"The theory is famous, and the evidence is thinner than you'd think.",v:6,w:6,e:9,c:5,f:8,tier:"Later",len:1,fmt:"Shorts",ser:"",th:"Lead pipe cross-section, MYTH? stamp"},
+{t:"Mummy Brown: The Paint Made From the Dead",s:"Ground Egyptian mummies sold as an artists' pigment into the 20th century",era:"16th–20th c.",reg:"Europe",hook:"Painters were brushing ground-up mummies onto canvas, and some only found out later.",v:9,w:7,e:8,c:6,f:10,tier:"Next",len:1,fmt:"Shorts",ser:"",th:"Paint tube oozing brown beside a linen-wrapped hand",nw:1},
+{t:"The King Who Drank Human Skulls",s:"Corpse medicine and Charles II's 'King's Drops', distilled from skull",era:"1660s–80s",reg:"England",hook:"A king paid for the recipe for a cure made from human skull, and he took it himself.",v:8,w:7,e:7,c:8,f:10,tier:"Next",len:1,fmt:"Shorts",ser:"",th:"Glass dropper over a skull, gold crown reflection",nw:1},
+{t:"Iron Cages Over the Graves",s:"Mortsafes and the Scottish fight against body snatchers",era:"1800s–1830s",reg:"Scotland",hook:"Families locked their dead inside iron cages, because the anatomy schools paid cash for bodies.",v:8,w:7,e:9,c:7,f:10,tier:"Next",len:1,fmt:"Shorts",ser:"",th:"Iron grave cage in fog, lantern glow",nw:1},
+{t:"Coffins With Bells for the Buried Alive",s:"Victorian safety coffins, and why 'saved by the bell' isn't from them",era:"18th–19th c.",reg:"Europe / USA",hook:"Inventors patented coffins with bells and air tubes, and the famous phrase is a myth.",v:8,w:7,e:8,c:6,f:9,tier:"Later",len:1,fmt:"Shorts",ser:"",th:"Bell on a graveside post, string leading into earth",nw:1},
+{t:"When the Corpse Accused Its Killer",s:"Cruentation: the belief that a body bleeds in the murderer's presence, used as court evidence",era:"Medieval–17th c.",reg:"Europe",hook:"Suspects were made to touch the victim's body, and if it bled, that was evidence.",v:8,w:7,e:7,c:9,f:10,tier:"Next",len:1,fmt:"Shorts",ser:"Wicked Trials",th:"Hand reaching toward a shrouded body, gold-lit drop",nw:1},
+{t:"The Woman Who 'Gave Birth' to Rabbits",s:"The Mary Toft hoax of 1726 and the royal surgeons it fooled",era:"1726",reg:"England",hook:"A royal surgeon swore he'd witnessed it, and all of London believed him for weeks.",v:8,w:8,e:8,c:7,f:9,tier:"Next",len:1,fmt:"Shorts",ser:"Ages of Madness",th:"Rabbit silhouette inside a surgeon's sketch, HOAX stamp",nw:1},
+{t:"The Laughter Epidemic That Closed Schools",s:"The 1962 Tanganyika laughter epidemic and mass psychogenic illness",era:"1962",reg:"Tanganyika (Tanzania)",hook:"It started with three schoolgirls, and it spread for months and closed schools.",v:8,w:7,e:6,c:8,f:8,tier:"Later",len:1,fmt:"Shorts",ser:"Ages of Madness",th:"Empty classroom, chalkboard with a single tally",nw:1},
+{t:"The Loudest Sound in Recorded History",s:"Krakatoa 1883, heard nearly 5,000 km away on Rodrigues Island",era:"1883",reg:"Indonesia",hook:"People on an island nearly 5,000 km away thought it was distant cannon fire.",v:9,w:7,e:8,c:5,f:8,tier:"Next",len:1,fmt:"Shorts",ser:"The Year the World Broke",th:"Sound-wave rings spreading across a dark world map",nw:1},
+{t:"The War Fought Over a Stolen Bucket",s:"Modena vs Bologna, the Battle of Zappolino (1325) and the bucket still kept in Modena",era:"1325",reg:"Italy",hook:"Two cities went to war over a wooden bucket, and the winners still have it.",v:9,w:7,e:7,c:9,f:7,tier:"Next",len:1,fmt:"Shorts",ser:"",th:"Battered oak bucket under a spotlight, swords crossed behind",nw:1},
+{t:"The Army That Lost a War to Emus",s:"Australia's 1932 Emu War and the machine guns that couldn't win it",era:"1932",reg:"Western Australia",hook:"The army sent soldiers with machine guns, and the birds won.",v:9,w:7,e:8,c:4,f:6,tier:"Later",len:1,fmt:"Shorts",ser:"",th:"Lone emu silhouette over a field of spent shells",nw:1},
+{t:"The Wave of Molasses That Swept Boston",s:"The 1919 Great Molasses Flood and its 21 victims",era:"1919",reg:"Boston",hook:"A tank burst and a wave of syrup moved faster than people could run.",v:8,w:7,e:8,c:5,f:7,tier:"Later",len:1,fmt:"Shorts",ser:"",th:"Dark wave over a brick street, toppled tank",nw:1},
+{t:"Vikings Never Wore Horned Helmets",s:"How 1876 opera costumes for Wagner's Ring created the horned-helmet image",era:"1876 / Viking Age",reg:"Germany / Scandinavia",hook:"The most famous Viking image comes from an opera costume designer.",v:8,w:6,e:9,c:4,f:7,tier:"Later",len:1,fmt:"Shorts",ser:"",th:"Horned helmet with a bold MYTH? stamp",nw:1},
+{t:"Pope Joan: The Woman Pope Who Never Was",s:"How a 13th-century legend of a female pope spread, and why historians reject it",era:"13th c. legend",reg:"Rome",hook:"For centuries Europe believed a woman secretly became pope, and the story has a clear origin.",v:8,w:7,e:8,c:6,f:9,tier:"Later",len:1,fmt:"Shorts",ser:"",th:"Papal tiara over a veiled face, MYTH? stamp",nw:1},
+{t:"The Sun Went Dark for 18 Months",s:"Shorts cut of the 536 AD episode",era:"536 AD",reg:"Eurasia",hook:"In 536 the sun went pale, and the ice cores tell us why.",v:8,w:6,e:9,c:6,f:9,tier:"Next",len:1,fmt:"Shorts",ser:"The Year the World Broke",th:"Pale sun disc over black hills, year stamped in gold",nw:1},
+{t:"The Rats Who Got a Defence Lawyer",s:"Shorts cut of the animal trials episode: the rats of Autun",era:"1500s",reg:"France",hook:"The rats were summoned to court, and their lawyer said they were too scared of cats to come.",v:9,w:7,e:8,c:7,f:9,tier:"Next",len:1,fmt:"Shorts",ser:"Wicked Trials",th:"Rat in a tiny dock, gavel raised",nw:1}
+];
+const LAUNCH=[
+["The Pope They Dug Up and Put on Trial","A shareable, true story that sets the channel's tone: literate and macabre without gore. Best hook for the effort."],
+["536 AD: The Year the Sun Went Dark","An evergreen mystery with steady search interest. A natural disaster contrasts with episode 1's court intrigue."],
+["The Town That Couldn't Stop Dancing","A strong curiosity gap with a ready Shorts cut. Opens the Ages of Madness series."],
+["The Poison Scandal That Shook the Sun King","A longer, richer story for retention. A second Wicked Trials episode shows new viewers the series."],
+["Pompeii: The Last 18 Hours, Told Hour by Hour","The highest search demand but crowded, so it lands once the channel has a few signals. The hour-by-hour angle sets it apart."],
+["The King Who Thought He Was Made of Glass","Back to novelty, and Ages of Madness reaches three episodes."],
+["1816: The Summer That Never Came","The second Year the World Broke episode reuses the 536 visual style, and the Frankenstein link widens its reach."],
+["When Medieval Courts Put Animals on Trial","A lighter, shorter and very shareable break after heavier episodes."],
+["The Children's Crusade: What Really Happened","A myth-versus-sources angle on a title people already search for."],
+["The Crusade That Sacked Its Own Allies","A long, high-stakes episode to test whether the audience stays for 20+ minutes."]
+];
+const CADENCE="Cadence: weeks 1–4, one long-form video a week plus 2–3 Shorts cut from each. Publish four long videos before judging results. Then hold at one long-form a week with three Shorts. Try two long-forms a week for two weeks only if quality holds. Upload on the same day each week. A/B test thumbnails on the first ten videos, check retention at 30 seconds and at the midpoint, and every four weeks shift toward the topic cluster that is winning.";
+const SERIES=[
+["Wicked Trials","Strange, high-stakes courtroom stories where the law itself becomes the monster.",["The Pope They Dug Up and Put on Trial","The Poison Scandal That Shook the Sun King","When Medieval Courts Put Animals on Trial","Salem: What the Court Records Actually Show"]],
+["Ages of Madness","Collective manias, strange rulers and crowd events, examined through the surviving sources.",["The Town That Couldn't Stop Dancing","The King Who Thought He Was Made of Glass","The Children's Crusade: What Really Happened","The Preacher Who Seized a City in 1534"]],
+["The Year the World Broke","Single years when volcanoes, climate or failed harvests bent history.",["536 AD: The Year the Sun Went Dark","1816: The Summer That Never Came","1315: When the Rain Wouldn't Stop","Pompeii: The Last 18 Hours (crossover)"]],
+["MYTH? (Shorts)","60-second myth-busters with the gold MYTH? stamp: the famous version, then what the sources say.",["The Plague Doctor Mask Myth","Vikings Never Wore Horned Helmets","Pope Joan: The Woman Pope Who Never Was","Coffins With Bells for the Buried Alive","Did Lead Really Bring Down Rome?"]]
+];
+const NOTES=[
+["Every source found was a creator-tool vendor or SEO blog, not audited YouTube data. Treat the figures as indicative only.",""],
+["Guides still describe faceless dark-history documentaries as a strong niche in 2026, with self-reported RPMs of about $3–12. Curiosity-led thumbnails, map animation and careful research come up again and again.","https://blog.autonolab.com/niches/2026-01-31-faceless-youtube-dark-history/"],
+["Sources disagree on length. Faceless guides suggest 8–15 minutes, while big history channels average much longer. Early retention (the hook, pacing, visual variety) is named as the main driver.","https://1of10.com/blog/what-actually-makes-a-youtube-video-go-viral-in-2025"],
+["Titles on large channels follow fixed formats such as \"The ENTIRE History of X\". The advice is to lead with a hook rather than a label, and to use YouTube's thumbnail A/B test.","https://outlierkit.com/channel/theentirehistorydocumentaries"],
+["The advice on Shorts converges on a hybrid: long-form earns the revenue, and Shorts help discovery. One unverified vendor figure puts Shorts' subscriber conversion at about a third of long-form's.","https://fluxnote.io/guides/faceless-shorts-vs-long-form-income-2026"],
+["Risk: a flood of mass-produced AI history videos is drawing policy pressure. Stand apart with real sources, archival images, a careful human-written script and on-screen citations.","https://miraflow.ai/blog/youtube-trends-rest-of-2026"],
+["Competitors named include Kings and Generals, Timeline – World History Documentaries and The Entire History Documentaries. One source notes a gap for polished faceless work on under-covered regions such as South Asia.","https://async.com/blog/best-history-youtube-channels/"]
+];
+
+const DEFAULT_W={v:30,w:30,e:15,c:15,f:10};
+const LABELS={v:["Virality","Click and share potential, search and browse demand"],w:["Watch rate","Retention: story arc, mystery, stakes"],e:["Ease","Public-domain images and sources on hand"],c:["Open niche","Few strong existing videos"],f:["Brand fit","Literate, macabre, Wicked Ages tone"]};
+let W={...DEFAULT_W},tier="all",fmt="all",sortKey="overall",sortDir=-1;
+const KEYMAP={virality:"v",watch:"w",ease:"e",competition:"c",fit:"f"};
+
+function overall(t){const sum=W.v+W.w+W.e+W.c+W.f||1;return (t.v*W.v+t.w*W.w+t.e*W.e+t.c*W.c+t.f*W.f)/sum}
+function heat(n){const a=Math.max(0,(n-4)/6);return `background:rgba(176,138,62,${(a*0.55).toFixed(2)});color:${n>=8?'#ECE4D4':'#B9AF9E'}`}
+function esc(s){return s.replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]))}
+
+function buildDials(){
+  const box=document.getElementById("dials");
+  box.innerHTML=Object.keys(LABELS).map(k=>`<div class="dial"><label for="d-${k}">${LABELS[k][0]} <output id="o-${k}">${W[k]}%</output></label><input type="range" id="d-${k}" min="0" max="50" step="5" value="${W[k]}"><small>${LABELS[k][1]}</small></div>`).join("");
+  Object.keys(LABELS).forEach(k=>document.getElementById("d-"+k).addEventListener("input",ev=>{W[k]=+ev.target.value;render()}));
+}
+function render(){
+  const sum=W.v+W.w+W.e+W.c+W.f;
+  Object.keys(LABELS).forEach(k=>{document.getElementById("o-"+k).textContent=(sum?Math.round(W[k]/sum*100):0)+"%";document.getElementById("d-"+k).value=W[k]});
+  const scored=TOPICS.map(t=>({...t,ov:overall(t)}));
+  const byOv=[...scored].sort((a,b)=>b.ov-a.ov);
+  byOv.forEach((t,i)=>t.rank=i+1);
+  let list=byOv.filter(t=>(tier==="all"||t.tier===tier)&&(fmt==="all"||(fmt==="Shorts"?t.fmt==="Shorts":t.fmt!=="Shorts")));
+  if(sortKey==="rank")list.sort((a,b)=>(a.rank-b.rank)*-sortDir);
+  else if(sortKey==="overall")list.sort((a,b)=>(a.ov-b.ov)*sortDir);
+  else{const k=KEYMAP[sortKey];list.sort((a,b)=>(a[k]-b[k])*sortDir||b.ov-a.ov)}
+  const rows=document.getElementById("rows");
+  if(!list.length){rows.innerHTML=`<tr><td colspan="11" class="empty">No topics match these filters. Choose All tiers or All formats to see more.</td></tr>`;return}
+  rows.innerHTML=list.map(t=>`<tr>
+    <td class="rank">${t.rank}</td>
+    <td class="title"><strong>${esc(t.t)}${t.nw?`<span class="new">New</span>`:""}</strong><div class="hook">${esc(t.hook)}</div><div class="meta">${esc(t.era)} · ${esc(t.reg)} · ${esc(t.s)}</div></td>
+    ${["v","w","e","c","f"].map(k=>`<td class="num"><span class="cell" style="${heat(t[k])}">${t[k]}</span></td>`).join("")}
+    <td class="overall"><div class="ov"><b>${t.ov.toFixed(1)}</b><div class="bar"><i style="width:${(t.ov*10).toFixed(0)}%"></i></div></div></td>
+    <td><span class="tier ${t.tier}">${t.tier}</span></td>
+    <td class="fmt">${esc(t.fmt)}${t.ser?`<br><span style="color:var(--gold)">${esc(t.ser)}</span>`:""}<br>${t.len===1?"~60 sec":"~"+t.len+" min"}</td>
+    <td class="thumb">${esc(t.th)}</td>
+  </tr>`).join("");
+}
+function setPressed(attr,val){document.querySelectorAll(`[data-${attr}]`).forEach(b=>b.setAttribute("aria-pressed",String(b.dataset[attr]===val)))}
+document.querySelectorAll("[data-tier]").forEach(b=>b.addEventListener("click",()=>{tier=b.dataset.tier;setPressed("tier",tier);render()}));
+document.querySelectorAll("[data-fmt]").forEach(b=>b.addEventListener("click",()=>{fmt=b.dataset.fmt;setPressed("fmt",fmt);render()}));
+document.getElementById("reset").addEventListener("click",()=>{W={...DEFAULT_W};render()});
+document.querySelectorAll("[data-sort]").forEach(b=>b.addEventListener("click",()=>{
+  const k=b.dataset.sort; if(sortKey===k)sortDir*=-1; else{sortKey=k;sortDir=k==="rank"?1:-1}
+  document.querySelectorAll("[data-sort]").forEach(x=>x.removeAttribute("data-active")); b.setAttribute("data-active","");render();
+}));
+
+document.getElementById("launch").innerHTML=LAUNCH.map((l,i)=>`<li><span class="n">${i+1}</span><div><strong>${esc(l[0])}</strong><p>${esc(l[1])}</p></div></li>`).join("");
+document.getElementById("cadence").textContent=CADENCE;
+document.getElementById("series").innerHTML=SERIES.map(s=>`<article><span class="eyebrow">Series</span><h3>${esc(s[0])}</h3><p class="muted" style="font-size:14px">${esc(s[1])}</p><ol>${s[2].map(e=>`<li>${esc(e)}</li>`).join("")}</ol></article>`).join("");
+document.getElementById("notes").innerHTML=NOTES.map(n=>`<li>${esc(n[0])}${n[1]?` <a href="${n[1]}" target="_blank" rel="noopener">${esc(n[1].replace(/^https:\/\//,""))}</a>`:""}</li>`).join("");
+document.getElementById("count").textContent=document.getElementById("count2").textContent=TOPICS.length;
+buildDials();render();
+</script>

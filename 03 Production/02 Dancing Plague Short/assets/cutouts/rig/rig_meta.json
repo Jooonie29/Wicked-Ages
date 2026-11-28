@@ -1,0 +1,595 @@
+{
+ "troffea": {
+  "w": 1271,
+  "h": 2403,
+  "body": "cutouts/rig/troffea_body.png",
+  "parts": {
+   "head": {
+    "file": "cutouts/rig/troffea_head.png",
+    "pivot": [
+     0.5,
+     0.185
+    ],
+    "box": [
+     0.37766,
+     0.00375,
+     0.24469,
+     0.22597
+    ],
+    "behind": false
+   },
+   "arm_l": {
+    "file": "cutouts/rig/troffea_arm_l.png",
+    "pivot": [
+     0.25,
+     0.225
+    ],
+    "box": [
+     0.00787,
+     0.1831,
+     0.34146,
+     0.37412
+    ],
+    "behind": false
+   },
+   "arm_r": {
+    "file": "cutouts/rig/troffea_arm_r.png",
+    "pivot": [
+     0.75,
+     0.225
+    ],
+    "box": [
+     0.64988,
+     0.18227,
+     0.34225,
+     0.37287
+    ],
+    "behind": false
+   },
+   "skirt": {
+    "file": "cutouts/rig/troffea_skirt.png",
+    "pivot": [
+     0.5,
+     0.37
+    ],
+    "box": [
+     0.14713,
+     0.30878,
+     0.73013,
+     0.58385
+    ],
+    "behind": false
+   },
+   "foot_l": {
+    "file": "cutouts/rig/troffea_foot_l.png",
+    "pivot": [
+     0.27,
+     0.89
+    ],
+    "box": [
+     0.15028,
+     0.81273,
+     0.31393,
+     0.18019
+    ],
+    "behind": true
+   },
+   "foot_r": {
+    "file": "cutouts/rig/troffea_foot_r.png",
+    "pivot": [
+     0.73,
+     0.89
+    ],
+    "box": [
+     0.53501,
+     0.81232,
+     0.34146,
+     0.18352
+    ],
+    "behind": true
+   }
+  },
+  "order": [
+   "foot_l",
+   "foot_r",
+   "body",
+   "skirt",
+   "arm_r",
+   "arm_l",
+   "head"
+  ]
+ },
+ "dancer_b": {
+  "w": 1226,
+  "h": 2424,
+  "body": "cutouts/rig/dancer_b_body.png",
+  "parts": {
+   "head": {
+    "file": "cutouts/rig/dancer_b_head.png",
+    "pivot": [
+     0.5,
+     0.17
+    ],
+    "box": [
+     0.36378,
+     0.00413,
+     0.27243,
+     0.20668
+    ],
+    "behind": false
+   },
+   "arm_l": {
+    "file": "cutouts/rig/dancer_b_arm_l.png",
+    "pivot": [
+     0.25,
+     0.225
+    ],
+    "box": [
+     0.00816,
+     0.18441,
+     0.32953,
+     0.38366
+    ],
+    "behind": false
+   },
+   "arm_r": {
+    "file": "cutouts/rig/dancer_b_arm_r.png",
+    "pivot": [
+     0.75,
+     0.225
+    ],
+    "box": [
+     0.66232,
+     0.18441,
+     0.32953,
+     0.38078
+    ],
+    "behind": false
+   },
+   "skirt": {
+    "file": "cutouts/rig/dancer_b_skirt.png",
+    "pivot": [
+     0.5,
+     0.36
+    ],
+    "box": [
+     0.13214,
+     0.29868,
+     0.74551,
+     0.6019
+    ],
+    "behind": false
+   },
+   "foot_l": {
+    "file": "cutouts/rig/dancer_b_foot_l.png",
+    "pivot": [
+     0.3,
+     0.9
+    ],
+    "box": [
+     0.21207,
+     0.89068,
+     0.18026,
+     0.10272
+    ],
+    "behind": true
+   },
+   "foot_r": {
+    "file": "cutouts/rig/dancer_b_foot_r.png",
+    "pivot": [
+     0.7,
+     0.9
+    ],
+    "box": [
+     0.51713,
+     0.88861,
+     0.29282,
+     0.10726
+    ],
+    "behind": true
+   }
+  },
+  "order": [
+   "foot_l",
+   "foot_r",
+   "body",
+   "skirt",
+   "arm_r",
+   "arm_l",
+   "head"
+  ]
+ },
+ "dancer_a": {
+  "w": 1192,
+  "h": 2477,
+  "body": "cutouts/rig/dancer_a_body.png",
+  "parts": {
+   "head": {
+    "file": "cutouts/rig/dancer_a_head.png",
+    "pivot": [
+     0.5,
+     0.155
+    ],
+    "box": [
+     0.32215,
+     0.00404,
+     0.32634,
+     0.19136
+    ],
+    "behind": false
+   },
+   "arm_l": {
+    "file": "cutouts/rig/dancer_a_arm_l.png",
+    "pivot": [
+     0.25,
+     0.21
+    ],
+    "box": [
+     0.00839,
+     0.18006,
+     0.33221,
+     0.39524
+    ],
+    "behind": false
+   },
+   "arm_r": {
+    "file": "cutouts/rig/dancer_a_arm_r.png",
+    "pivot": [
+     0.75,
+     0.21
+    ],
+    "box": [
+     0.6594,
+     0.17723,
+     0.33221,
+     0.39483
+    ],
+    "behind": false
+   },
+   "leg_l": {
+    "file": "cutouts/rig/dancer_a_leg_l.png",
+    "pivot": [
+     0.4,
+     0.51
+    ],
+    "box": [
+     0.11913,
+     0.44489,
+     0.39346,
+     0.54905
+    ],
+    "behind": true
+   },
+   "leg_r": {
+    "file": "cutouts/rig/dancer_a_leg_r.png",
+    "pivot": [
+     0.61,
+     0.51
+    ],
+    "box": [
+     0.50084,
+     0.44489,
+     0.40017,
+     0.55107
+    ],
+    "behind": true
+   }
+  },
+  "order": [
+   "leg_l",
+   "leg_r",
+   "body",
+   "arm_r",
+   "arm_l",
+   "head"
+  ]
+ },
+ "dancer_c": {
+  "w": 1280,
+  "h": 2568,
+  "body": "cutouts/rig/dancer_c_body.png",
+  "parts": {
+   "head": {
+    "file": "cutouts/rig/dancer_c_head.png",
+    "pivot": [
+     0.49,
+     0.15
+    ],
+    "box": [
+     0.36953,
+     0.00389,
+     0.22656,
+     0.18069
+    ],
+    "behind": false
+   },
+   "arm_l": {
+    "file": "cutouts/rig/dancer_c_arm_l.png",
+    "pivot": [
+     0.26,
+     0.21
+    ],
+    "box": [
+     0.00781,
+     0.17913,
+     0.33125,
+     0.39058
+    ],
+    "behind": false
+   },
+   "arm_r": {
+    "file": "cutouts/rig/dancer_c_arm_r.png",
+    "pivot": [
+     0.74,
+     0.21
+    ],
+    "box": [
+     0.66016,
+     0.17913,
+     0.33203,
+     0.3859
+    ],
+    "behind": false
+   },
+   "leg_l": {
+    "file": "cutouts/rig/dancer_c_leg_l.png",
+    "pivot": [
+     0.37,
+     0.57
+    ],
+    "box": [
+     0.13203,
+     0.50623,
+     0.37266,
+     0.48988
+    ],
+    "behind": true
+   },
+   "leg_r": {
+    "file": "cutouts/rig/dancer_c_leg_r.png",
+    "pivot": [
+     0.63,
+     0.57
+    ],
+    "box": [
+     0.49609,
+     0.50623,
+     0.39141,
+     0.48871
+    ],
+    "behind": true
+   }
+  },
+  "order": [
+   "leg_l",
+   "leg_r",
+   "body",
+   "arm_r",
+   "arm_l",
+   "head"
+  ]
+ },
+ "drummer": {
+  "w": 1400,
+  "h": 2280,
+  "body": "cutouts/rig/drummer_body.png",
+  "parts": {
+   "head": {
+    "file": "cutouts/rig/drummer_head.png",
+    "pivot": [
+     0.51,
+     0.15
+    ],
+    "box": [
+     0.37714,
+     0.00395,
+     0.23143,
+     0.17807
+    ],
+    "behind": false
+   },
+   "arm_l": {
+    "file": "cutouts/rig/drummer_arm_l.png",
+    "pivot": [
+     0.17,
+     0.32
+    ],
+    "box": [
+     0.00643,
+     0.06667,
+     0.24071,
+     0.29693
+    ],
+    "behind": false
+   },
+   "arm_r": {
+    "file": "cutouts/rig/drummer_arm_r.png",
+    "pivot": [
+     0.85,
+     0.31
+    ],
+    "box": [
+     0.73571,
+     0.16053,
+     0.25786,
+     0.2
+    ],
+    "behind": false
+   }
+  },
+  "order": [
+   "body",
+   "arm_r",
+   "arm_l",
+   "head"
+  ]
+ },
+ "piper": {
+  "w": 1044,
+  "h": 2384,
+  "body": "cutouts/rig/piper_body.png",
+  "parts": {
+   "pipe_arms": {
+    "file": "cutouts/rig/piper_pipe_arms.png",
+    "pivot": [
+     0.47,
+     0.14
+    ],
+    "box": [
+     0.26437,
+     0.10864,
+     0.45977,
+     0.35361
+    ],
+    "behind": false
+   },
+   "head": {
+    "file": "cutouts/rig/piper_head.png",
+    "pivot": [
+     0.46,
+     0.15
+    ],
+    "box": [
+     0.30747,
+     0.00419,
+     0.32759,
+     0.15436
+    ],
+    "behind": false
+   }
+  },
+  "order": [
+   "body",
+   "head",
+   "pipe_arms"
+  ]
+ },
+ "physician": {
+  "w": 1058,
+  "h": 2435,
+  "body": "cutouts/rig/physician_body.png",
+  "parts": {
+   "head": {
+    "file": "cutouts/rig/physician_head.png",
+    "pivot": [
+     0.44,
+     0.17
+    ],
+    "box": [
+     0.29017,
+     0.00411,
+     0.25803,
+     0.20657
+    ],
+    "behind": false
+   },
+   "arm_flask": {
+    "file": "cutouts/rig/physician_arm_flask.png",
+    "pivot": [
+     0.7,
+     0.23
+    ],
+    "box": [
+     0.5983,
+     0.09569,
+     0.39225,
+     0.35729
+    ],
+    "behind": false
+   }
+  },
+  "order": [
+   "body",
+   "arm_flask",
+   "head"
+  ]
+ },
+ "wagon": {
+  "w": 1400,
+  "h": 658,
+  "body": "cutouts/rig/wagon_body.png",
+  "parts": {
+   "wheel_f": {
+    "file": "cutouts/rig/wagon_wheel_f.png",
+    "pivot": [
+     0.6071,
+     0.769
+    ],
+    "box": [
+     0.51071,
+     0.56383,
+     0.19357,
+     0.40729
+    ],
+    "behind": false
+   },
+   "wheel_b": {
+    "file": "cutouts/rig/wagon_wheel_b.png",
+    "pivot": [
+     0.8486,
+     0.7173
+    ],
+    "box": [
+     0.73071,
+     0.46657,
+     0.23357,
+     0.50304
+    ],
+    "behind": false
+   },
+   "horses": {
+    "file": "cutouts/rig/wagon_horses.png",
+    "pivot": [
+     0.47,
+     0.62
+    ],
+    "box": [
+     0.00643,
+     0.2386,
+     0.50071,
+     0.74772
+    ],
+    "behind": false
+   }
+  },
+  "order": [
+   "body",
+   "horses",
+   "wheel_b",
+   "wheel_f"
+  ]
+ },
+ "stage": {
+  "w": 1273,
+  "h": 1189,
+  "parts": {
+   "posts": {
+    "file": "cutouts/rig/stage_posts.png",
+    "box": [
+     0.03142,
+     0.00841,
+     0.9293,
+     0.52902
+    ]
+   },
+   "top": {
+    "file": "cutouts/rig/stage_top.png",
+    "box": [
+     0.00786,
+     0.49874,
+     0.98429,
+     0.16821
+    ]
+   },
+   "legs": {
+    "file": "cutouts/rig/stage_legs.png",
+    "box": [
+     0.00943,
+     0.6434,
+     0.98272,
+     0.34819
+    ]
+   }
+  }
+ }
+}

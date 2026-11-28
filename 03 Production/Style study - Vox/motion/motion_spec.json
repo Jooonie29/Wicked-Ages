@@ -1,0 +1,7804 @@
+{
+ "generated": "2026-11-25",
+ "units": {
+  "x_y": "px in 720x1280 frame, plate translation about frame centre (+x right, +y down)",
+  "scale": "plate scale relative to first frame of shot",
+  "rot": "degrees, + = clockwise on screen",
+  "bezier": "CSS/AE-style cubic-bezier(x1,y1,x2,y2) on normalised time/progress",
+  "local_motion_px": "Farneback residual after removing camera similarity, px per update (per 3 frames for v1 stepped shots, per frame otherwise)"
+ },
+ "videos": {
+  "1": {
+   "meta": {
+    "file": "Vox references/1.mp4",
+    "topic": "Hedy Lamarr",
+    "frames": 960,
+    "dur_s": 32.0,
+    "bpm": 89.1
+   },
+   "shots": [
+    {
+     "idx": 1,
+     "f0": 0,
+     "f1_excl": 20,
+     "t0": 0.0,
+     "t1": 0.667,
+     "frames": 20,
+     "label": "Black title EVERYONE (kinetic letters)",
+     "transition_in": "start: kinetic letters on black",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 0,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 19,
+       "scale": 1.155,
+       "x": -33.8,
+       "y": -0.4,
+       "rot": 1.22
+      }
+     ],
+     "camera_type": "drift/hold",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 0,
+       "f1": 19,
+       "frames": 19,
+       "bezier": [
+        0.66,
+        0.0,
+        0.0,
+        -0.1
+       ],
+       "rms": 0.053,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.084,
+       "path_px": 122.5
+      }
+     ],
+     "track_ok_frac": 0.75,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 1.155,
+       "frames": 19,
+       "bezier": [
+        0.73,
+        -0.13,
+        0.0,
+        0.33
+       ],
+       "rms": 0.053,
+       "preset": "easeInOut(.42,0,.58,1)",
+       "t50_f": 10.2,
+       "t90_f": 14.8
+      },
+      "tx": {
+       "start": 0.0,
+       "end": -33.775,
+       "frames": 19,
+       "bezier": [
+        1.0,
+        -0.2,
+        0.77,
+        0.71
+       ],
+       "rms": 0.096,
+       "preset": "expoIn(.7,0,.84,0)",
+       "t50_f": 16.3,
+       "t90_f": 16.9
+      }
+     },
+     "local_motion": {
+      "max_cell": "upper-mid-centre",
+      "max_px": 7.4,
+      "dir": "up",
+      "frac_moving": 0.29,
+      "grid": [
+       [
+        1.1,
+        1.7,
+        1.1
+       ],
+       [
+        1.5,
+        7.4,
+        2.1
+       ],
+       [
+        1.6,
+        2.7,
+        1.9
+       ],
+       [
+        1.0,
+        2.5,
+        0.7
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "letters drop below baseline and snap up, stepped on 3s",
+      "how": "text animator",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 2,
+     "f0": 20,
+     "f1_excl": 32,
+     "t0": 0.667,
+     "t1": 1.067,
+     "frames": 12,
+     "label": "Collage: woman on red carpet, 'her beauty' note",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 20,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 31,
+       "scale": 0.999,
+       "x": -128.6,
+       "y": -0.0,
+       "rot": 0.0
+      }
+     ],
+     "camera_type": "drift/hold",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 20,
+       "f1": 31,
+       "frames": 11,
+       "bezier": [
+        0.34,
+        -0.16,
+        0.0,
+        0.72
+       ],
+       "rms": 0.073,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.109,
+       "path_px": 132.2
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "tx": {
+       "start": 0.0,
+       "end": -128.561,
+       "frames": 11,
+       "bezier": [
+        0.34,
+        -0.16,
+        0.0,
+        0.74
+       ],
+       "rms": 0.077,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 2.9,
+       "t90_f": 8.4
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-right",
+      "max_px": 26.0,
+      "dir": "left",
+      "frac_moving": 0.332,
+      "grid": [
+       [
+        0.2,
+        0.2,
+        0.3
+       ],
+       [
+        0.3,
+        16.0,
+        25.8
+       ],
+       [
+        15.2,
+        16.8,
+        26.0
+       ],
+       [
+        24.8,
+        0.5,
+        0.5
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "element (note/cut-out) slides left in lower right",
+      "how": "layer position tween",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 3,
+     "f0": 32,
+     "f1_excl": 47,
+     "t0": 1.067,
+     "t1": 1.567,
+     "frames": 15,
+     "label": "Same collage, punch-in close + defocus-in",
+     "transition_in": "punch-in hard cut + defocus-in (sharp by f35)",
+     "transition_frames": 3,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 32,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 46,
+       "scale": 1.0,
+       "x": -19.9,
+       "y": 3.7,
+       "rot": 0.01
+      }
+     ],
+     "camera_type": "drift/hold",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 32,
+       "f1": 46,
+       "frames": 14,
+       "bezier": [
+        0.03,
+        -0.27,
+        0.0,
+        0.16
+       ],
+       "rms": 0.053,
+       "preset": "linear",
+       "preset_rms": 0.063,
+       "path_px": 26.3
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {},
+     "local_motion": {
+      "max_cell": "lower-mid-left",
+      "max_px": 3.1,
+      "dir": "right",
+      "frac_moving": 0.127,
+      "grid": [
+       [
+        2.3,
+        2.1,
+        2.2
+       ],
+       [
+        2.2,
+        1.5,
+        2.1
+       ],
+       [
+        3.1,
+        0.8,
+        1.2
+       ],
+       [
+        1.2,
+        0.5,
+        0.6
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 1.0,
+       "tx": -19.514,
+       "ty": 5.289,
+       "rot": 0.039,
+       "cy": 0.714,
+       "n": 405.0
+      },
+      {
+       "s": 0.994,
+       "tx": -24.364,
+       "ty": 3.331,
+       "rot": 1.558,
+       "cy": 0.341,
+       "n": 12.0
+      }
+     ],
+     "local_fake": null
+    },
+    {
+     "idx": 4,
+     "f0": 47,
+     "f1_excl": 92,
+     "t0": 1.567,
+     "t1": 3.067,
+     "frames": 45,
+     "label": "Crowd of men on white, 'almost no one realize'",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 47,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 91,
+       "scale": 0.999,
+       "x": -341.3,
+       "y": 1.2,
+       "rot": -0.14
+      }
+     ],
+     "camera_type": "drift/hold",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 47,
+       "f1": 91,
+       "frames": 44,
+       "bezier": [
+        0.62,
+        0.03,
+        0.35,
+        0.99
+       ],
+       "rms": 0.023,
+       "preset": "easeInOut(.42,0,.58,1)",
+       "preset_rms": 0.052,
+       "path_px": 355.1
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "tx": {
+       "start": 0.0,
+       "end": -341.29,
+       "frames": 44,
+       "bezier": [
+        0.62,
+        0.02,
+        0.35,
+        1.0
+       ],
+       "rms": 0.024,
+       "preset": "easeInOut(.42,0,.58,1)",
+       "t50_f": 20.8,
+       "t90_f": 32.1
+      }
+     },
+     "local_motion": {
+      "max_cell": "upper-mid-right",
+      "max_px": 17.5,
+      "dir": "left",
+      "frac_moving": 0.267,
+      "grid": [
+       [
+        0.2,
+        0.2,
+        0.3
+       ],
+       [
+        0.4,
+        7.9,
+        17.5
+       ],
+       [
+        13.4,
+        14.4,
+        15.8
+       ],
+       [
+        0.7,
+        0.7,
+        0.7
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "cut-out figures drift left relative to plate",
+      "how": "separate cut-out layers, per-layer tween",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 5,
+     "f0": 92,
+     "f1_excl": 116,
+     "t0": 3.067,
+     "t1": 3.867,
+     "frames": 24,
+     "label": "Blueprint paper, typewriter 'SHE HELPED CREATE'",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 92,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 115,
+       "scale": 1.0,
+       "x": 0.6,
+       "y": -0.5,
+       "rot": -0.01
+      }
+     ],
+     "camera_type": "static",
+     "camera_phases": null,
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {},
+     "local_motion": {
+      "max_cell": "upper-mid-left",
+      "max_px": 0.5,
+      "dir": "left",
+      "frac_moving": 0.014,
+      "grid": [
+       [
+        0.3,
+        0.4,
+        0.3
+       ],
+       [
+        0.5,
+        0.4,
+        0.4
+       ],
+       [
+        0.5,
+        0.5,
+        0.5
+       ],
+       [
+        0.3,
+        0.3,
+        0.3
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 6,
+     "f0": 116,
+     "f1_excl": 138,
+     "t0": 3.867,
+     "t1": 4.6,
+     "frames": 22,
+     "label": "Blueprint punch-in on cursor + text selection",
+     "transition_in": "punch-in hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 116,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 132,
+       "scale": 0.959,
+       "x": 0.6,
+       "y": 2.0,
+       "rot": -0.05
+      },
+      {
+       "f": 137,
+       "scale": 0.753,
+       "x": -1.0,
+       "y": 0.5,
+       "rot": 0.05
+      }
+     ],
+     "camera_type": "drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 116,
+       "f1": 132,
+       "frames": 16,
+       "bezier": [
+        1.0,
+        -0.03,
+        0.86,
+        0.91
+       ],
+       "rms": 0.054,
+       "preset": "cubicIn(.32,0,.67,0)",
+       "preset_rms": 0.079,
+       "path_px": 29.6
+      },
+      {
+       "kind": "exit",
+       "f0": 132,
+       "f1": 137,
+       "frames": 5,
+       "bezier": [
+        0.01,
+        -0.1,
+        1.0,
+        0.59
+       ],
+       "rms": 0.07,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.09,
+       "path_px": 239.2
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.959,
+       "frames": 16,
+       "bezier": [
+        1.0,
+        -0.26,
+        0.88,
+        1.16
+       ],
+       "rms": 0.063,
+       "preset": "cubicIn(.32,0,.67,0)",
+       "t50_f": 14.1,
+       "t90_f": 14.8
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-right",
+      "max_px": 5.9,
+      "dir": "left",
+      "frac_moving": 0.247,
+      "grid": [
+       [
+        0.9,
+        4.1,
+        4.6
+       ],
+       [
+        0.8,
+        0.8,
+        5.8
+       ],
+       [
+        0.4,
+        1.4,
+        5.9
+       ],
+       [
+        0.6,
+        4.5,
+        4.7
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.908,
+       "tx": 0.451,
+       "ty": 0.792,
+       "rot": -0.031,
+       "cy": 0.41,
+       "n": 70.0
+      },
+      {
+       "s": 0.911,
+       "tx": -54.722,
+       "ty": -0.025,
+       "rot": -0.201,
+       "cy": 0.494,
+       "n": 33.0
+      }
+     ],
+     "local_fake": null
+    },
+    {
+     "idx": 7,
+     "f0": 138,
+     "f1_excl": 140,
+     "t0": 4.6,
+     "t1": 4.667,
+     "frames": 2,
+     "label": "Blueprint punch-out 'TECHNOLOGY'",
+     "transition_in": "punch-out (2-frame shot)",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": null,
+     "camera_type": null,
+     "camera_phases": "too short",
+     "track_ok_frac": 1.0,
+     "whole_move_fit": null,
+     "local_motion": {
+      "max_cell": null,
+      "max_px": null,
+      "dir": null,
+      "frac_moving": null,
+      "grid": null
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 8,
+     "f0": 140,
+     "f1_excl": 170,
+     "t0": 4.667,
+     "t1": 5.667,
+     "frames": 30,
+     "label": "Router rises on black, 'BEHIND YOUR WI-FI.'",
+     "transition_in": "hard cut to black",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 140,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 169,
+       "scale": 0.679,
+       "x": -1.0,
+       "y": 1.8,
+       "rot": 0.18
+      }
+     ],
+     "camera_type": "drift/hold",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 140,
+       "f1": 169,
+       "frames": 29,
+       "bezier": [
+        0.32,
+        -0.17,
+        0.0,
+        0.6
+       ],
+       "rms": 0.035,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.081,
+       "path_px": 270.3
+      }
+     ],
+     "track_ok_frac": 0.9,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.679,
+       "frames": 29,
+       "bezier": [
+        0.32,
+        -0.22,
+        0.0,
+        0.81
+       ],
+       "rms": 0.041,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 8.7,
+       "t90_f": 20.2
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-centre",
+      "max_px": 17.9,
+      "dir": "up",
+      "frac_moving": 0.239,
+      "grid": [
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.3,
+        2.8,
+        0.3
+       ],
+       [
+        15.6,
+        17.9,
+        16.5
+       ],
+       [
+        5.6,
+        11.1,
+        5.4
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "router rises from bottom (element), stepped",
+      "how": "layer y tween, posterize 10 fps",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 9,
+     "f0": 170,
+     "f1_excl": 209,
+     "t0": 5.667,
+     "t1": 6.967,
+     "frames": 39,
+     "label": "WW2 trucks & troops, 'During WW2' typewriter",
+     "transition_in": "hard cut + defocus-in",
+     "transition_frames": 3,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 170,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 182,
+       "scale": 0.568,
+       "x": -13.1,
+       "y": 10.5,
+       "rot": -0.21
+      },
+      {
+       "f": 208,
+       "scale": 0.512,
+       "x": -18.3,
+       "y": 8.6,
+       "rot": -0.25
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 170,
+       "f1": 182,
+       "frames": 12,
+       "bezier": [
+        0.32,
+        -0.05,
+        0.0,
+        0.73
+       ],
+       "rms": 0.076,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.11,
+       "path_px": 387.9
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 182,
+       "f1": 208,
+       "frames": 26,
+       "bezier": [
+        0.15,
+        0.0,
+        0.0,
+        0.48
+       ],
+       "rms": 0.036,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.056,
+       "path_px": 114.8
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.512,
+       "frames": 38,
+       "bezier": [
+        0.16,
+        0.69,
+        0.0,
+        1.01
+       ],
+       "rms": 0.059,
+       "preset": "expoOut(.16,1,.3,1)",
+       "t50_f": 2.8,
+       "t90_f": 14.3
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-left",
+      "max_px": 32.1,
+      "dir": "right",
+      "frac_moving": 0.45,
+      "grid": [
+       [
+        0.3,
+        0.2,
+        0.3
+       ],
+       [
+        9.2,
+        6.5,
+        10.7
+       ],
+       [
+        18.7,
+        12.7,
+        13.1
+       ],
+       [
+        32.1,
+        29.3,
+        23.9
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "real archival footage: trucks/troops moving (32 px/update)",
+      "how": "still photo split in 2-3 cut-out layers with parallax + dust/grain + stepped 10 fps camera shake; or a public-domain archival clip (not AI). Real vehicle motion can't be faked convincingly",
+      "difficulty": "hard",
+      "reference_source": "archival film"
+     }
+    },
+    {
+     "idx": 10,
+     "f0": 209,
+     "f1_excl": 248,
+     "t0": 6.967,
+     "t1": 8.267,
+     "frames": 39,
+     "label": "Hedy B&W portrait, head turn",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 209,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 247,
+       "scale": 1.013,
+       "x": 212.8,
+       "y": -21.1,
+       "rot": -12.8
+      }
+     ],
+     "camera_type": "drift/hold",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 209,
+       "f1": 247,
+       "frames": 38,
+       "bezier": [
+        0.67,
+        0.82,
+        0.75,
+        0.62
+       ],
+       "rms": 0.022,
+       "preset": "linear",
+       "preset_rms": 0.037,
+       "path_px": 319.5
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "tx": {
+       "start": 0.0,
+       "end": 212.842,
+       "frames": 38,
+       "bezier": [
+        0.25,
+        0.16,
+        0.0,
+        0.39
+       ],
+       "rms": 0.026,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 11.9,
+       "t90_f": 32.3
+      },
+      "ty": {
+       "start": 0.0,
+       "end": -21.088,
+       "frames": 38,
+       "bezier": [
+        0.28,
+        -0.06,
+        0.0,
+        0.62
+       ],
+       "rms": 0.068,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 11.1,
+       "t90_f": 26.9
+      },
+      "rot": {
+       "start": 0.0,
+       "end": -12.795,
+       "frames": 38,
+       "bezier": [
+        0.33,
+        0.13,
+        0.0,
+        0.19
+       ],
+       "rms": 0.031,
+       "preset": "linear",
+       "t50_f": 17.5,
+       "t90_f": 33.2
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-centre",
+      "max_px": 9.2,
+      "dir": "right",
+      "frac_moving": 0.608,
+      "grid": [
+       [
+        7.7,
+        9.2,
+        8.4
+       ],
+       [
+        8.4,
+        5.1,
+        8.5
+       ],
+       [
+        5.4,
+        5.3,
+        8.4
+       ],
+       [
+        6.5,
+        7.1,
+        7.2
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "head turn on B&W portrait, 61% of pixels moving",
+      "how": "two stills (front, 3/4) swapped or 2-step crossfade on 3s (stepping hides it); or a mesh-warp puppet with a small yaw",
+      "difficulty": "hard",
+      "reference_source": "period film"
+     }
+    },
+    {
+     "idx": 11,
+     "f0": 248,
+     "f1_excl": 296,
+     "t0": 8.267,
+     "t1": 9.867,
+     "frames": 48,
+     "label": "Paper: wasn't / Just / Making / Films word-by-word",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 248,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 265,
+       "scale": 1.324,
+       "x": 0.2,
+       "y": 0.6,
+       "rot": 0.75
+      },
+      {
+       "f": 295,
+       "scale": 1.892,
+       "x": 1.7,
+       "y": 0.5,
+       "rot": 0.69
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 248,
+       "f1": 265,
+       "frames": 17,
+       "bezier": [
+        1.0,
+        0.53,
+        0.72,
+        0.58
+       ],
+       "rms": 0.111,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.125,
+       "path_px": 186.3
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 265,
+       "f1": 295,
+       "frames": 30,
+       "bezier": [
+        0.38,
+        0.82,
+        0.0,
+        0.24
+       ],
+       "rms": 0.084,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.107,
+       "path_px": 237.6
+      }
+     ],
+     "track_ok_frac": 0.81,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 1.892,
+       "frames": 47,
+       "bezier": [
+        0.57,
+        0.24,
+        0.04,
+        0.38
+       ],
+       "rms": 0.056,
+       "preset": "AE easy-ease(.33,0,.67,1)",
+       "t50_f": 20.5,
+       "t90_f": 38.4
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-centre",
+      "max_px": 0.1,
+      "dir": "up",
+      "frac_moving": 0.007,
+      "grid": [
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 12,
+     "f0": 296,
+     "f1_excl": 359,
+     "t0": 9.867,
+     "t1": 11.967,
+     "frames": 63,
+     "label": "Paper: radio tower + pulsing red waves, 'designed a Communication System'",
+     "transition_in": "graphic swap on held paper bg (bg does not cut)",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 296,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 319,
+       "scale": 1.0,
+       "x": -237.3,
+       "y": 1.2,
+       "rot": -0.02
+      },
+      {
+       "f": 358,
+       "scale": 0.999,
+       "x": -281.0,
+       "y": 1.6,
+       "rot": -0.06
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 296,
+       "f1": 319,
+       "frames": 23,
+       "bezier": [
+        0.15,
+        -0.11,
+        0.0,
+        0.74
+       ],
+       "rms": 0.042,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.079,
+       "path_px": 243.4
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 319,
+       "f1": 358,
+       "frames": 39,
+       "bezier": [
+        0.0,
+        0.2,
+        0.43,
+        0.89
+       ],
+       "rms": 0.021,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.075,
+       "path_px": 53.7
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "tx": {
+       "start": 0.0,
+       "end": -280.971,
+       "frames": 62,
+       "bezier": [
+        0.1,
+        0.24,
+        0.0,
+        1.04
+       ],
+       "rms": 0.026,
+       "preset": "quintOut(.22,1,.36,1)",
+       "t50_f": 8.1,
+       "t90_f": 26.9
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-right",
+      "max_px": 6.0,
+      "dir": "left",
+      "frac_moving": 0.161,
+      "grid": [
+       [
+        0.5,
+        0.5,
+        0.4
+       ],
+       [
+        3.4,
+        3.2,
+        3.9
+       ],
+       [
+        2.5,
+        5.1,
+        6.0
+       ],
+       [
+        0.6,
+        0.6,
+        0.6
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 13,
+     "f0": 359,
+     "f1_excl": 407,
+     "t0": 11.967,
+     "t1": 13.567,
+     "frames": 48,
+     "label": "Colourised soldiers in life vests",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 359,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 406,
+       "scale": 0.999,
+       "x": 20.5,
+       "y": -33.7,
+       "rot": -0.23
+      }
+     ],
+     "camera_type": "drift/hold",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 359,
+       "f1": 406,
+       "frames": 47,
+       "bezier": [
+        0.46,
+        0.22,
+        0.06,
+        0.32
+       ],
+       "rms": 0.019,
+       "preset": "AE easy-ease(.33,0,.67,1)",
+       "preset_rms": 0.053,
+       "path_px": 141.3
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 20.5
+      },
+      "ty": {
+       "start": 0.0,
+       "end": -33.655,
+       "frames": 47,
+       "bezier": [
+        0.61,
+        0.72,
+        0.0,
+        0.63
+       ],
+       "rms": 0.098,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 14.6,
+       "t90_f": 29.6
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-right",
+      "max_px": 4.5,
+      "dir": "down",
+      "frac_moving": 0.169,
+      "grid": [
+       [
+        2.1,
+        1.5,
+        4.5
+       ],
+       [
+        0.8,
+        0.8,
+        0.8
+       ],
+       [
+        1.1,
+        3.8,
+        0.9
+       ],
+       [
+        0.7,
+        0.7,
+        2.3
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.998,
+       "tx": 19.34,
+       "ty": -32.837,
+       "rot": -0.339,
+       "cy": 0.534,
+       "n": 118.0
+      },
+      {
+       "s": 1.001,
+       "tx": 8.612,
+       "ty": -30.661,
+       "rot": -0.67,
+       "cy": 0.516,
+       "n": 66.0
+      },
+      {
+       "s": 1.0,
+       "tx": 19.029,
+       "ty": -30.458,
+       "rot": 0.283,
+       "cy": 0.549,
+       "n": 14.0
+      }
+     ],
+     "local_fake": {
+      "what": "colourised soldiers in life vests (real film)",
+      "how": "public-domain WWII film, or 2.5D still + 10 fps stepping + grain",
+      "difficulty": "hard",
+      "reference_source": "archival film (colourised)"
+     }
+    },
+    {
+     "idx": 14,
+     "f0": 407,
+     "f1_excl": 449,
+     "t0": 13.567,
+     "t1": 14.967,
+     "frames": 42,
+     "label": "Blue bg: torpedo rises, rings, 'jamming torpedoes'",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 407,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 422,
+       "scale": 0.644,
+       "x": -0.3,
+       "y": -252.2,
+       "rot": 0.19
+      },
+      {
+       "f": 448,
+       "scale": 0.544,
+       "x": 4.4,
+       "y": -225.0,
+       "rot": 1.31
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 407,
+       "f1": 422,
+       "frames": 15,
+       "bezier": [
+        0.64,
+        -0.12,
+        0.0,
+        0.39
+       ],
+       "rms": 0.059,
+       "preset": "easeInOut(.42,0,.58,1)",
+       "preset_rms": 0.097,
+       "path_px": 395.9
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 422,
+       "f1": 448,
+       "frames": 26,
+       "bezier": [
+        0.14,
+        -0.17,
+        0.0,
+        0.75
+       ],
+       "rms": 0.039,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.075,
+       "path_px": 123.9
+      }
+     ],
+     "track_ok_frac": 0.93,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.544,
+       "frames": 41,
+       "bezier": [
+        0.23,
+        -0.18,
+        0.0,
+        1.06
+       ],
+       "rms": 0.036,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 8.8,
+       "t90_f": 20.8
+      },
+      "ty": {
+       "start": 0.0,
+       "end": -225.031,
+       "frames": 41,
+       "bezier": [
+        0.31,
+        0.65,
+        0.0,
+        1.41
+       ],
+       "rms": 0.101,
+       "preset": "quintOut(.22,1,.36,1)",
+       "t50_f": 5.7,
+       "t90_f": 8.7
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-centre",
+      "max_px": 17.5,
+      "dir": "up",
+      "frac_moving": 0.31,
+      "grid": [
+       [
+        14.5,
+        17.4,
+        14.0
+       ],
+       [
+        4.1,
+        5.1,
+        6.8
+       ],
+       [
+        0.6,
+        17.5,
+        0.6
+       ],
+       [
+        0.3,
+        7.5,
+        0.3
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "torpedo rises, sonar rings pulse",
+      "how": "layer y tween + ring sprites scale 0.6->1.4 with opacity fade",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 15,
+     "f0": 449,
+     "f1_excl": 503,
+     "t0": 14.967,
+     "t1": 16.767,
+     "frames": 54,
+     "label": "Tower drawing crumples into green bin, war room",
+     "transition_in": "hard cut into crumple (ball lands in bin f464, on 3s)",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 449,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 468,
+       "scale": 0.0,
+       "x": 26.5,
+       "y": 404.2,
+       "rot": 0.0
+      },
+      {
+       "f": 502,
+       "scale": 0.0,
+       "x": 19.4,
+       "y": 310.0,
+       "rot": 0.0
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 449,
+       "f1": 468,
+       "frames": 19,
+       "bezier": [
+        1.0,
+        -0.17,
+        0.58,
+        0.6
+       ],
+       "rms": 0.097,
+       "preset": "cubicIn(.32,0,.67,0)",
+       "preset_rms": 0.151,
+       "path_px": 5442.2
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 468,
+       "f1": 502,
+       "frames": 34,
+       "bezier": [
+        0.0,
+        -0.3,
+        0.03,
+        0.81
+       ],
+       "rms": 0.027,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "preset_rms": 0.071,
+       "path_px": 99.1
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.0,
+       "frames": 53,
+       "bezier": [
+        0.54,
+        1.05,
+        0.0,
+        1.06
+       ],
+       "rms": 0.067,
+       "preset": "quintOut(.22,1,.36,1)",
+       "t50_f": 14.1,
+       "t90_f": 14.8
+      },
+      "ty": {
+       "nonmonotonic": true,
+       "amp": 310.0
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-left",
+      "max_px": 13.0,
+      "dir": "down",
+      "frac_moving": 0.361,
+      "grid": [
+       [
+        13.0,
+        8.2,
+        11.1
+       ],
+       [
+        9.0,
+        8.5,
+        10.9
+       ],
+       [
+        2.7,
+        5.0,
+        2.4
+       ],
+       [
+        4.4,
+        6.1,
+        3.5
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.562,
+       "tx": 0.141,
+       "ty": -0.766,
+       "rot": 0.099,
+       "cy": 0.465,
+       "n": 179.0
+      },
+      {
+       "s": 0.536,
+       "tx": -0.395,
+       "ty": -27.023,
+       "rot": -0.16,
+       "cy": 0.665,
+       "n": 17.0
+      },
+      {
+       "s": 0.0,
+       "tx": 68.864,
+       "ty": 126.069,
+       "rot": -66.747,
+       "cy": 0.744,
+       "n": 15.0
+      },
+      {
+       "s": 0.0,
+       "tx": -61.523,
+       "ty": 103.716,
+       "rot": 0.0,
+       "cy": 0.691,
+       "n": 14.0
+      },
+      {
+       "s": 0.495,
+       "tx": 6.081,
+       "ty": -47.388,
+       "rot": 2.418,
+       "cy": 0.737,
+       "n": 15.0
+      }
+     ],
+     "local_fake": {
+      "what": "paper crumples into a ball and drops into the bin",
+      "how": "4-6 hand-made still stages (flat, creased, half, ball) swapped on 3s like stop-motion + ball y drop easeIn; the 10 fps stepping makes this read as real",
+      "difficulty": "medium",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 16,
+     "f0": 503,
+     "f1_excl": 536,
+     "t0": 16.767,
+     "t1": 17.867,
+     "frames": 33,
+     "label": "Paper: year counter 1940..1990",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 503,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 535,
+       "scale": 0.996,
+       "x": 0.6,
+       "y": 1.0,
+       "rot": -0.12
+      }
+     ],
+     "camera_type": "static",
+     "camera_phases": null,
+     "track_ok_frac": 0.55,
+     "whole_move_fit": {},
+     "local_motion": {
+      "max_cell": "lower-mid-centre",
+      "max_px": 0.1,
+      "dir": "up",
+      "frac_moving": 0.013,
+      "grid": [
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 17,
+     "f0": 536,
+     "f1_excl": 566,
+     "t0": 17.867,
+     "t1": 18.867,
+     "frames": 30,
+     "label": "Framed blueprint chalkboard on wall",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 536,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 550,
+       "scale": 1.274,
+       "x": 0.4,
+       "y": -0.4,
+       "rot": 0.04
+      },
+      {
+       "f": 565,
+       "scale": 1.359,
+       "x": 1.2,
+       "y": -0.9,
+       "rot": 0.03
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 536,
+       "f1": 550,
+       "frames": 14,
+       "bezier": [
+        0.26,
+        -0.13,
+        0.0,
+        0.64
+       ],
+       "rms": 0.062,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.083,
+       "path_px": 158.5
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 550,
+       "f1": 565,
+       "frames": 15,
+       "bezier": [
+        0.0,
+        0.31,
+        0.52,
+        0.8
+       ],
+       "rms": 0.043,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.074,
+       "path_px": 45.3
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 1.359,
+       "frames": 29,
+       "bezier": [
+        0.11,
+        -0.15,
+        0.0,
+        0.84
+       ],
+       "rms": 0.036,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 5.9,
+       "t90_f": 18.9
+      }
+     },
+     "local_motion": {
+      "max_cell": "upper-mid-right",
+      "max_px": 4.6,
+      "dir": "right",
+      "frac_moving": 0.162,
+      "grid": [
+       [
+        0.3,
+        0.4,
+        0.3
+       ],
+       [
+        4.3,
+        3.2,
+        4.6
+       ],
+       [
+        3.1,
+        2.4,
+        2.9
+       ],
+       [
+        0.3,
+        0.3,
+        0.3
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 18,
+     "f0": 566,
+     "f1_excl": 617,
+     "t0": 18.867,
+     "t1": 20.567,
+     "frames": 51,
+     "label": "Paper: Became / the / Foundation / Technologies",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 566,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 586,
+       "scale": 1.733,
+       "x": 1.6,
+       "y": 1.5,
+       "rot": -0.02
+      },
+      {
+       "f": 616,
+       "scale": 2.394,
+       "x": 3.5,
+       "y": 1.2,
+       "rot": -0.09
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 566,
+       "f1": 586,
+       "frames": 20,
+       "bezier": [
+        0.74,
+        0.94,
+        0.04,
+        -0.54
+       ],
+       "rms": 0.12,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.156,
+       "path_px": 353.3
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 586,
+       "f1": 616,
+       "frames": 30,
+       "bezier": [
+        1.0,
+        -0.12,
+        0.06,
+        0.78
+       ],
+       "rms": 0.052,
+       "preset": "easeInOut(.42,0,.58,1)",
+       "preset_rms": 0.158,
+       "path_px": 210.4
+      }
+     ],
+     "track_ok_frac": 0.71,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 2.394,
+       "frames": 50,
+       "bezier": [
+        1.0,
+        0.96,
+        0.79,
+        1.01
+       ],
+       "rms": 0.086,
+       "preset": "linear",
+       "t50_f": 17.6,
+       "t90_f": 38.7
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-left",
+      "max_px": 0.1,
+      "dir": "right",
+      "frac_moving": 0.009,
+      "grid": [
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 19,
+     "f0": 617,
+     "f1_excl": 698,
+     "t0": 20.567,
+     "t1": 23.267,
+     "frames": 81,
+     "label": "Black radar rings, Wi-Fi/Bluetooth/GPS chips",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 617,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 643,
+       "scale": 1.0,
+       "x": -219.3,
+       "y": 0.5,
+       "rot": -0.09
+      },
+      {
+       "f": 683,
+       "scale": 0.996,
+       "x": -323.3,
+       "y": 1.2,
+       "rot": -0.56
+      },
+      {
+       "f": 697,
+       "scale": 0.988,
+       "x": -450.8,
+       "y": -1.7,
+       "rot": 0.51
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 617,
+       "f1": 643,
+       "frames": 26,
+       "bezier": [
+        0.29,
+        -0.16,
+        0.12,
+        0.54
+       ],
+       "rms": 0.038,
+       "preset": "AE easy-ease(.33,0,.67,1)",
+       "preset_rms": 0.071,
+       "path_px": 252.4
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 643,
+       "f1": 683,
+       "frames": 40,
+       "bezier": [
+        0.1,
+        0.35,
+        0.85,
+        0.63
+       ],
+       "rms": 0.017,
+       "preset": "linear",
+       "preset_rms": 0.051,
+       "path_px": 129.3
+      },
+      {
+       "kind": "exit",
+       "f0": 683,
+       "f1": 697,
+       "frames": 14,
+       "bezier": [
+        1.0,
+        0.44,
+        0.75,
+        1.12
+       ],
+       "rms": 0.06,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.082,
+       "path_px": 133.6
+      }
+     ],
+     "track_ok_frac": 0.99,
+     "whole_move_fit": {
+      "tx": {
+       "start": 0.0,
+       "end": -323.337,
+       "frames": 66,
+       "bezier": [
+        0.36,
+        0.65,
+        0.0,
+        0.5
+       ],
+       "rms": 0.033,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 14.7,
+       "t90_f": 56.8
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-centre",
+      "max_px": 11.6,
+      "dir": "left",
+      "frac_moving": 0.223,
+      "grid": [
+       [
+        0.2,
+        0.1,
+        0.1
+       ],
+       [
+        1.4,
+        8.2,
+        7.3
+       ],
+       [
+        1.1,
+        11.6,
+        3.0
+       ],
+       [
+        0.1,
+        0.1,
+        0.1
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "chips slide in, radar rings",
+      "how": "layer tweens (see chips cheat sheet), ring scale loop",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 20,
+     "f0": 698,
+     "f1_excl": 728,
+     "t0": 23.267,
+     "t1": 24.267,
+     "frames": 30,
+     "label": "Hedy teal costume (film still/clip)",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 698,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 709,
+       "scale": 0.999,
+       "x": -0.3,
+       "y": -2.4,
+       "rot": -0.04
+      },
+      {
+       "f": 727,
+       "scale": 0.996,
+       "x": -1.6,
+       "y": -3.5,
+       "rot": 0.06
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 698,
+       "f1": 709,
+       "frames": 11,
+       "bezier": [
+        1.0,
+        0.64,
+        0.65,
+        1.04
+       ],
+       "rms": 0.043,
+       "preset": "linear",
+       "preset_rms": 0.083,
+       "path_px": 15.1
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 709,
+       "f1": 727,
+       "frames": 18,
+       "bezier": [
+        0.1,
+        0.4,
+        0.0,
+        -0.26
+       ],
+       "rms": 0.036,
+       "preset": "linear",
+       "preset_rms": 0.064,
+       "path_px": 10.8
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {},
+     "local_motion": {
+      "max_cell": "bottom-right",
+      "max_px": 23.5,
+      "dir": "down",
+      "frac_moving": 0.313,
+      "grid": [
+       [
+        0.6,
+        2.6,
+        0.7
+       ],
+       [
+        2.8,
+        2.5,
+        1.7
+       ],
+       [
+        4.6,
+        2.6,
+        6.1
+       ],
+       [
+        4.0,
+        1.3,
+        23.5
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.996,
+       "tx": -1.594,
+       "ty": -1.281,
+       "rot": 0.092,
+       "cy": 0.225,
+       "n": 94.0
+      },
+      {
+       "s": 0.978,
+       "tx": 1.431,
+       "ty": -1.43,
+       "rot": -0.562,
+       "cy": 0.268,
+       "n": 33.0
+      },
+      {
+       "s": 0.977,
+       "tx": 2.205,
+       "ty": -6.861,
+       "rot": -1.781,
+       "cy": 0.254,
+       "n": 18.0
+      }
+     ],
+     "local_fake": {
+      "what": "live-action film clip of Hedy (23.5 px/update bottom-right)",
+      "how": "still + slow push + subtle mesh warp on cloth; or a public-domain film excerpt. True performance motion can't be faked",
+      "difficulty": "hard",
+      "reference_source": "period film"
+     }
+    },
+    {
+     "idx": 21,
+     "f0": 728,
+     "f1_excl": 758,
+     "t0": 24.267,
+     "t1": 25.267,
+     "frames": 30,
+     "label": "Hedy reclining colour, defocus-out at end",
+     "transition_in": "hard cut (defocus-out 755-757 feeds next)",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 728,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 747,
+       "scale": 0.975,
+       "x": 0.3,
+       "y": 1.4,
+       "rot": -0.07
+      },
+      {
+       "f": 757,
+       "scale": 0.856,
+       "x": -1.9,
+       "y": -0.6,
+       "rot": 0.16
+      }
+     ],
+     "camera_type": "drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 728,
+       "f1": 747,
+       "frames": 19,
+       "bezier": [
+        0.43,
+        0.13,
+        0.0,
+        0.1
+       ],
+       "rms": 0.051,
+       "preset": "linear",
+       "preset_rms": 0.069,
+       "path_px": 40.0
+      },
+      {
+       "kind": "exit",
+       "f0": 747,
+       "f1": 757,
+       "frames": 10,
+       "bezier": [
+        1.0,
+        0.38,
+        0.62,
+        1.11
+       ],
+       "rms": 0.077,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.121,
+       "path_px": 86.7
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {},
+     "local_motion": {
+      "max_cell": "top-right",
+      "max_px": 5.0,
+      "dir": "up",
+      "frac_moving": 0.233,
+      "grid": [
+       [
+        4.4,
+        4.0,
+        5.0
+       ],
+       [
+        1.5,
+        1.6,
+        1.8
+       ],
+       [
+        3.9,
+        1.3,
+        1.0
+       ],
+       [
+        1.2,
+        1.1,
+        1.1
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "Hedy reclining (period film)",
+      "how": "still + slow pull, defocus-out exit; or public-domain film",
+      "difficulty": "medium",
+      "reference_source": "period film"
+     }
+    },
+    {
+     "idx": 22,
+     "f0": 758,
+     "f1_excl": 824,
+     "t0": 25.267,
+     "t1": 27.467,
+     "frames": 66,
+     "label": "Blurred frame zooms out to gilt frame on paper, 'history remembers her for her brain.'",
+     "transition_in": "blur match: same Hedy image, blurred, now inside gilt frame, zooms out; sharp ~f761",
+     "transition_frames": 3,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 758,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 778,
+       "scale": 0.534,
+       "x": -0.9,
+       "y": -1.1,
+       "rot": -0.29
+      },
+      {
+       "f": 823,
+       "scale": 0.475,
+       "x": -0.4,
+       "y": -0.6,
+       "rot": -0.31
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 758,
+       "f1": 778,
+       "frames": 20,
+       "bezier": [
+        0.19,
+        -0.02,
+        0.0,
+        0.79
+       ],
+       "rms": 0.053,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "preset_rms": 0.094,
+       "path_px": 406.7
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 778,
+       "f1": 823,
+       "frames": 45,
+       "bezier": [
+        0.0,
+        0.11,
+        0.17,
+        1.03
+       ],
+       "rms": 0.025,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "preset_rms": 0.051,
+       "path_px": 83.4
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.475,
+       "frames": 65,
+       "bezier": [
+        0.11,
+        0.67,
+        0.0,
+        1.03
+       ],
+       "rms": 0.036,
+       "preset": "expoOut(.16,1,.3,1)",
+       "t50_f": 5.1,
+       "t90_f": 20.5
+      }
+     },
+     "local_motion": {
+      "max_cell": "upper-mid-right",
+      "max_px": 4.7,
+      "dir": "left",
+      "frac_moving": 0.158,
+      "grid": [
+       [
+        1.6,
+        0.7,
+        1.0
+       ],
+       [
+        4.5,
+        3.8,
+        4.7
+       ],
+       [
+        4.0,
+        3.2,
+        4.1
+       ],
+       [
+        0.2,
+        0.2,
+        0.2
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 23,
+     "f0": 824,
+     "f1_excl": 845,
+     "t0": 27.467,
+     "t1": 28.167,
+     "frames": 21,
+     "label": "Editor silhouette with headphones, 'Editors'",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 824,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 832,
+       "scale": 0.773,
+       "x": 0.1,
+       "y": -0.3,
+       "rot": 0.04
+      },
+      {
+       "f": 844,
+       "scale": 0.707,
+       "x": 0.2,
+       "y": -0.5,
+       "rot": -0.04
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 824,
+       "f1": 832,
+       "frames": 8,
+       "bezier": [
+        0.51,
+        -0.21,
+        0.0,
+        0.81
+       ],
+       "rms": 0.085,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.158,
+       "path_px": 165.8
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 832,
+       "f1": 844,
+       "frames": 12,
+       "bezier": [
+        0.0,
+        0.74,
+        1.0,
+        1.05
+       ],
+       "rms": 0.053,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "preset_rms": 0.085,
+       "path_px": 59.6
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.707,
+       "frames": 20,
+       "bezier": [
+        0.2,
+        0.01,
+        0.0,
+        1.04
+       ],
+       "rms": 0.063,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 2.9,
+       "t90_f": 11.2
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-left",
+      "max_px": 12.7,
+      "dir": "down",
+      "frac_moving": 0.29,
+      "grid": [
+       [
+        12.7,
+        8.1,
+        11.8
+       ],
+       [
+        11.6,
+        1.0,
+        11.1
+       ],
+       [
+        0.6,
+        0.5,
+        3.8
+       ],
+       [
+        0.3,
+        0.4,
+        0.4
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "silhouette/headphones element moves",
+      "how": "cut-out tween",
+      "difficulty": "easy",
+      "reference_source": "stock/AI clip?"
+     }
+    },
+    {
+     "idx": 24,
+     "f0": 845,
+     "f1_excl": 905,
+     "t0": 28.167,
+     "t1": 30.167,
+     "frames": 60,
+     "label": "Dark wave bg, Ae AEP icon + hand cursor",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 845,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 868,
+       "scale": 0.521,
+       "x": 0.1,
+       "y": -0.8,
+       "rot": -0.1
+      },
+      {
+       "f": 904,
+       "scale": 0.468,
+       "x": -0.8,
+       "y": 1.6,
+       "rot": -0.07
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 845,
+       "f1": 868,
+       "frames": 23,
+       "bezier": [
+        0.15,
+        -0.1,
+        0.0,
+        0.75
+       ],
+       "rms": 0.041,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.082,
+       "path_px": 445.7
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 868,
+       "f1": 904,
+       "frames": 36,
+       "bezier": [
+        1.0,
+        0.85,
+        0.23,
+        -0.31
+       ],
+       "rms": 0.067,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.104,
+       "path_px": 197.8
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.468,
+       "frames": 59,
+       "bezier": [
+        0.12,
+        0.51,
+        0.0,
+        1.04
+       ],
+       "rms": 0.034,
+       "preset": "expoOut(.16,1,.3,1)",
+       "t50_f": 5.4,
+       "t90_f": 20.9
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-left",
+      "max_px": 8.1,
+      "dir": "down",
+      "frac_moving": 0.244,
+      "grid": [
+       [
+        8.1,
+        3.3,
+        2.1
+       ],
+       [
+        5.8,
+        2.3,
+        5.4
+       ],
+       [
+        6.2,
+        3.9,
+        1.0
+       ],
+       [
+        3.5,
+        1.2,
+        0.5
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "hand cursor + icon",
+      "how": "cursor sprite path tween",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 25,
+     "f0": 905,
+     "f1_excl": 960,
+     "t0": 30.167,
+     "t1": 32.0,
+     "frames": 55,
+     "label": "Website UI, search typing earnedits.com",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on threes (10 fps stepped)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 905,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 921,
+       "scale": 0.999,
+       "x": -278.0,
+       "y": 0.1,
+       "rot": 0.02
+      },
+      {
+       "f": 959,
+       "scale": 1.001,
+       "x": -324.1,
+       "y": -0.1,
+       "rot": 0.05
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 905,
+       "f1": 921,
+       "frames": 16,
+       "bezier": [
+        0.23,
+        -0.06,
+        0.0,
+        0.8
+       ],
+       "rms": 0.062,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.104,
+       "path_px": 283.2
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 921,
+       "f1": 959,
+       "frames": 38,
+       "bezier": [
+        0.03,
+        -0.09,
+        0.0,
+        0.54
+       ],
+       "rms": 0.019,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.049,
+       "path_px": 71.3
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "tx": {
+       "start": 0.0,
+       "end": -324.055,
+       "frames": 54,
+       "bezier": [
+        0.13,
+        0.55,
+        0.0,
+        1.03
+       ],
+       "rms": 0.037,
+       "preset": "expoOut(.16,1,.3,1)",
+       "t50_f": 5.3,
+       "t90_f": 20.0
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-centre",
+      "max_px": 17.7,
+      "dir": "down",
+      "frac_moving": 0.262,
+      "grid": [
+       [
+        3.0,
+        1.2,
+        1.6
+       ],
+       [
+        3.6,
+        2.6,
+        4.1
+       ],
+       [
+        7.0,
+        8.9,
+        1.5
+       ],
+       [
+        6.9,
+        17.7,
+        3.1
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "UI typing, cursor",
+      "how": "typewriter + cursor sprite",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    }
+   ],
+   "rhythm": {
+    "cuts_frames": [
+     20,
+     32,
+     47,
+     92,
+     116,
+     138,
+     140,
+     170,
+     209,
+     248,
+     296,
+     359,
+     407,
+     449,
+     503,
+     536,
+     566,
+     617,
+     698,
+     728,
+     758,
+     824,
+     845,
+     905
+    ],
+    "shot_len_frames": [
+     20,
+     12,
+     15,
+     45,
+     24,
+     22,
+     2,
+     30,
+     39,
+     39,
+     48,
+     63,
+     48,
+     42,
+     54,
+     33,
+     30,
+     51,
+     81,
+     30,
+     30,
+     66,
+     21,
+     60,
+     55
+    ],
+    "n_shots": 25,
+    "mean_shot_s": 1.28,
+    "median_shot_s": 1.3,
+    "min_shot_f": 2,
+    "max_shot_f": 81,
+    "cuts_per_10s": [
+     11,
+     6,
+     6,
+     1
+    ],
+    "cuts_per_10s_overall": 7.5,
+    "cuts_in_speech_gap_pct": 33.3,
+    "chance_speech_gap_pct": 10.9,
+    "cuts_within_250ms_of_sentence_edge_pct": 12.5,
+    "chance_sentence_pct": 10.6,
+    "cuts_on_beat_67ms_pct": 16.7,
+    "chance_beat_pct": 9.0,
+    "tempo_bpm": 89.1,
+    "n_beats": 22,
+    "per_cut": [
+     {
+      "f": 20,
+      "t": 0.667,
+      "in_gap": false,
+      "on_beat": true,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 923
+     },
+     {
+      "f": 32,
+      "t": 1.067,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 523
+     },
+     {
+      "f": 47,
+      "t": 1.567,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 23
+     },
+     {
+      "f": 92,
+      "t": 3.067,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1476
+     },
+     {
+      "f": 116,
+      "t": 3.867,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1453
+     },
+     {
+      "f": 138,
+      "t": 4.6,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 720
+     },
+     {
+      "f": 140,
+      "t": 4.667,
+      "in_gap": false,
+      "on_beat": true,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 653
+     },
+     {
+      "f": 170,
+      "t": 5.667,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 43
+     },
+     {
+      "f": 209,
+      "t": 6.967,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 23
+     },
+     {
+      "f": 248,
+      "t": 8.267,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1276
+     },
+     {
+      "f": 296,
+      "t": 9.867,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 2133
+     },
+     {
+      "f": 359,
+      "t": 11.967,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 33
+     },
+     {
+      "f": 407,
+      "t": 13.567,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1323
+     },
+     {
+      "f": 449,
+      "t": 14.967,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 76
+     },
+     {
+      "f": 503,
+      "t": 16.767,
+      "in_gap": true,
+      "on_beat": true,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 143
+     },
+     {
+      "f": 536,
+      "t": 17.867,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 956
+     },
+     {
+      "f": 566,
+      "t": 18.867,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1956
+     },
+     {
+      "f": 617,
+      "t": 20.567,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1673
+     },
+     {
+      "f": 698,
+      "t": 23.267,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 83
+     },
+     {
+      "f": 728,
+      "t": 24.267,
+      "in_gap": false,
+      "on_beat": true,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 916
+     },
+     {
+      "f": 758,
+      "t": 25.267,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 76
+     },
+     {
+      "f": 824,
+      "t": 27.467,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 13
+     },
+     {
+      "f": 845,
+      "t": 28.167,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 686
+     },
+     {
+      "f": 905,
+      "t": 30.167,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1263
+     }
+    ]
+   },
+   "extra_cuts": []
+  },
+  "2": {
+   "meta": {
+    "file": "Vox references/2.mp4",
+    "topic": "The Scream",
+    "frames": 1265,
+    "dur_s": 42.2,
+    "bpm": 90.7
+   },
+   "shots": [
+    {
+     "idx": 1,
+     "f0": 0,
+     "f1_excl": 76,
+     "t0": 0.0,
+     "t1": 2.533,
+     "frames": 76,
+     "label": "Clouds clear to reveal Munch painting at easel, 'What if Fear could be turned into a Painting'",
+     "transition_in": "start: cloud/smoke wipe reveal, clear ~f20",
+     "transition_frames": 20,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 0,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 14,
+       "scale": 0.768,
+       "x": -55.7,
+       "y": -328.1,
+       "rot": 0.18
+      },
+      {
+       "f": 75,
+       "scale": 0.581,
+       "x": -127.0,
+       "y": -853.8,
+       "rot": 1.5
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 0,
+       "f1": 14,
+       "frames": 14,
+       "bezier": [
+        1.0,
+        0.48,
+        0.69,
+        -0.27
+       ],
+       "rms": 0.098,
+       "preset": "expoIn(.7,0,.84,0)",
+       "preset_rms": 0.147,
+       "path_px": 373.6
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 14,
+       "f1": 75,
+       "frames": 61,
+       "bezier": [
+        1.0,
+        0.99,
+        0.65,
+        -0.05
+       ],
+       "rms": 0.026,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.121,
+       "path_px": 2076.5
+      }
+     ],
+     "track_ok_frac": 0.96,
+     "whole_move_fit": {
+      "s": {
+       "nonmonotonic": true,
+       "amp": 268.0
+      },
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 127.0
+      },
+      "ty": {
+       "start": 0.0,
+       "end": -853.807,
+       "frames": 75,
+       "bezier": [
+        0.68,
+        1.33,
+        0.0,
+        0.35
+       ],
+       "rms": 0.067,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 17.2,
+       "t90_f": 71.0
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-left",
+      "max_px": 13.8,
+      "dir": "up",
+      "frac_moving": 0.485,
+      "grid": [
+       [
+        13.8,
+        9.2,
+        12.6
+       ],
+       [
+        11.0,
+        5.5,
+        5.0
+       ],
+       [
+        11.1,
+        7.8,
+        7.3
+       ],
+       [
+        13.6,
+        6.7,
+        10.0
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "clouds drifting + Munch painting (head turn, brush arm)",
+      "how": "cloud plates as below; Munch as 3-4 layer 2.5D still with puppet-pin brush arm +/-3 deg and a 2-still head swap (profile/three-quarter) under the smoke",
+      "difficulty": "hard",
+      "reference_source": "AI image-to-video"
+     }
+    },
+    {
+     "idx": 2,
+     "f0": 76,
+     "f1_excl": 123,
+     "t0": 2.533,
+     "t1": 4.1,
+     "frames": 47,
+     "label": "Wood-panel hallway, '1892' type-on",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 1,
+     "camera_keys": [
+      {
+       "f": 76,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 95,
+       "scale": 1.314,
+       "x": 4.3,
+       "y": -5.0,
+       "rot": -0.06
+      },
+      {
+       "f": 122,
+       "scale": 1.327,
+       "x": -1.5,
+       "y": -2.1,
+       "rot": -0.04
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 76,
+       "f1": 95,
+       "frames": 19,
+       "bezier": [
+        0.0,
+        0.3,
+        0.65,
+        0.89
+       ],
+       "rms": 0.012,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.049,
+       "path_px": 175.7
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 95,
+       "f1": 122,
+       "frames": 27,
+       "bezier": [
+        0.4,
+        0.7,
+        0.76,
+        0.33
+       ],
+       "rms": 0.007,
+       "preset": "linear",
+       "preset_rms": 0.081,
+       "path_px": 69.2
+      }
+     ],
+     "track_ok_frac": 0.98,
+     "whole_move_fit": {
+      "s": {
+       "nonmonotonic": true,
+       "amp": 209.1
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-right",
+      "max_px": 3.3,
+      "dir": "down",
+      "frac_moving": 0.161,
+      "grid": [
+       [
+        1.2,
+        1.3,
+        3.0
+       ],
+       [
+        1.5,
+        0.5,
+        2.5
+       ],
+       [
+        1.1,
+        0.6,
+        2.3
+       ],
+       [
+        1.4,
+        1.8,
+        3.3
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 3,
+     "f0": 123,
+     "f1_excl": 176,
+     "t0": 4.1,
+     "t1": 5.867,
+     "frames": 53,
+     "label": "Munch cut-out slides in over Norway cloud backdrop, name tag",
+     "transition_in": "slide-in: Munch cut-out from right + cloud plate rising from bottom over hallway",
+     "transition_frames": 8,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 123,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 143,
+       "scale": 0.817,
+       "x": 0.2,
+       "y": -1.8,
+       "rot": 0.01
+      },
+      {
+       "f": 175,
+       "scale": 0.834,
+       "x": -3.2,
+       "y": -20.7,
+       "rot": -0.95
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 123,
+       "f1": 143,
+       "frames": 20,
+       "bezier": [
+        1.0,
+        0.49,
+        0.61,
+        -0.2
+       ],
+       "rms": 0.048,
+       "preset": "cubicIn(.32,0,.67,0)",
+       "preset_rms": 0.102,
+       "path_px": 510.8
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 143,
+       "f1": 175,
+       "frames": 32,
+       "bezier": [
+        0.45,
+        0.05,
+        0.8,
+        0.9
+       ],
+       "rms": 0.022,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.055,
+       "path_px": 168.2
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "nonmonotonic": true,
+       "amp": 106.2
+      },
+      "ty": {
+       "nonmonotonic": true,
+       "amp": 20.7
+      }
+     },
+     "local_motion": {
+      "max_cell": "upper-mid-right",
+      "max_px": 8.9,
+      "dir": "left",
+      "frac_moving": 0.329,
+      "grid": [
+       [
+        0.8,
+        0.7,
+        1.2
+       ],
+       [
+        1.8,
+        5.9,
+        8.9
+       ],
+       [
+        2.8,
+        5.3,
+        8.7
+       ],
+       [
+        5.7,
+        6.0,
+        8.7
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "Munch cut-out gestures (head tilt, hand change)",
+      "how": "cut-out slide as measured + mesh-warp head tilt 1-2 deg + 2-pose hand swap hidden by a 2-frame blur",
+      "difficulty": "medium",
+      "reference_source": "AI video keyed as cut-out"
+     }
+    },
+    {
+     "idx": 4,
+     "f0": 176,
+     "f1_excl": 275,
+     "t0": 5.867,
+     "t1": 9.167,
+     "frames": 99,
+     "label": "Hallway: painting swings in, 'THE SCREAM', Oil/Pastel/Paper",
+     "transition_in": "slide-back: Munch exits left, hallway + 1892 return through smoke",
+     "transition_frames": 8,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 1,
+     "camera_keys": [
+      {
+       "f": 176,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 188,
+       "scale": 1.165,
+       "x": -440.7,
+       "y": -175.9,
+       "rot": 37.73
+      },
+      {
+       "f": 272,
+       "scale": 0.952,
+       "x": -322.1,
+       "y": -38.1,
+       "rot": 14.9
+      },
+      {
+       "f": 274,
+       "scale": 0.95,
+       "x": -296.4,
+       "y": -13.5,
+       "rot": 10.18
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 176,
+       "f1": 188,
+       "frames": 12,
+       "bezier": [
+        1.0,
+        0.06,
+        0.3,
+        0.57
+       ],
+       "rms": 0.037,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.121,
+       "path_px": 643.4
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 188,
+       "f1": 272,
+       "frames": 84,
+       "bezier": [
+        0.5,
+        0.41,
+        0.0,
+        0.57
+       ],
+       "rms": 0.035,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.056,
+       "path_px": 853.3
+      },
+      {
+       "kind": "exit",
+       "f0": 272,
+       "f1": 274,
+       "frames": 2,
+       "bezier": [
+        0.17,
+        1.01,
+        0.32,
+        0.9
+       ],
+       "rms": 0.0,
+       "preset": "quintOut(.22,1,.36,1)",
+       "preset_rms": 0.02,
+       "path_px": 53.4
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "nonmonotonic": true,
+       "amp": 30.6
+      },
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 322.1
+      },
+      "ty": {
+       "nonmonotonic": true,
+       "amp": 38.1
+      },
+      "rot": {
+       "nonmonotonic": true,
+       "amp": 104.3
+      }
+     },
+     "local_motion": {
+      "max_cell": "upper-mid-centre",
+      "max_px": 6.3,
+      "dir": "left",
+      "frac_moving": 0.182,
+      "grid": [
+       [
+        0.6,
+        0.6,
+        0.9
+       ],
+       [
+        5.9,
+        6.3,
+        4.2
+       ],
+       [
+        4.4,
+        4.4,
+        1.5
+       ],
+       [
+        1.2,
+        1.7,
+        1.6
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "painting swings in",
+      "how": "layer rotation about top edge, easeOut, slight overshoot",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 5,
+     "f0": 275,
+     "f1_excl": 286,
+     "t0": 9.167,
+     "t1": 9.533,
+     "frames": 11,
+     "label": "Zoom-through: WW2 photo grows out of painting with light bloom",
+     "transition_in": "portal zoom-through: black square grows in painting, white bloom (luma peak f282-283), fills by f284",
+     "transition_frames": 10,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 275,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 282,
+       "scale": 1.0,
+       "x": -1.4,
+       "y": 0.2,
+       "rot": -0.05
+      },
+      {
+       "f": 285,
+       "scale": 0.928,
+       "x": -4.0,
+       "y": -8.6,
+       "rot": -3.62
+      }
+     ],
+     "camera_type": "drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "drift/hold",
+       "f0": 275,
+       "f1": 282,
+       "frames": 7,
+       "bezier": [
+        0.14,
+        -0.14,
+        1.0,
+        0.94
+       ],
+       "rms": 0.029,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.043,
+       "path_px": 7.1
+      },
+      {
+       "kind": "exit",
+       "f0": 282,
+       "f1": 285,
+       "frames": 3,
+       "bezier": [
+        0.0,
+        0.0,
+        0.55,
+        0.46
+       ],
+       "rms": 0.0,
+       "preset": "linear",
+       "preset_rms": 0.023,
+       "path_px": 54.6
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {},
+     "local_motion": {
+      "max_cell": "upper-mid-centre",
+      "max_px": 14.6,
+      "dir": "left",
+      "frac_moving": 0.296,
+      "grid": [
+       [
+        2.5,
+        2.1,
+        8.7
+       ],
+       [
+        7.1,
+        14.6,
+        6.5
+       ],
+       [
+        3.6,
+        3.1,
+        5.3
+       ],
+       [
+        2.4,
+        2.5,
+        2.6
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.996,
+       "tx": 1.571,
+       "ty": 0.675,
+       "rot": 0.152,
+       "cy": 0.839,
+       "n": 20.0
+      },
+      {
+       "s": 0.0,
+       "tx": 11.81,
+       "ty": 402.356,
+       "rot": 0.0,
+       "cy": 0.612,
+       "n": 15.0
+      },
+      {
+       "s": 1.006,
+       "tx": -17.132,
+       "ty": -2.479,
+       "rot": -1.355,
+       "cy": 0.513,
+       "n": 13.0
+      }
+     ],
+     "local_fake": {
+      "what": "portal bloom",
+      "how": "black square mask scale 0->full in 10 f expoIn + white additive glow layer, luma ramp (see portal curve)",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 6,
+     "f0": 286,
+     "f1_excl": 367,
+     "t0": 9.533,
+     "t1": 12.233,
+     "frames": 81,
+     "label": "Tilted WW2 photo collage, planes, red '1945'?",
+     "transition_in": "(end of portal: new plate)",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 286,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 323,
+       "scale": 0.586,
+       "x": -0.8,
+       "y": -14.4,
+       "rot": -8.97
+      },
+      {
+       "f": 354,
+       "scale": 0.557,
+       "x": -2.0,
+       "y": -11.4,
+       "rot": -10.17
+      },
+      {
+       "f": 366,
+       "scale": 0.654,
+       "x": -7.7,
+       "y": -13.8,
+       "rot": -22.71
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 286,
+       "f1": 323,
+       "frames": 37,
+       "bezier": [
+        0.2,
+        0.51,
+        0.32,
+        0.78
+       ],
+       "rms": 0.001,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "preset_rms": 0.072,
+       "path_px": 348.9
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 323,
+       "f1": 354,
+       "frames": 31,
+       "bezier": [
+        0.55,
+        0.97,
+        0.85,
+        0.68
+       ],
+       "rms": 0.006,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.065,
+       "path_px": 44.9
+      },
+      {
+       "kind": "exit",
+       "f0": 354,
+       "f1": 366,
+       "frames": 12,
+       "bezier": [
+        0.83,
+        0.22,
+        0.96,
+        1.0
+       ],
+       "rms": 0.001,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.064,
+       "path_px": 134.7
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.557,
+       "frames": 68,
+       "bezier": [
+        0.08,
+        0.38,
+        0.1,
+        1.03
+       ],
+       "rms": 0.004,
+       "preset": "quintOut(.22,1,.36,1)",
+       "t50_f": 8.1,
+       "t90_f": 31.6
+      },
+      "rot": {
+       "start": 0.0,
+       "end": -10.166,
+       "frames": 68,
+       "bezier": [
+        0.23,
+        1.35,
+        0.88,
+        0.67
+       ],
+       "rms": 0.002,
+       "preset": "quintOut(.22,1,.36,1)",
+       "t50_f": 9.3,
+       "t90_f": 60.8
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-left",
+      "max_px": 6.7,
+      "dir": "up",
+      "frac_moving": 0.204,
+      "grid": [
+       [
+        6.7,
+        2.3,
+        2.1
+       ],
+       [
+        1.3,
+        0.5,
+        2.1
+       ],
+       [
+        0.7,
+        0.8,
+        0.9
+       ],
+       [
+        3.0,
+        3.3,
+        6.0
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.662,
+       "tx": -4.169,
+       "ty": -11.522,
+       "rot": -16.804,
+       "cy": 0.516,
+       "n": 252.0
+      },
+      {
+       "s": 0.845,
+       "tx": 153.412,
+       "ty": 174.939,
+       "rot": -24.262,
+       "cy": 0.046,
+       "n": 17.0
+      }
+     ],
+     "local_fake": null
+    },
+    {
+     "idx": 7,
+     "f0": 367,
+     "f1_excl": 427,
+     "t0": 12.233,
+     "t1": 14.233,
+     "frames": 60,
+     "label": "Tilted wall pans/rotates to reveal lit painting",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 367,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 388,
+       "scale": 0.719,
+       "x": -250.9,
+       "y": -427.3,
+       "rot": 16.15
+      },
+      {
+       "f": 426,
+       "scale": 0.621,
+       "x": -314.1,
+       "y": -461.8,
+       "rot": -0.35
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 367,
+       "f1": 388,
+       "frames": 21,
+       "bezier": [
+        0.89,
+        0.26,
+        0.25,
+        0.53
+       ],
+       "rms": 0.017,
+       "preset": "easeInOut(.42,0,.58,1)",
+       "preset_rms": 0.097,
+       "path_px": 559.4
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 388,
+       "f1": 426,
+       "frames": 38,
+       "bezier": [
+        0.75,
+        1.08,
+        0.74,
+        0.26
+       ],
+       "rms": 0.012,
+       "preset": "linear",
+       "preset_rms": 0.081,
+       "path_px": 362.3
+      }
+     ],
+     "track_ok_frac": 0.85,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.621,
+       "frames": 59,
+       "bezier": [
+        0.37,
+        0.12,
+        0.0,
+        1.01
+       ],
+       "rms": 0.012,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 14.2,
+       "t90_f": 31.0
+      },
+      "tx": {
+       "start": 0.0,
+       "end": -314.075,
+       "frames": 59,
+       "bezier": [
+        0.37,
+        0.2,
+        0.0,
+        1.1
+       ],
+       "rms": 0.018,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 13.4,
+       "t90_f": 25.7
+      },
+      "ty": {
+       "start": 0.0,
+       "end": -461.833,
+       "frames": 59,
+       "bezier": [
+        0.71,
+        2.03,
+        0.38,
+        -0.07
+       ],
+       "rms": 0.085,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 12.1,
+       "t90_f": 18.8
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-right",
+      "max_px": 9.5,
+      "dir": "left",
+      "frac_moving": 0.302,
+      "grid": [
+       [
+        1.1,
+        3.6,
+        1.0
+       ],
+       [
+        1.0,
+        7.2,
+        8.8
+       ],
+       [
+        1.6,
+        6.8,
+        9.5
+       ],
+       [
+        3.2,
+        4.0,
+        4.7
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "light reveals painting",
+      "how": "animated gradient/vignette mask over plate",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 8,
+     "f0": 427,
+     "f1_excl": 550,
+     "t0": 14.233,
+     "t1": 18.333,
+     "frames": 123,
+     "label": "Lit painting close, Fear/Isolation/Anxiety labels",
+     "transition_in": "punch-in hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 427,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 449,
+       "scale": 1.0,
+       "x": 8.6,
+       "y": -290.2,
+       "rot": -0.49
+      },
+      {
+       "f": 538,
+       "scale": 0.988,
+       "x": 7.5,
+       "y": -313.2,
+       "rot": -1.93
+      },
+      {
+       "f": 549,
+       "scale": 0.86,
+       "x": -73.7,
+       "y": -265.3,
+       "rot": -11.7
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 427,
+       "f1": 449,
+       "frames": 22,
+       "bezier": [
+        0.12,
+        0.27,
+        0.2,
+        0.77
+       ],
+       "rms": 0.001,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "preset_rms": 0.069,
+       "path_px": 291.8
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 449,
+       "f1": 538,
+       "frames": 89,
+       "bezier": [
+        0.17,
+        0.79,
+        0.92,
+        0.41
+       ],
+       "rms": 0.008,
+       "preset": "linear",
+       "preset_rms": 0.122,
+       "path_px": 93.7
+      },
+      {
+       "kind": "exit",
+       "f0": 538,
+       "f1": 549,
+       "frames": 11,
+       "bezier": [
+        0.87,
+        0.29,
+        0.96,
+        0.93
+       ],
+       "rms": 0.001,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.068,
+       "path_px": 146.7
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "ty": {
+       "start": 0.0,
+       "end": -313.175,
+       "frames": 111,
+       "bezier": [
+        0.1,
+        1.36,
+        0.31,
+        0.97
+       ],
+       "rms": 0.009,
+       "preset": "expoOut(.16,1,.3,1)",
+       "t50_f": 5.8,
+       "t90_f": 19.9
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-right",
+      "max_px": 2.6,
+      "dir": "down",
+      "frac_moving": 0.15,
+      "grid": [
+       [
+        2.5,
+        2.4,
+        2.6
+       ],
+       [
+        1.9,
+        2.2,
+        1.9
+       ],
+       [
+        2.0,
+        2.0,
+        2.3
+       ],
+       [
+        2.4,
+        2.6,
+        2.6
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 9,
+     "f0": 550,
+     "f1_excl": 605,
+     "t0": 18.333,
+     "t1": 20.167,
+     "frames": 55,
+     "label": "Orange grid under sweeping spotlight, word-by-word 'And here's a strange fact'",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 550,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 572,
+       "scale": 0.799,
+       "x": -1.3,
+       "y": 0.5,
+       "rot": -11.24
+      },
+      {
+       "f": 593,
+       "scale": 0.788,
+       "x": -1.3,
+       "y": 0.8,
+       "rot": -11.95
+      },
+      {
+       "f": 604,
+       "scale": 0.685,
+       "x": -1.3,
+       "y": 2.1,
+       "rot": -11.69
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 550,
+       "f1": 572,
+       "frames": 22,
+       "bezier": [
+        0.48,
+        0.24,
+        0.0,
+        0.46
+       ],
+       "rms": 0.02,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.068,
+       "path_px": 164.2
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 572,
+       "f1": 593,
+       "frames": 21,
+       "bezier": [
+        0.23,
+        1.28,
+        0.77,
+        0.42
+       ],
+       "rms": 0.017,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "preset_rms": 0.131,
+       "path_px": 11.7
+      },
+      {
+       "kind": "exit",
+       "f0": 593,
+       "f1": 604,
+       "frames": 11,
+       "bezier": [
+        0.7,
+        0.23,
+        0.66,
+        1.18
+       ],
+       "rms": 0.013,
+       "preset": "easeInOut(.42,0,.58,1)",
+       "preset_rms": 0.047,
+       "path_px": 90.3
+      }
+     ],
+     "track_ok_frac": 0.85,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.788,
+       "frames": 43,
+       "bezier": [
+        0.23,
+        0.16,
+        0.04,
+        1.09
+       ],
+       "rms": 0.021,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 7.5,
+       "t90_f": 19.0
+      },
+      "rot": {
+       "start": 0.0,
+       "end": -11.953,
+       "frames": 43,
+       "bezier": [
+        0.22,
+        0.11,
+        0.13,
+        1.14
+       ],
+       "rms": 0.022,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 9.1,
+       "t90_f": 19.8
+      }
+     },
+     "local_motion": {
+      "max_cell": "upper-mid-right",
+      "max_px": 4.3,
+      "dir": "left",
+      "frac_moving": 0.204,
+      "grid": [
+       [
+        0.3,
+        0.4,
+        0.3
+       ],
+       [
+        4.1,
+        3.0,
+        4.3
+       ],
+       [
+        1.7,
+        1.4,
+        3.3
+       ],
+       [
+        0.7,
+        0.7,
+        0.6
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "spotlight sweeping across orange grid",
+      "how": "radial-gradient light layer (add/screen) moving on a sine path",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 10,
+     "f0": 605,
+     "f1_excl": 678,
+     "t0": 20.167,
+     "t1": 22.6,
+     "frames": 73,
+     "label": "White wall, four versions fly in from corners, glints",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 605,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 634,
+       "scale": 0.779,
+       "x": 147.5,
+       "y": 225.7,
+       "rot": 3.95
+      },
+      {
+       "f": 677,
+       "scale": 0.67,
+       "x": 78.4,
+       "y": 199.4,
+       "rot": 2.15
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 605,
+       "f1": 634,
+       "frames": 29,
+       "bezier": [
+        0.85,
+        0.18,
+        0.18,
+        0.36
+       ],
+       "rms": 0.014,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.092,
+       "path_px": 328.0
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 634,
+       "f1": 677,
+       "frames": 43,
+       "bezier": [
+        0.51,
+        0.79,
+        0.82,
+        0.45
+       ],
+       "rms": 0.008,
+       "preset": "linear",
+       "preset_rms": 0.067,
+       "path_px": 224.9
+      }
+     ],
+     "track_ok_frac": 0.84,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.67,
+       "frames": 72,
+       "bezier": [
+        0.29,
+        -0.12,
+        0.23,
+        1.13
+       ],
+       "rms": 0.021,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 22.2,
+       "t90_f": 42.5
+      },
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 78.4
+      },
+      "ty": {
+       "nonmonotonic": true,
+       "amp": 199.4
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-left",
+      "max_px": 6.4,
+      "dir": "down",
+      "frac_moving": 0.274,
+      "grid": [
+       [
+        6.4,
+        1.1,
+        5.8
+       ],
+       [
+        3.9,
+        2.2,
+        3.7
+       ],
+       [
+        4.6,
+        2.5,
+        5.2
+       ],
+       [
+        6.1,
+        1.2,
+        5.0
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "glint sweeps across paintings f643-660",
+      "how": "diagonal white gradient bar, screen blend, masked to each painting, 17 f linear",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 11,
+     "f0": 678,
+     "f1_excl": 768,
+     "t0": 22.6,
+     "t1": 25.6,
+     "frames": 90,
+     "label": "Two-up close, pan, 'Paint' / 'Pastel'",
+     "transition_in": "punch-in hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 678,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 726,
+       "scale": 1.109,
+       "x": 367.5,
+       "y": 7.6,
+       "rot": -0.71
+      },
+      {
+       "f": 761,
+       "scale": 1.116,
+       "x": 462.6,
+       "y": -29.3,
+       "rot": -5.72
+      },
+      {
+       "f": 767,
+       "scale": 1.117,
+       "x": 263.8,
+       "y": -8.9,
+       "rot": -2.74
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 678,
+       "f1": 726,
+       "frames": 48,
+       "bezier": [
+        0.81,
+        0.76,
+        0.2,
+        -0.43
+       ],
+       "rms": 0.046,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.095,
+       "path_px": 755.9
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 726,
+       "f1": 761,
+       "frames": 35,
+       "bezier": [
+        1.0,
+        1.34,
+        0.73,
+        0.49
+       ],
+       "rms": 0.023,
+       "preset": "linear",
+       "preset_rms": 0.076,
+       "path_px": 204.3
+      },
+      {
+       "kind": "exit",
+       "f0": 761,
+       "f1": 767,
+       "frames": 6,
+       "bezier": [
+        0.0,
+        0.09,
+        0.46,
+        0.04
+       ],
+       "rms": 0.006,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.028,
+       "path_px": 203.1
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 1.116,
+       "frames": 83,
+       "bezier": [
+        0.09,
+        0.85,
+        0.16,
+        0.97
+       ],
+       "rms": 0.021,
+       "preset": "expoOut(.16,1,.3,1)",
+       "t50_f": 6.3,
+       "t90_f": 26.6
+      },
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 462.6
+      },
+      "ty": {
+       "nonmonotonic": true,
+       "amp": 29.3
+      },
+      "rot": {
+       "nonmonotonic": true,
+       "amp": 40.0
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-right",
+      "max_px": 5.9,
+      "dir": "left",
+      "frac_moving": 0.259,
+      "grid": [
+       [
+        3.6,
+        1.4,
+        4.5
+       ],
+       [
+        2.3,
+        1.4,
+        3.2
+       ],
+       [
+        2.6,
+        1.1,
+        3.5
+       ],
+       [
+        4.7,
+        1.9,
+        5.9
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 1.068,
+       "tx": 392.669,
+       "ty": -6.64,
+       "rot": -0.067,
+       "cy": 0.282,
+       "n": 35.0
+      },
+      {
+       "s": 1.088,
+       "tx": 428.051,
+       "ty": 2.019,
+       "rot": -0.684,
+       "cy": 0.683,
+       "n": 23.0
+      },
+      {
+       "s": 1.096,
+       "tx": 404.197,
+       "ty": -0.327,
+       "rot": -0.435,
+       "cy": 0.366,
+       "n": 18.0
+      }
+     ],
+     "local_fake": null
+    },
+    {
+     "idx": 12,
+     "f0": 768,
+     "f1_excl": 860,
+     "t0": 25.6,
+     "t1": 28.667,
+     "frames": 92,
+     "label": "Whip zoom-out to single painting; red scanner bar reveals inscription",
+     "transition_in": "NOT a cut: continuous whip zoom-out on a shared canvas, motion blur f768-772",
+     "transition_frames": 5,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 768,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 784,
+       "scale": 0.845,
+       "x": -119.5,
+       "y": -88.7,
+       "rot": 0.64
+      },
+      {
+       "f": 841,
+       "scale": 1.19,
+       "x": -393.3,
+       "y": -292.6,
+       "rot": -3.3
+      },
+      {
+       "f": 859,
+       "scale": 0.861,
+       "x": -347.1,
+       "y": -61.2,
+       "rot": -30.24
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 768,
+       "f1": 784,
+       "frames": 16,
+       "bezier": [
+        0.68,
+        0.95,
+        0.66,
+        0.1
+       ],
+       "rms": 0.045,
+       "preset": "linear",
+       "preset_rms": 0.108,
+       "path_px": 1092.3
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 784,
+       "f1": 841,
+       "frames": 57,
+       "bezier": [
+        0.58,
+        1.25,
+        0.42,
+        0.7
+       ],
+       "rms": 0.013,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "preset_rms": 0.055,
+       "path_px": 462.0
+      },
+      {
+       "kind": "exit",
+       "f0": 841,
+       "f1": 859,
+       "frames": 18,
+       "bezier": [
+        0.17,
+        0.06,
+        0.75,
+        0.28
+       ],
+       "rms": 0.001,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.053,
+       "path_px": 367.9
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "nonmonotonic": true,
+       "amp": 121.4
+      },
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 393.3
+      },
+      "ty": {
+       "start": 0.0,
+       "end": -292.557,
+       "frames": 73,
+       "bezier": [
+        0.33,
+        -0.31,
+        0.14,
+        1.43
+       ],
+       "rms": 0.027,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 21.0,
+       "t90_f": 33.2
+      },
+      "rot": {
+       "nonmonotonic": true,
+       "amp": 23.1
+      }
+     },
+     "local_motion": {
+      "max_cell": "upper-mid-centre",
+      "max_px": 8.3,
+      "dir": "left",
+      "frac_moving": 0.242,
+      "grid": [
+       [
+        2.8,
+        2.0,
+        2.5
+       ],
+       [
+        8.2,
+        8.3,
+        5.4
+       ],
+       [
+        3.9,
+        6.2,
+        6.3
+       ],
+       [
+        1.4,
+        1.5,
+        2.2
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "red scanner bar reveals inscription",
+      "how": "horizontal bar + track matte wipe",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 13,
+     "f0": 860,
+     "f1_excl": 954,
+     "t0": 28.667,
+     "t1": 31.8,
+     "frames": 94,
+     "label": "Green cutting mat: painting slides in, hand with pencil, typed caption",
+     "transition_in": "hard cut (rotation of previous exit carries over)",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 860,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 897,
+       "scale": 0.619,
+       "x": 23.7,
+       "y": -260.1,
+       "rot": -19.11
+      },
+      {
+       "f": 953,
+       "scale": 0.385,
+       "x": -3.7,
+       "y": -243.0,
+       "rot": -24.32
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 860,
+       "f1": 897,
+       "frames": 37,
+       "bezier": [
+        0.91,
+        0.9,
+        0.42,
+        0.74
+       ],
+       "rms": 0.019,
+       "preset": "AE easy-ease(.33,0,.67,1)",
+       "preset_rms": 0.068,
+       "path_px": 519.4
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 897,
+       "f1": 953,
+       "frames": 56,
+       "bezier": [
+        1.0,
+        0.4,
+        0.27,
+        0.34
+       ],
+       "rms": 0.02,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.067,
+       "path_px": 325.5
+      }
+     ],
+     "track_ok_frac": 0.98,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.385,
+       "frames": 93,
+       "bezier": [
+        0.26,
+        0.9,
+        0.27,
+        0.31
+       ],
+       "rms": 0.025,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 20.1,
+       "t90_f": 75.9
+      },
+      "ty": {
+       "start": 0.0,
+       "end": -243.04,
+       "frames": 93,
+       "bezier": [
+        0.38,
+        -0.25,
+        0.0,
+        1.67
+       ],
+       "rms": 0.054,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 21.6,
+       "t90_f": 28.8
+      },
+      "rot": {
+       "start": 0.0,
+       "end": -24.316,
+       "frames": 93,
+       "bezier": [
+        0.07,
+        0.02,
+        0.06,
+        0.97
+       ],
+       "rms": 0.004,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 16.4,
+       "t90_f": 52.5
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-right",
+      "max_px": 8.8,
+      "dir": "down",
+      "frac_moving": 0.266,
+      "grid": [
+       [
+        5.0,
+        5.4,
+        6.9
+       ],
+       [
+        2.1,
+        1.7,
+        3.5
+       ],
+       [
+        3.6,
+        3.6,
+        4.1
+       ],
+       [
+        6.8,
+        6.4,
+        8.8
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "hand with pencil moves",
+      "how": "hand cut-out puppet: rotate about wrist +/-3-5 deg, small x/y, sine 1-2 s",
+      "difficulty": "medium",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 14,
+     "f0": 954,
+     "f1_excl": 1016,
+     "t0": 31.8,
+     "t1": 33.867,
+     "frames": 62,
+     "label": "Blue spotlight room, same painting; light cone + flares",
+     "transition_in": "background-swap match cut (green->blue, painting fixed)",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 1,
+     "camera_keys": [
+      {
+       "f": 954,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 973,
+       "scale": 0.864,
+       "x": 4.9,
+       "y": -6.5,
+       "rot": -0.18
+      },
+      {
+       "f": 1015,
+       "scale": 0.834,
+       "x": 2.3,
+       "y": -7.0,
+       "rot": -0.24
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 954,
+       "f1": 973,
+       "frames": 19,
+       "bezier": [
+        0.02,
+        -0.16,
+        0.0,
+        0.64
+       ],
+       "rms": 0.009,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.059,
+       "path_px": 95.8
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 973,
+       "f1": 1015,
+       "frames": 42,
+       "bezier": [
+        0.56,
+        0.83,
+        0.53,
+        0.44
+       ],
+       "rms": 0.013,
+       "preset": "linear",
+       "preset_rms": 0.06,
+       "path_px": 39.7
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.834,
+       "frames": 61,
+       "bezier": [
+        0.1,
+        0.87,
+        0.4,
+        0.98
+       ],
+       "rms": 0.006,
+       "preset": "quintOut(.22,1,.36,1)",
+       "t50_f": 6.7,
+       "t90_f": 26.2
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-centre",
+      "max_px": 3.6,
+      "dir": "left",
+      "frac_moving": 0.182,
+      "grid": [
+       [
+        0.9,
+        3.6,
+        1.7
+       ],
+       [
+        1.6,
+        0.5,
+        1.8
+       ],
+       [
+        1.1,
+        0.6,
+        0.8
+       ],
+       [
+        0.3,
+        0.5,
+        0.3
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.861,
+       "tx": -0.998,
+       "ty": -7.407,
+       "rot": -0.465,
+       "cy": 0.558,
+       "n": 53.0
+      },
+      {
+       "s": 0.87,
+       "tx": 3.024,
+       "ty": -10.161,
+       "rot": 1.475,
+       "cy": 0.593,
+       "n": 15.0
+      }
+     ],
+     "local_fake": {
+      "what": "light cone + flares",
+      "how": "additive cone gradient + flare sprite, opacity flicker 5-10%",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 15,
+     "f0": 1016,
+     "f1_excl": 1095,
+     "t0": 33.867,
+     "t1": 36.5,
+     "frames": 79,
+     "label": "Frame shrinks into glowing box to a point; scattered words 'it became a symbol of fear itself'",
+     "transition_in": "portal collapse: white bars top/bottom, frame scales into glowing box, shrinks to point (f1014-1032)",
+     "transition_frames": 18,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 1,
+     "camera_keys": [
+      {
+       "f": 1016,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 1046,
+       "scale": 0.462,
+       "x": 2.4,
+       "y": -22.4,
+       "rot": -2.54
+      },
+      {
+       "f": 1073,
+       "scale": 0.393,
+       "x": 0.7,
+       "y": -17.5,
+       "rot": -3.96
+      },
+      {
+       "f": 1094,
+       "scale": 0.264,
+       "x": -6.5,
+       "y": -1.9,
+       "rot": -33.99
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 1016,
+       "f1": 1046,
+       "frames": 30,
+       "bezier": [
+        0.44,
+        -0.12,
+        0.05,
+        0.61
+       ],
+       "rms": 0.008,
+       "preset": "AE easy-ease(.33,0,.67,1)",
+       "preset_rms": 0.086,
+       "path_px": 504.5
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 1046,
+       "f1": 1073,
+       "frames": 27,
+       "bezier": [
+        0.28,
+        0.51,
+        0.61,
+        0.45
+       ],
+       "rms": 0.007,
+       "preset": "linear",
+       "preset_rms": 0.044,
+       "path_px": 105.7
+      },
+      {
+       "kind": "exit",
+       "f0": 1073,
+       "f1": 1094,
+       "frames": 21,
+       "bezier": [
+        0.95,
+        0.38,
+        0.97,
+        1.31
+       ],
+       "rms": 0.004,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.027,
+       "path_px": 334.4
+      }
+     ],
+     "track_ok_frac": 0.99,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.393,
+       "frames": 57,
+       "bezier": [
+        0.25,
+        0.01,
+        0.0,
+        1.02
+       ],
+       "rms": 0.032,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 11.4,
+       "t90_f": 31.9
+      },
+      "rot": {
+       "start": 0.0,
+       "end": -3.961,
+       "frames": 57,
+       "bezier": [
+        0.99,
+        1.36,
+        0.77,
+        0.2
+       ],
+       "rms": 0.076,
+       "preset": "linear",
+       "t50_f": 20.2,
+       "t90_f": 55.6
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-left",
+      "max_px": 4.8,
+      "dir": "left",
+      "frac_moving": 0.175,
+      "grid": [
+       [
+        2.1,
+        1.3,
+        2.0
+       ],
+       [
+        4.2,
+        2.2,
+        2.8
+       ],
+       [
+        2.7,
+        2.3,
+        3.7
+       ],
+       [
+        4.8,
+        1.5,
+        2.8
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 16,
+     "f0": 1095,
+     "f1_excl": 1265,
+     "t0": 36.5,
+     "t1": 42.167,
+     "frames": 170,
+     "label": "Dark texture: 3D 'EDITORS', Ae cards + hands, search bar",
+     "transition_in": "hard cut after 2-frame blur (f1093-1094)",
+     "transition_frames": 2,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 1,
+     "camera_keys": [
+      {
+       "f": 1095,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 1159,
+       "scale": 0.899,
+       "x": -7.8,
+       "y": 10.8,
+       "rot": -7.03
+      },
+      {
+       "f": 1264,
+       "scale": 0.882,
+       "x": 16.6,
+       "y": 9.0,
+       "rot": -10.91
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 1095,
+       "f1": 1159,
+       "frames": 64,
+       "bezier": [
+        1.0,
+        0.06,
+        0.32,
+        -0.16
+       ],
+       "rms": 0.008,
+       "preset": "cubicIn(.32,0,.67,0)",
+       "preset_rms": 0.08,
+       "path_px": 89.3
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 1159,
+       "f1": 1264,
+       "frames": 105,
+       "bezier": [
+        0.3,
+        0.89,
+        0.78,
+        0.81
+       ],
+       "rms": 0.005,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.076,
+       "path_px": 74.8
+      }
+     ],
+     "track_ok_frac": 0.98,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.882,
+       "frames": 169,
+       "bezier": [
+        0.49,
+        -0.2,
+        0.0,
+        1.34
+       ],
+       "rms": 0.052,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 50.3,
+       "t90_f": 66.9
+      },
+      "rot": {
+       "start": 0.0,
+       "end": -10.908,
+       "frames": 169,
+       "bezier": [
+        0.5,
+        -0.24,
+        0.04,
+        1.19
+       ],
+       "rms": 0.02,
+       "preset": "easeOut(0,0,.58,1)",
+       "t50_f": 56.2,
+       "t90_f": 85.2
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-right",
+      "max_px": 3.4,
+      "dir": "up",
+      "frac_moving": 0.124,
+      "grid": [
+       [
+        3.1,
+        0.4,
+        2.8
+       ],
+       [
+        0.5,
+        0.7,
+        0.8
+       ],
+       [
+        1.4,
+        0.5,
+        0.5
+       ],
+       [
+        2.1,
+        0.5,
+        3.4
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": {
+      "what": "3D EDITORS text, Ae cards, hands",
+      "how": "pre-rendered still text + card layers with tweens; hands as cut-outs",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    }
+   ],
+   "rhythm": {
+    "cuts_frames": [
+     76,
+     123,
+     176,
+     275,
+     286,
+     367,
+     427,
+     550,
+     605,
+     678,
+     768,
+     860,
+     954,
+     1016,
+     1095
+    ],
+    "shot_len_frames": [
+     76,
+     47,
+     53,
+     99,
+     11,
+     81,
+     60,
+     123,
+     55,
+     73,
+     90,
+     92,
+     94,
+     62,
+     79,
+     170
+    ],
+    "n_shots": 16,
+    "mean_shot_s": 2.64,
+    "median_shot_s": 2.58,
+    "min_shot_f": 11,
+    "max_shot_f": 170,
+    "cuts_per_10s": [
+     5,
+     3,
+     4,
+     3,
+     0
+    ],
+    "cuts_per_10s_overall": 3.56,
+    "cuts_in_speech_gap_pct": 73.3,
+    "chance_speech_gap_pct": 29.3,
+    "cuts_within_250ms_of_sentence_edge_pct": 53.3,
+    "chance_sentence_pct": 28.8,
+    "cuts_on_beat_67ms_pct": 26.7,
+    "chance_beat_pct": 16.0,
+    "tempo_bpm": 90.7,
+    "n_beats": 51,
+    "per_cut": [
+     {
+      "f": 76,
+      "t": 2.533,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 96
+     },
+     {
+      "f": 123,
+      "t": 4.1,
+      "in_gap": false,
+      "on_beat": true,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1469
+     },
+     {
+      "f": 176,
+      "t": 5.867,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 6
+     },
+     {
+      "f": 275,
+      "t": 9.167,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 143
+     },
+     {
+      "f": 286,
+      "t": 9.533,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 86
+     },
+     {
+      "f": 367,
+      "t": 12.233,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 223
+     },
+     {
+      "f": 427,
+      "t": 14.233,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1106
+     },
+     {
+      "f": 550,
+      "t": 18.333,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 216
+     },
+     {
+      "f": 605,
+      "t": 20.167,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 73
+     },
+     {
+      "f": 678,
+      "t": 22.6,
+      "in_gap": true,
+      "on_beat": true,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 279
+     },
+     {
+      "f": 768,
+      "t": 25.6,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 99
+     },
+     {
+      "f": 860,
+      "t": 28.667,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 53
+     },
+     {
+      "f": 954,
+      "t": 31.8,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 440
+     },
+     {
+      "f": 1016,
+      "t": 33.867,
+      "in_gap": true,
+      "on_beat": true,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 6
+     },
+     {
+      "f": 1095,
+      "t": 36.5,
+      "in_gap": true,
+      "on_beat": true,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 280
+     }
+    ]
+   },
+   "extra_cuts": []
+  },
+  "3": {
+   "meta": {
+    "file": "Vox references/3.mp4",
+    "topic": "Nolan's Odyssey",
+    "frames": 819,
+    "dur_s": 27.3,
+    "bpm": 121.6
+   },
+   "shots": [
+    {
+     "idx": 1,
+     "f0": 0,
+     "f1_excl": 90,
+     "t0": 0.0,
+     "t1": 3.0,
+     "frames": 90,
+     "label": "Man at The Odyssey poster, blurred passers-by in FG",
+     "transition_in": "start",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 0,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 4,
+       "scale": 0.945,
+       "x": 0.6,
+       "y": 0.0,
+       "rot": -0.01
+      },
+      {
+       "f": 89,
+       "scale": 0.934,
+       "x": 2.6,
+       "y": -0.2,
+       "rot": 0.0
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 0,
+       "f1": 4,
+       "frames": 4,
+       "bezier": [
+        1.0,
+        -0.42,
+        0.4,
+        1.38
+       ],
+       "rms": 0.034,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.221,
+       "path_px": 36.7
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 4,
+       "f1": 89,
+       "frames": 85,
+       "bezier": [
+        0.13,
+        0.45,
+        0.0,
+        0.1
+       ],
+       "rms": 0.049,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.098,
+       "path_px": 154.2
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "nonmonotonic": true,
+       "amp": 42.0
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-centre",
+      "max_px": 13.0,
+      "dir": "right",
+      "frac_moving": 0.252,
+      "grid": [
+       [
+        1.1,
+        1.0,
+        1.2
+       ],
+       [
+        1.0,
+        0.9,
+        0.8
+       ],
+       [
+        2.9,
+        4.2,
+        5.8
+       ],
+       [
+        9.0,
+        13.0,
+        8.8
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.934,
+       "tx": 1.521,
+       "ty": -2.11,
+       "rot": -0.025,
+       "cy": 0.465,
+       "n": 214.0
+      },
+      {
+       "s": 0.897,
+       "tx": 4.08,
+       "ty": -5.384,
+       "rot": 0.146,
+       "cy": 0.434,
+       "n": 103.0
+      }
+     ],
+     "local_fake": {
+      "what": "man rubs head; blurred passers-by cross FG (13 px/f, right)",
+      "how": "FG silhouettes: still cut-outs, blur 25-40 px, 3-5x plate speed (easy); man: puppet-pin arm +/-4 deg or archival substitute",
+      "difficulty": "medium",
+      "reference_source": "AI video (likely)"
+     }
+    },
+    {
+     "idx": 2,
+     "f0": 90,
+     "f1_excl": 132,
+     "t0": 3.0,
+     "t1": 4.4,
+     "frames": 42,
+     "label": "Paper: 'heres what you' / 'need to know'",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on twos (15 fps stepped)",
+     "cadence_phase3": 1,
+     "camera_keys": [
+      {
+       "f": 90,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 108,
+       "scale": 1.012,
+       "x": 0.2,
+       "y": -2.2,
+       "rot": -0.7
+      },
+      {
+       "f": 131,
+       "scale": 1.006,
+       "x": -0.1,
+       "y": -1.0,
+       "rot": -0.12
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 90,
+       "f1": 108,
+       "frames": 18,
+       "bezier": [
+        1.0,
+        0.95,
+        0.72,
+        0.03
+       ],
+       "rms": 0.047,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.126,
+       "path_px": 23.7
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 108,
+       "f1": 131,
+       "frames": 23,
+       "bezier": [
+        0.44,
+        0.1,
+        0.0,
+        0.42
+       ],
+       "rms": 0.059,
+       "preset": "linear",
+       "preset_rms": 0.104,
+       "path_px": 18.0
+      }
+     ],
+     "track_ok_frac": 0.98,
+     "whole_move_fit": {},
+     "local_motion": {
+      "max_cell": "lower-mid-centre",
+      "max_px": 0.5,
+      "dir": "up",
+      "frac_moving": 0.013,
+      "grid": [
+       [
+        0.2,
+        0.4,
+        0.3
+       ],
+       [
+        0.3,
+        0.4,
+        0.3
+       ],
+       [
+        0.3,
+        0.5,
+        0.4
+       ],
+       [
+        0.2,
+        0.3,
+        0.2
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 3,
+     "f0": 132,
+     "f1_excl": 134,
+     "t0": 4.4,
+     "t1": 4.467,
+     "frames": 2,
+     "label": "Nolan with Oscar (wide)",
+     "transition_in": "hard cut (brief dim f130-131)",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": null,
+     "camera_type": null,
+     "camera_phases": "too short",
+     "track_ok_frac": 1.0,
+     "whole_move_fit": null,
+     "local_motion": {
+      "max_cell": "upper-mid-right",
+      "max_px": 0.4,
+      "dir": "down",
+      "frac_moving": 0.0,
+      "grid": [
+       [
+        0.4,
+        0.3,
+        0.4
+       ],
+       [
+        0.3,
+        0.3,
+        0.4
+       ],
+       [
+        0.3,
+        0.2,
+        0.2
+       ],
+       [
+        0.3,
+        0.2,
+        0.2
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 4,
+     "f0": 134,
+     "f1_excl": 199,
+     "t0": 4.467,
+     "t1": 6.633,
+     "frames": 65,
+     "label": "Nolan with Oscar, punched in, sparkles, crowd hands",
+     "transition_in": "punch-in hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 134,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 138,
+       "scale": 0.961,
+       "x": -8.8,
+       "y": -37.4,
+       "rot": 0.19
+      },
+      {
+       "f": 198,
+       "scale": 0.877,
+       "x": -32.6,
+       "y": -62.5,
+       "rot": -0.13
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 134,
+       "f1": 138,
+       "frames": 4,
+       "bezier": [
+        0.98,
+        -0.37,
+        0.39,
+        1.29
+       ],
+       "rms": 0.036,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.21,
+       "path_px": 48.5
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 138,
+       "f1": 198,
+       "frames": 60,
+       "bezier": [
+        0.41,
+        0.76,
+        0.0,
+        0.05
+       ],
+       "rms": 0.03,
+       "preset": "linear",
+       "preset_rms": 0.089,
+       "path_px": 354.9
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "nonmonotonic": true,
+       "amp": 78.5
+      },
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 32.6
+      },
+      "ty": {
+       "start": 0.0,
+       "end": -62.456,
+       "frames": 64,
+       "bezier": [
+        0.2,
+        2.05,
+        0.0,
+        -0.32
+       ],
+       "rms": 0.089,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 2.8,
+       "t90_f": 7.4
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-right",
+      "max_px": 6.2,
+      "dir": "up",
+      "frac_moving": 0.151,
+      "grid": [
+       [
+        1.6,
+        1.5,
+        1.4
+       ],
+       [
+        1.6,
+        1.5,
+        1.5
+       ],
+       [
+        1.6,
+        1.4,
+        1.5
+       ],
+       [
+        4.0,
+        6.0,
+        6.2
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.865,
+       "tx": -31.287,
+       "ty": -62.1,
+       "rot": -0.075,
+       "cy": 0.409,
+       "n": 98.0
+      },
+      {
+       "s": 0.931,
+       "tx": 0.591,
+       "ty": -1.072,
+       "rot": 1.653,
+       "cy": 0.565,
+       "n": 42.0
+      },
+      {
+       "s": 0.853,
+       "tx": -22.931,
+       "ty": -66.106,
+       "rot": 3.358,
+       "cy": 0.448,
+       "n": 14.0
+      }
+     ],
+     "local_fake": {
+      "what": "crowd hands, sparkles",
+      "how": "hand cut-outs bobbing (sine 4-8 px), sparkle sprites scale/opacity twinkle 6-10 f",
+      "difficulty": "easy",
+      "reference_source": "AI video (likely)"
+     }
+    },
+    {
+     "idx": 5,
+     "f0": 199,
+     "f1_excl": 258,
+     "t0": 6.633,
+     "t1": 8.6,
+     "frames": 59,
+     "label": "Nolan facepalm, blue spotlights, 'but quickly sparked backlash'",
+     "transition_in": "hard cut + defocus-in (f199-203)",
+     "transition_frames": 5,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 199,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 203,
+       "scale": 1.027,
+       "x": 2.0,
+       "y": -40.6,
+       "rot": 0.12
+      },
+      {
+       "f": 257,
+       "scale": 0.99,
+       "x": 1.8,
+       "y": -26.8,
+       "rot": 0.32
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 199,
+       "f1": 203,
+       "frames": 4,
+       "bezier": [
+        1.0,
+        -0.36,
+        0.4,
+        1.34
+       ],
+       "rms": 0.036,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.212,
+       "path_px": 47.2
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 203,
+       "f1": 257,
+       "frames": 54,
+       "bezier": [
+        0.7,
+        0.73,
+        0.0,
+        0.17
+       ],
+       "rms": 0.021,
+       "preset": "linear",
+       "preset_rms": 0.05,
+       "path_px": 227.6
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "ty": {
+       "nonmonotonic": true,
+       "amp": 26.8
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-centre",
+      "max_px": 4.2,
+      "dir": "up",
+      "frac_moving": 0.097,
+      "grid": [
+       [
+        0.7,
+        0.6,
+        0.9
+       ],
+       [
+        1.2,
+        2.0,
+        1.6
+       ],
+       [
+        1.4,
+        1.4,
+        1.4
+       ],
+       [
+        3.5,
+        4.2,
+        3.3
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 6,
+     "f0": 258,
+     "f1_excl": 408,
+     "t0": 8.6,
+     "t1": 13.6,
+     "frames": 150,
+     "label": "Galaxy Theatre, people on phones, chat bubbles, 'story.'",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 258,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 301,
+       "scale": 0.988,
+       "x": 25.8,
+       "y": -40.8,
+       "rot": -0.01
+      },
+      {
+       "f": 407,
+       "scale": 0.846,
+       "x": -32.6,
+       "y": -38.7,
+       "rot": 0.0
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 258,
+       "f1": 301,
+       "frames": 43,
+       "bezier": [
+        0.45,
+        0.9,
+        0.86,
+        0.05
+       ],
+       "rms": 0.028,
+       "preset": "linear",
+       "preset_rms": 0.151,
+       "path_px": 205.8
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 301,
+       "f1": 407,
+       "frames": 106,
+       "bezier": [
+        0.91,
+        0.85,
+        0.29,
+        -0.08
+       ],
+       "rms": 0.039,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.083,
+       "path_px": 531.7
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "nonmonotonic": true,
+       "amp": 98.4
+      },
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 32.6
+      },
+      "ty": {
+       "nonmonotonic": true,
+       "amp": 38.7
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-right",
+      "max_px": 10.3,
+      "dir": "left",
+      "frac_moving": 0.434,
+      "grid": [
+       [
+        6.6,
+        4.5,
+        5.9
+       ],
+       [
+        2.8,
+        1.2,
+        1.4
+       ],
+       [
+        6.8,
+        7.8,
+        7.7
+       ],
+       [
+        9.6,
+        8.9,
+        10.3
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.88,
+       "tx": -20.482,
+       "ty": -30.713,
+       "rot": 0.027,
+       "cy": 0.366,
+       "n": 89.0
+      },
+      {
+       "s": 0.773,
+       "tx": -36.308,
+       "ty": -20.239,
+       "rot": 0.044,
+       "cy": 0.601,
+       "n": 44.0
+      },
+      {
+       "s": 0.764,
+       "tx": 2.113,
+       "ty": 4.251,
+       "rot": -0.003,
+       "cy": 0.587,
+       "n": 37.0
+      }
+     ],
+     "local_fake": {
+      "what": "people on phones, 43% moving",
+      "how": "people layer separated from bg with parallax (FG s0.77 vs BG s0.88 over the shot) + tiny per-person sway; phone screen glow flicker; chat bubbles pop",
+      "difficulty": "medium",
+      "reference_source": "AI video + cut-out plane"
+     }
+    },
+    {
+     "idx": 7,
+     "f0": 408,
+     "f1_excl": 541,
+     "t0": 13.6,
+     "t1": 18.033,
+     "frames": 133,
+     "label": "Odysseus at map table, scribble circle, yellow highlight",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 408,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 437,
+       "scale": 1.331,
+       "x": 162.5,
+       "y": 23.3,
+       "rot": 2.95
+      },
+      {
+       "f": 540,
+       "scale": 1.252,
+       "x": 46.6,
+       "y": -17.6,
+       "rot": 2.77
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 408,
+       "f1": 437,
+       "frames": 29,
+       "bezier": [
+        1.0,
+        0.64,
+        0.83,
+        -0.41
+       ],
+       "rms": 0.066,
+       "preset": "expoIn(.7,0,.84,0)",
+       "preset_rms": 0.153,
+       "path_px": 384.0
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 437,
+       "f1": 540,
+       "frames": 103,
+       "bezier": [
+        0.0,
+        -0.12,
+        0.66,
+        0.96
+       ],
+       "rms": 0.04,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.083,
+       "path_px": 1030.7
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "nonmonotonic": true,
+       "amp": 161.5
+      },
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 46.6
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-right",
+      "max_px": 3.3,
+      "dir": "left",
+      "frac_moving": 0.138,
+      "grid": [
+       [
+        2.9,
+        1.5,
+        2.1
+       ],
+       [
+        1.6,
+        1.7,
+        1.2
+       ],
+       [
+        1.2,
+        2.7,
+        1.8
+       ],
+       [
+        2.9,
+        2.7,
+        3.3
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 1.012,
+       "tx": 34.19,
+       "ty": 3.137,
+       "rot": 3.01,
+       "cy": 0.41,
+       "n": 305.0
+      },
+      {
+       "s": 1.129,
+       "tx": -160.922,
+       "ty": -53.668,
+       "rot": 0.012,
+       "cy": 0.801,
+       "n": 128.0
+      },
+      {
+       "s": 1.113,
+       "tx": -19.208,
+       "ty": -174.031,
+       "rot": 0.054,
+       "cy": 0.558,
+       "n": 64.0
+      }
+     ],
+     "local_fake": {
+      "what": "Odysseus head turn + map-table parallax",
+      "how": "3-layer 2.5D (bg, figure, table; table ~5x bg) is easy; head turn = 2-3 stills swapped behind a defocus pulse, or period art that does not need to move",
+      "difficulty": "medium",
+      "reference_source": "AI video (head turn)"
+     }
+    },
+    {
+     "idx": 8,
+     "f0": 541,
+     "f1_excl": 600,
+     "t0": 18.033,
+     "t1": 20.0,
+     "frames": 59,
+     "label": "Nolan by lamp holding cards, 'Did Nolan reinvent a classic'",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 541,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 564,
+       "scale": 1.0,
+       "x": -13.0,
+       "y": -4.6,
+       "rot": -0.02
+      },
+      {
+       "f": 599,
+       "scale": 1.015,
+       "x": -46.1,
+       "y": 2.0,
+       "rot": 0.35
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 541,
+       "f1": 564,
+       "frames": 23,
+       "bezier": [
+        1.0,
+        0.54,
+        0.62,
+        -0.03
+       ],
+       "rms": 0.036,
+       "preset": "cubicIn(.32,0,.67,0)",
+       "preset_rms": 0.087,
+       "path_px": 169.0
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 564,
+       "f1": 599,
+       "frames": 35,
+       "bezier": [
+        0.5,
+        0.04,
+        0.0,
+        0.0
+       ],
+       "rms": 0.06,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.099,
+       "path_px": 181.9
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "tx": {
+       "start": 0.0,
+       "end": -46.091,
+       "frames": 58,
+       "bezier": [
+        0.55,
+        2.51,
+        0.02,
+        -1.2
+       ],
+       "rms": 0.215,
+       "preset": "linear",
+       "t50_f": 6.8,
+       "t90_f": 13.8
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-right",
+      "max_px": 10.7,
+      "dir": "up",
+      "frac_moving": 0.242,
+      "grid": [
+       [
+        0.6,
+        0.8,
+        10.7
+       ],
+       [
+        0.8,
+        1.4,
+        3.5
+       ],
+       [
+        0.8,
+        4.1,
+        1.7
+       ],
+       [
+        2.4,
+        2.5,
+        1.0
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 0.968,
+       "tx": -46.781,
+       "ty": 5.377,
+       "rot": -3.594,
+       "cy": 0.391,
+       "n": 22.0
+      },
+      {
+       "s": 1.006,
+       "tx": -13.043,
+       "ty": -0.827,
+       "rot": 0.302,
+       "cy": 0.542,
+       "n": 15.0
+      },
+      {
+       "s": 0.999,
+       "tx": -64.387,
+       "ty": -4.289,
+       "rot": 0.258,
+       "cy": 0.763,
+       "n": 12.0
+      }
+     ],
+     "local_fake": {
+      "what": "lamp light / hand with cards (10.7 px top-right)",
+      "how": "light flicker layer + hand cut-out puppet; uncertain which",
+      "difficulty": "medium",
+      "reference_source": "still + camera (uncertain)"
+     }
+    },
+    {
+     "idx": 9,
+     "f0": 600,
+     "f1_excl": 633,
+     "t0": 20.0,
+     "t1": 21.1,
+     "frames": 33,
+     "label": "Nolan wide room, 'or betray it'",
+     "transition_in": "reframe wider + defocus-in",
+     "transition_frames": 3,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 600,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 616,
+       "scale": 1.003,
+       "x": -166.0,
+       "y": -12.1,
+       "rot": 5.28
+      },
+      {
+       "f": 632,
+       "scale": 1.002,
+       "x": -146.3,
+       "y": -8.1,
+       "rot": 3.06
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 600,
+       "f1": 616,
+       "frames": 16,
+       "bezier": [
+        1.0,
+        0.95,
+        0.45,
+        -0.04
+       ],
+       "rms": 0.069,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.113,
+       "path_px": 179.5
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 616,
+       "f1": 632,
+       "frames": 16,
+       "bezier": [
+        0.48,
+        0.99,
+        0.0,
+        -0.07
+       ],
+       "rms": 0.084,
+       "preset": "linear",
+       "preset_rms": 0.124,
+       "path_px": 348.1
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "tx": {
+       "nonmonotonic": true,
+       "amp": 146.3
+      },
+      "rot": {
+       "nonmonotonic": true,
+       "amp": 21.4
+      }
+     },
+     "local_motion": {
+      "max_cell": "top-centre",
+      "max_px": 8.4,
+      "dir": "left",
+      "frac_moving": 0.284,
+      "grid": [
+       [
+        2.0,
+        8.4,
+        3.8
+       ],
+       [
+        2.6,
+        4.2,
+        2.6
+       ],
+       [
+        5.5,
+        5.2,
+        3.0
+       ],
+       [
+        4.7,
+        4.5,
+        4.0
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 10,
+     "f0": 633,
+     "f1_excl": 699,
+     "t0": 21.1,
+     "t1": 23.3,
+     "frames": 66,
+     "label": "Desk top-down: 'If you want the project', tablet slides in",
+     "transition_in": "hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 633,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 635,
+       "scale": 1.046,
+       "x": -0.1,
+       "y": -1.0,
+       "rot": 0.01
+      },
+      {
+       "f": 696,
+       "scale": 1.188,
+       "x": -45.0,
+       "y": 1.9,
+       "rot": 0.02
+      },
+      {
+       "f": 698,
+       "scale": 1.188,
+       "x": -64.4,
+       "y": 1.0,
+       "rot": 0.04
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 633,
+       "f1": 635,
+       "frames": 2,
+       "bezier": [
+        0.32,
+        0.0,
+        0.27,
+        1.47
+       ],
+       "rms": 0.0,
+       "preset": "quintOut(.22,1,.36,1)",
+       "preset_rms": 0.003,
+       "path_px": 29.9
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 635,
+       "f1": 696,
+       "frames": 61,
+       "bezier": [
+        0.3,
+        0.88,
+        0.68,
+        0.38
+       ],
+       "rms": 0.015,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.119,
+       "path_px": 145.9
+      },
+      {
+       "kind": "exit",
+       "f0": 696,
+       "f1": 698,
+       "frames": 2,
+       "bezier": [
+        0.17,
+        0.98,
+        0.31,
+        0.97
+       ],
+       "rms": 0.0,
+       "preset": "quintOut(.22,1,.36,1)",
+       "preset_rms": 0.005,
+       "path_px": 20.1
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 1.188,
+       "frames": 63,
+       "bezier": [
+        0.13,
+        1.31,
+        0.92,
+        0.94
+       ],
+       "rms": 0.021,
+       "preset": "expoOut(.16,1,.3,1)",
+       "t50_f": 5.9,
+       "t90_f": 23.6
+      },
+      "tx": {
+       "start": 0.0,
+       "end": -44.979,
+       "frames": 63,
+       "bezier": [
+        1.0,
+        -0.16,
+        0.84,
+        0.43
+       ],
+       "rms": 0.029,
+       "preset": "expoIn(.7,0,.84,0)",
+       "t50_f": 55.9,
+       "t90_f": 60.7
+      }
+     },
+     "local_motion": {
+      "max_cell": "lower-mid-centre",
+      "max_px": 2.6,
+      "dir": "left",
+      "frac_moving": 0.114,
+      "grid": [
+       [
+        1.0,
+        0.5,
+        0.7
+       ],
+       [
+        0.8,
+        1.7,
+        2.3
+       ],
+       [
+        0.8,
+        2.6,
+        2.6
+       ],
+       [
+        1.2,
+        0.6,
+        1.2
+       ]
+      ]
+     },
+     "layers": [
+      {
+       "s": 1.135,
+       "tx": -44.793,
+       "ty": 2.872,
+       "rot": 0.009,
+       "cy": 0.409,
+       "n": 155.0
+      },
+      {
+       "s": 1.14,
+       "tx": -40.597,
+       "ty": 3.333,
+       "rot": 0.07,
+       "cy": 0.493,
+       "n": 12.0
+      }
+     ],
+     "local_fake": {
+      "what": "tablet slides in at f644",
+      "how": "layer x tween, expoOut",
+      "difficulty": "easy",
+      "reference_source": "AE compositing of stills"
+     }
+    },
+    {
+     "idx": 11,
+     "f0": 699,
+     "f1_excl": 781,
+     "t0": 23.3,
+     "t1": 26.033,
+     "frames": 82,
+     "label": "Desk closer, 'visit earnedits', tablet at right",
+     "transition_in": "punch-in hard cut",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 2,
+     "camera_keys": [
+      {
+       "f": 699,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 703,
+       "scale": 1.0,
+       "x": -55.6,
+       "y": -1.1,
+       "rot": -0.01
+      },
+      {
+       "f": 778,
+       "scale": 0.914,
+       "x": -250.4,
+       "y": -1.4,
+       "rot": 0.05
+      },
+      {
+       "f": 780,
+       "scale": 0.885,
+       "x": -243.0,
+       "y": -0.8,
+       "rot": -0.03
+      }
+     ],
+     "camera_type": "arrival+drift/hold+exit",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 699,
+       "f1": 703,
+       "frames": 4,
+       "bezier": [
+        1.0,
+        -0.37,
+        0.4,
+        1.33
+       ],
+       "rms": 0.035,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.213,
+       "path_px": 58.9
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 703,
+       "f1": 778,
+       "frames": 75,
+       "bezier": [
+        0.21,
+        0.91,
+        0.76,
+        0.63
+       ],
+       "rms": 0.013,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.103,
+       "path_px": 312.9
+      },
+      {
+       "kind": "exit",
+       "f0": 778,
+       "f1": 780,
+       "frames": 2,
+       "bezier": [
+        0.31,
+        0.45,
+        0.03,
+        1.13
+       ],
+       "rms": 0.0,
+       "preset": "expoOut(.16,1,.3,1)",
+       "preset_rms": 0.001,
+       "path_px": 22.5
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.914,
+       "frames": 79,
+       "bezier": [
+        0.79,
+        0.03,
+        0.77,
+        -0.23
+       ],
+       "rms": 0.023,
+       "preset": "expoIn(.7,0,.84,0)",
+       "t50_f": 71.4,
+       "t90_f": 76.6
+      },
+      "tx": {
+       "start": 0.0,
+       "end": -250.43,
+       "frames": 79,
+       "bezier": [
+        0.02,
+        -0.36,
+        0.0,
+        1.46
+       ],
+       "rms": 0.02,
+       "preset": "expoOut(.16,1,.3,1)",
+       "t50_f": 9.3,
+       "t90_f": 24.9
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-left",
+      "max_px": 5.2,
+      "dir": "right",
+      "frac_moving": 0.103,
+      "grid": [
+       [
+        2.0,
+        0.8,
+        1.3
+       ],
+       [
+        0.9,
+        0.6,
+        0.9
+       ],
+       [
+        1.9,
+        0.7,
+        0.7
+       ],
+       [
+        5.2,
+        1.5,
+        0.7
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    },
+    {
+     "idx": 12,
+     "f0": 781,
+     "f1_excl": 819,
+     "t0": 26.033,
+     "t1": 27.3,
+     "frames": 38,
+     "label": "Desk wide, tablet with app",
+     "transition_in": "reframe wider (hard)",
+     "transition_frames": 0,
+     "cadence": "on ones (30 fps)",
+     "cadence_phase3": 0,
+     "camera_keys": [
+      {
+       "f": 781,
+       "scale": 1.0,
+       "x": 0.0,
+       "y": 0.0,
+       "rot": 0.0
+      },
+      {
+       "f": 785,
+       "scale": 0.97,
+       "x": -2.4,
+       "y": 1.6,
+       "rot": -0.0
+      },
+      {
+       "f": 818,
+       "scale": 0.898,
+       "x": 0.8,
+       "y": 3.6,
+       "rot": 0.01
+      }
+     ],
+     "camera_type": "arrival+drift/hold",
+     "camera_phases": [
+      {
+       "kind": "arrival",
+       "f0": 781,
+       "f1": 785,
+       "frames": 4,
+       "bezier": [
+        1.0,
+        -0.25,
+        0.38,
+        1.15
+       ],
+       "rms": 0.015,
+       "preset": "easeIn(.42,0,1,1)",
+       "preset_rms": 0.182,
+       "path_px": 22.3
+      },
+      {
+       "kind": "drift/hold",
+       "f0": 785,
+       "f1": 818,
+       "frames": 33,
+       "bezier": [
+        0.0,
+        0.17,
+        0.35,
+        0.85
+       ],
+       "rms": 0.02,
+       "preset": "easeOut(0,0,.58,1)",
+       "preset_rms": 0.078,
+       "path_px": 63.6
+      }
+     ],
+     "track_ok_frac": 1.0,
+     "whole_move_fit": {
+      "s": {
+       "start": 1.0,
+       "end": 0.898,
+       "frames": 37,
+       "bezier": [
+        0.1,
+        -0.08,
+        0.0,
+        0.98
+       ],
+       "rms": 0.028,
+       "preset": "cubicOut(.33,1,.68,1)",
+       "t50_f": 7.3,
+       "t90_f": 19.9
+      }
+     },
+     "local_motion": {
+      "max_cell": "bottom-right",
+      "max_px": 0.8,
+      "dir": "down",
+      "frac_moving": 0.032,
+      "grid": [
+       [
+        0.8,
+        0.5,
+        0.5
+       ],
+       [
+        0.4,
+        0.5,
+        0.4
+       ],
+       [
+        0.5,
+        0.4,
+        0.4
+       ],
+       [
+        0.4,
+        0.5,
+        0.8
+       ]
+      ]
+     },
+     "layers": null,
+     "local_fake": null
+    }
+   ],
+   "rhythm": {
+    "cuts_frames": [
+     90,
+     132,
+     134,
+     199,
+     258,
+     300,
+     333,
+     370,
+     395,
+     408,
+     436,
+     458,
+     541,
+     600,
+     633,
+     699,
+     781
+    ],
+    "shot_len_frames": [
+     90,
+     42,
+     2,
+     65,
+     59,
+     42,
+     33,
+     37,
+     25,
+     13,
+     28,
+     22,
+     83,
+     59,
+     33,
+     66,
+     82,
+     38
+    ],
+    "n_shots": 18,
+    "mean_shot_s": 1.52,
+    "median_shot_s": 1.33,
+    "min_shot_f": 2,
+    "max_shot_f": 90,
+    "cuts_per_10s": [
+     5,
+     8,
+     4
+    ],
+    "cuts_per_10s_overall": 6.23,
+    "cuts_in_speech_gap_pct": 47.1,
+    "chance_speech_gap_pct": 20.6,
+    "cuts_within_250ms_of_sentence_edge_pct": 29.4,
+    "chance_sentence_pct": 19.1,
+    "cuts_on_beat_67ms_pct": 17.6,
+    "chance_beat_pct": 14.2,
+    "tempo_bpm": 121.6,
+    "n_beats": 29,
+    "per_cut": [
+     {
+      "f": 90,
+      "t": 3.0,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 60
+     },
+     {
+      "f": 132,
+      "t": 4.4,
+      "in_gap": true,
+      "on_beat": true,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 60
+     },
+     {
+      "f": 134,
+      "t": 4.467,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 126
+     },
+     {
+      "f": 199,
+      "t": 6.633,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 326
+     },
+     {
+      "f": 258,
+      "t": 8.6,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 19
+     },
+     {
+      "f": 300,
+      "t": 10.0,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 960
+     },
+     {
+      "f": 333,
+      "t": 11.1,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 139
+     },
+     {
+      "f": 370,
+      "t": 12.333,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1266
+     },
+     {
+      "f": 395,
+      "t": 13.167,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 433
+     },
+     {
+      "f": 408,
+      "t": 13.6,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 0
+     },
+     {
+      "f": 436,
+      "t": 14.533,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 933
+     },
+     {
+      "f": 458,
+      "t": 15.267,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 1666
+     },
+     {
+      "f": 541,
+      "t": 18.033,
+      "in_gap": true,
+      "on_beat": true,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 26
+     },
+     {
+      "f": 600,
+      "t": 20.0,
+      "in_gap": true,
+      "on_beat": true,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 89
+     },
+     {
+      "f": 633,
+      "t": 21.1,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": false,
+      "dist_to_word_onset_ms": 50
+     },
+     {
+      "f": 699,
+      "t": 23.3,
+      "in_gap": true,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 419
+     },
+     {
+      "f": 781,
+      "t": 26.033,
+      "in_gap": false,
+      "on_beat": false,
+      "near_sentence": true,
+      "dist_to_word_onset_ms": 113
+     }
+    ]
+   },
+   "extra_cuts": [
+    {
+     "f": 300,
+     "t": 10.0,
+     "what": "same-plate reframe jump cut"
+    },
+    {
+     "f": 333,
+     "t": 11.1,
+     "what": "same-plate reframe jump cut"
+    },
+    {
+     "f": 370,
+     "t": 12.333,
+     "what": "same-plate reframe jump cut"
+    },
+    {
+     "f": 395,
+     "t": 13.167,
+     "what": "same-plate reframe jump cut + big 'story.' word"
+    },
+    {
+     "f": 436,
+     "t": 14.533,
+     "what": "same-plate reframe"
+    },
+    {
+     "f": 458,
+     "t": 15.267,
+     "what": "same-plate reframe with blur"
+    },
+    {
+     "f": 644,
+     "t": 21.467,
+     "what": "NOT a cut: tablet element slides in"
+    }
+   ]
+  }
+ },
+ "elements": {
+  "v1_everyone_letters": {
+   "frames": [
+    2,
+    14
+   ],
+   "step_f": 3,
+   "note": "letters revealed per 3-frame step (E f2, EVER+Y f5, N f8, E f11, settled f14); newest letter enters ~below baseline and snaps up next step; final width 295 px"
+  },
+  "v1_paper_words": {
+   "onsets": {
+    "wasn't": 251,
+    "Just": 260,
+    "Making": 266,
+    "Films": 278
+   },
+   "films_width_px": [
+    72,
+    92,
+    99,
+    104,
+    105,
+    106
+   ],
+   "step_f": 3,
+   "start_scale": 0.68,
+   "settle_f": [
+    9,
+    12
+   ],
+   "overshoot_pct": [
+    0,
+    0.7
+   ],
+   "hold_f": [
+    9,
+    12
+   ],
+   "entrance": "hard-in small, scale-up ease-out on 3s"
+  },
+  "v1_chips_slide": {
+   "onsets": {
+    "Wi-Fi": 620,
+    "Bluetooth": 647,
+    "GPS": 668
+   },
+   "stagger_f": [
+    21,
+    27
+   ],
+   "offset_px_every_3f": [
+    243,
+    181,
+    144,
+    116,
+    96,
+    78,
+    65,
+    52,
+    43,
+    33,
+    25,
+    18,
+    14,
+    8,
+    5,
+    3,
+    1
+   ],
+   "model": "exponential decay, ~0.8 of remaining per 3 f, tau~13 f, settle ~45 f, no overshoot",
+   "group_exit": "Wi-Fi x 355->185 over f668-695, ease-in"
+  },
+  "v2_title": {
+   "what_if_in": 18,
+   "fear_in": 22,
+   "typewriter": [
+    26,
+    45
+   ],
+   "typewriter_chars_per_f": 1.1,
+   "painting_in": 48,
+   "note": "world-locked to plate (moves with tilt); hard-in words; f75 blurs into cut"
+  },
+  "v2_1892_digits": {
+   "onsets": [
+    81,
+    85,
+    88,
+    90
+   ],
+   "each_f": [
+    4,
+    6
+   ],
+   "stagger_f": 3,
+   "style": "per-digit fade+blur in",
+   "underline_wipe": [
+    82,
+    89
+   ],
+   "wall_push": {
+    "s": [
+     1.0,
+     1.31
+    ],
+    "f": [
+     76,
+     95
+    ],
+    "ease": "easeOut"
+   }
+  },
+  "v2_munch_slide": {
+   "cx": [
+    596,
+    400
+   ],
+   "scale": [
+    1.175,
+    1.0
+   ],
+   "f": [
+    131,
+    150
+   ],
+   "visible_from": 125,
+   "ease": "easeOut",
+   "frames_total": 25
+  },
+  "v2_name_tag_reveal": {
+   "f": [
+    138,
+    149
+   ],
+   "width_px": [
+    60,
+    260
+   ],
+   "direction": "grows right-edge -> left",
+   "progress": [
+    0,
+    0.235,
+    0.345,
+    0.45,
+    0.53,
+    0.64,
+    0.755,
+    0.845,
+    0.925,
+    0.965,
+    0.985,
+    1.0
+   ]
+  },
+  "v2_four_versions": {
+   "appear": 616,
+   "converge_t50_f": 12,
+   "settle_f": [
+    648,
+    650
+   ],
+   "hold": [
+    650,
+    664
+   ],
+   "exit": [
+    664,
+    677
+   ],
+   "exit_ease": "ease-in, group drifts left (top-left cx 221->166)",
+   "zoom_out": {
+    "s": [
+     1.0,
+     0.67
+    ],
+    "t50_f": 22,
+    "t90_f": 42.5
+   },
+   "glints": [
+    643,
+    660
+   ],
+   "note": "copies fly in from the 4 corners while scaling up; convergence and camera zoom-out overlap, so curve separation is approximate"
+  },
+  "v2_labels": {
+   "onsets": {
+    "Fear": 473,
+    "Isolation": 488,
+    "Anxiety": 522
+   },
+   "exit": "rides camera rotate+zoom exit 543-549"
+  },
+  "v2_portal_luma": {
+   "frames": [
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289
+   ],
+   "mean_luma": [
+    73,
+    77,
+    81,
+    91,
+    100,
+    111,
+    122,
+    139,
+    153,
+    168,
+    175,
+    171,
+    152,
+    138,
+    126,
+    118,
+    108,
+    100
+   ],
+   "frac_white": [
+    0.01,
+    0.012,
+    0.017,
+    0.022,
+    0.033,
+    0.048,
+    0.076,
+    0.087,
+    0.117,
+    0.156,
+    0.249,
+    0.268,
+    0.175,
+    0.103,
+    0.042,
+    0.019,
+    0.001,
+    0
+   ]
+  },
+  "v3_captions": {
+   "phrases": {
+    "The film": [
+     134,
+     143
+    ],
+    "broke records": [
+     144,
+     171
+    ],
+    "before release": [
+     172,
+     198
+    ]
+   },
+   "hold_f": [
+    27,
+    30
+   ],
+   "style": "italic serif, hard swap, mid-frame on subject"
+  }
+ },
+ "house_style": {
+  "arrival": {
+   "measured_t50_f": [
+    5,
+    8
+   ],
+   "measured_t90_f": [
+    19,
+    32
+   ],
+   "model": "p(t)=1-exp(-t/8)",
+   "bezier": [
+    0.16,
+    1,
+    0.3,
+    1
+   ],
+   "bezier_over_f": 60,
+   "alt_bezier_fitted_exp_tau8": [
+    0.17,
+    1.0,
+    0.38,
+    0.99
+   ]
+  },
+  "drift": {
+   "model": "near-linear residual of the arrival, 1-5% scale or 10-60 px over the hold"
+  },
+  "exit": {
+   "frames": [
+    10,
+    21
+   ],
+   "typical_f": 12,
+   "bezier": [
+    0.42,
+    0,
+    1,
+    1
+   ],
+   "strong_bezier": [
+    0.7,
+    0,
+    0.84,
+    0
+   ],
+   "typical": "zoom out 0.86-0.99x and/or rotate -10..-34 deg, accelerating into a hard cut (cut on motion)"
+  },
+  "cadence": {
+   "v1": "stepped on 3s (10 fps), phase i%3==2",
+   "v2": "on 1s",
+   "v3": "on 1s; paper shot f90-132 ~on 2s"
+  }
+ },
+ "uncertainties": [
+  "Camera tracks are SIFT similarity fits on the dominant texture; in a few shots the tracker follows an element, not the plate (v1 140-170 router, v1 449 crumple s->0, v1 248/566 word scaling, v3 2-3 f \"arrivals\" that are defocus).",
+  "v1 stepping: values sampled every 3 f; sub-step easing is inferred.",
+  "packaging/timeline.json OCR is 0.1 s resolution and noisy; element onsets here are frame-measured and supersede it where they differ.",
+  "Beat tracking is weak (onset-based); cut-on-beat rates are only modestly above chance.",
+  "v2 768 boundary is a continuous whip zoom, not a cut; it is kept as a segment boundary for the tables.",
+  "Local-motion px are residuals after a single similarity model; parallax inflates them on layered shots.",
+  "Layer splits (RANSAC) use 12-400 matches per layer; small layers (n<20) are indicative only."
+ ]
+}

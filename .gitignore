@@ -1,0 +1,54 @@
+# OS, Python & transient state
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.pid
+*.bak
+.grab_mark
+.claude_heartbeat
+.watch_started
+selection.json
+
+# Rendered outputs, QA artifacts & old local backups
+**/out/
+**/qa/
+**/backup/
+*_v1_ref.js
+*_v1_reference.py
+
+# Reference videos & heavy Style Study captures (keep playbooks, specs & analysis tools)
+Vox references/
+03 Production/Style study - Vox/ref*/
+03 Production/Style study - Vox/briefs/
+03 Production/Style study - Vox/look/crops/
+03 Production/Style study - Vox/motion/plots/
+03 Production/Style study - Vox/sound/spectrograms/
+03 Production/Style study - Vox/**/*.png
+03 Production/Style study - Vox/**/*.jpg
+
+# Per-episode generated/downloaded visual media (keep fonts, prompts, SOURCES.md & rig/slice metadata JSONs)
+03 Production/*/assets/flow_raw/
+03 Production/*/assets/_cleaned/
+03 Production/*/assets/plates/
+03 Production/*/assets/props/
+03 Production/*/assets/rigs/
+03 Production/*/assets/surfaces/
+03 Production/*/assets/fx/
+03 Production/*/assets/cutouts/**/*.png
+03 Production/*/assets/cutouts/**/*.jpg
+03 Production/*/refs/
+
+# Audio binaries & TTS cache (keep vo_build.py, sound.py, timings, CREDITS.md & source_info)
+03 Production/*/audio/vo/cache/
+*.wav
+*.mp3
+*.aiff
+*.flac
+
+# Video binaries
+*.mp4
+*.mov
+*.mkv
+*.webm
